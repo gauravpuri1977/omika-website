@@ -192,6 +192,68 @@ body.overlay-open{overflow:hidden}
 @media(hover:none){.shop-card:hover .card-arrow{transform:none}.shop-card:hover .image-frame img,.category-card:hover img,.feature-card:hover img{filter:none}}
 @media(prefers-reduced-motion:reduce){.reveal-item.is-revealed{animation:none!important}}
 
+
+/* OMIKA LIGHT EDITORIAL THEME — palette override */
+:root{
+  --ink:#f7f4ec;
+  --ink-soft:#f0ece2;
+  --panel:#fffdf8;
+  --panel-light:#e9e4d9;
+  --bone:#24271f;
+  --bone-soft:#41463b;
+  --muted:#686f61;
+  --sage:#7d8d70;
+  --sage-deep:#68785d;
+  --line:rgba(75,88,66,.16);
+  --line-strong:rgba(75,88,66,.34);
+}
+body{background:var(--ink);color:var(--bone)}
+.site-header{background:rgba(247,244,236,.96)}
+.nav-group a{color:#41463b}
+.brand-fallback{color:var(--bone)}
+.icon-button{color:var(--bone)}
+.mobile-menu{background:var(--ink-soft)}
+.mobile-menu a{color:var(--bone-soft)}
+.search-panel{background:var(--ink-soft)}
+.search-panel input{color:var(--bone)}
+.search-panel input::placeholder{color:#7b8175}
+.search-panel button{color:var(--bone)}
+.video-runway{background:#e8e2d7}
+.video-wall,.runway-card,.runway-card video{background:#e8e2d7}
+.runway-card:after{background:linear-gradient(180deg,transparent,rgba(24,28,22,.62))}
+.runway-mark{color:rgba(255,253,247,.94)}
+.runway-caption h2{color:#fffdf7}
+.intro-aside p,.section-description,.signature-copy p,.partner-copy p{color:var(--muted)}
+.ticker{background:#e8e3d8}
+.ticker span{color:#41463b}
+.shop-info p{color:#737a6c}
+.image-frame,.category-card,.signature-image,.feature-card,.partner-visual{background:#e9e4d9}
+.category-section{background:#f0ece2}
+.category-card:after{background:linear-gradient(180deg,transparent 5%,rgba(24,28,22,.72))}
+.category-copy h3,.feature-copy h3{color:#fffdf7}
+.category-copy p{color:#eee9df}
+.signature-card{background:#fffdf8}
+.style-section{background:#eae5da}
+.feature-card:after{background:linear-gradient(180deg,transparent,rgba(24,28,22,.78))}
+.partner-band{background:#fffdf8}
+.partner-visual:after{background:linear-gradient(90deg,#fffdf8,transparent 35%)}
+.site-footer{background:#e9e4d9}
+.footer-brand p,.footer-newsletter p{color:#687064}
+.footer-column li a{color:#41463b}
+.pay-logo{border-color:#a9afa1;color:#41463b}
+.pay-logo.amex{background:#dce6e8;border-color:#b5c8cb;color:#24404a}
+.master-mark:before,.master-mark:after{background:#747a6e}
+.footer-social a{color:#41463b}
+.copyright{color:#737a6c}
+.toast{background:#24271f;color:#f7f4ec}
+.overlay{background:rgba(28,31,25,.72)}
+.look-modal,.side-drawer{background:#f7f4ec;color:#24271f}
+.look-modal-copy p,.modal-note{color:#686f61}
+.drawer-content{color:#24271f}
+.saved-item{border-color:var(--line)}
+.saved-item-copy strong{color:#24271f}
+.saved-open,.saved-remove{color:#68785d}
+
 </style>
 <link rel="stylesheet" href="assets/shop.css">
 </head>
