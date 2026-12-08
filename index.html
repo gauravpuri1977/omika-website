@@ -475,6 +475,32 @@ body{background-color:#f8f7f3!important}
 }
 </style>
 
+
+<style id="omika-heading-font-consistency">
+/* Collection headings: display only the collection name */
+.collection-product-heading>span{display:none!important}
+.collection-product-heading h2{margin-top:0!important}
+/* Keep header and footer typography on the same sans-serif family */
+.site-header,.site-header a,.site-header button,
+.site-footer,.site-footer a,.site-footer button,.site-footer input,
+.site-footer h2,.site-footer p,.site-footer li,.site-footer .copyright{
+ font-family:var(--sans)!important;
+}
+.site-header .main-menu>a,.site-header .main-menu .nav-item>a{
+ font-family:var(--sans)!important;font-weight:600!important;
+}
+.site-footer .footer-column h2{
+ font-family:var(--sans)!important;font-weight:700!important;
+}
+.site-footer .footer-column li a,
+.site-footer .footer-brand p,
+.site-footer .footer-newsletter p,
+.site-footer .newsletter-form input,
+.site-footer .newsletter-form button{
+ font-family:var(--sans)!important;
+}
+</style>
+
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -560,7 +586,7 @@ END DISABLED SECTION -->
  
  <section class="collection-product-section" id="adah-edit" aria-labelledby="adah-edit-title">
   <div class="collection-product-inner">
-    <div class="collection-product-heading"><span>The Adah Collection</span><h2 id="adah-edit-title">Adah</h2></div>
+    <div class="collection-product-heading"><h2 id="adah-edit-title">Adah</h2></div>
     <div class="collection-product-grid">
       <article class="collection-product">
   <a class="collection-product-image" href="products/ADH-001.html"><img src="assets/products/adah-001.jpg" alt="Midnight Garden Embroidered Set" loading="lazy" decoding="async"><span class="product-arrow" aria-hidden="true">↗</span></a>
@@ -580,7 +606,7 @@ END DISABLED SECTION -->
   </div>
 </section><section class="collection-product-section" id="rasika-edit" aria-labelledby="rasika-edit-title">
   <div class="collection-product-inner">
-    <div class="collection-product-heading"><span>The Rasika Collection</span><h2 id="rasika-edit-title">Rasika</h2></div>
+    <div class="collection-product-heading"><h2 id="rasika-edit-title">Rasika</h2></div>
     <div class="collection-product-grid">
       <article class="collection-product">
   <a class="collection-product-image" href="products/RSK-001.html"><img src="assets/products/rasika-001.jpg" alt="Marigold Reverie Suit" loading="lazy" decoding="async"><span class="product-arrow" aria-hidden="true">↗</span></a>
