@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#111511">
+<meta name="theme-color" content="#f1eee6">
 <meta name="robots" content="noindex,follow">
 <meta property="og:site_name" content="Omika Couture">
 <title>Omika Couture — Dress for the Way You Feel - Restart</title>
@@ -256,18 +256,60 @@ body{background:var(--ink);color:var(--bone)}
 
 </style>
 <link rel="stylesheet" href="assets/shop.css">
+<style id="belong-inspired-header-footer">
+.site-header{background:rgba(250,248,242,.97)!important;border-bottom:1px solid #e5e0d6!important;color:#24251f!important}
+.nav{height:78px!important;width:min(1500px,calc(100% - 64px))!important;display:grid!important;grid-template-columns:auto 1fr auto!important;gap:clamp(24px,4vw,70px)!important}
+.nav .brand{grid-column:1;justify-self:start!important;position:relative!important;left:auto!important;transform:none!important;display:flex!important;align-items:center!important}
+.nav .brand img{width:clamp(145px,13vw,190px)!important;max-height:52px!important}
+.nav .main-menu{grid-column:2;justify-self:center;display:flex!important;gap:clamp(20px,3vw,46px)!important}
+.nav .nav-group a{color:#292a24!important;font-size:clamp(12px,1vw,14px)!important;letter-spacing:.025em!important;text-transform:none!important;font-weight:500!important}
+.nav .right{grid-column:3;justify-self:end;gap:15px!important}.nav .icon-button{color:#292a24!important;width:34px!important;height:34px!important}.nav .icon-button svg{stroke:currentColor!important}.menu-button{display:none!important}
+.mobile-menu{background:#faf8f2!important;color:#292a24!important;border-top:1px solid #e5e0d6!important}.mobile-menu a{font-size:15px!important;color:#292a24!important;padding:15px 22px!important}
+.search-panel{background:#faf8f2!important;color:#292a24!important;border-color:#e5e0d6!important}.search-panel input{color:#292a24!important;border-color:#c9c2b5!important}
+.site-footer{background:#f1eee6!important;color:#292a24!important;border-top:1px solid #ddd6ca!important}
+.footer-main{width:min(1400px,calc(100% - 64px))!important;grid-template-columns:1.15fr .8fr .95fr .95fr 1.3fr!important;gap:clamp(22px,3vw,44px)!important;padding:62px 0 48px!important}
+.footer-brand img{width:170px!important;max-height:56px!important}.footer-brand p,.footer-newsletter p{font-size:14px!important;line-height:1.8!important;color:#5f6057!important;max-width:300px!important}
+.footer-column h2{font-size:13px!important;letter-spacing:.08em!important;color:#3f4a35!important;margin:5px 0 22px!important}.footer-column ul{gap:14px!important}.footer-column li a{font-size:14px!important;color:#41433b!important;line-height:1.55!important}.footer-column li a:hover{color:#7b6841!important}
+.newsletter-form{display:flex!important;gap:0!important;border-bottom:1px solid #aaa394!important;margin-top:20px!important}.newsletter-form input{font-size:14px!important;color:#292a24!important;padding:14px 8px 14px 0!important}.newsletter-form input::placeholder{color:#77766e!important}.newsletter-form button{border:0!important;background:transparent!important;color:#292a24!important;font-size:13px!important;font-weight:600!important;white-space:nowrap!important;padding:12px 0 12px 12px!important}.newsletter-note{font-size:12px!important;color:#77766e!important;margin-top:10px!important}
+.footer-lower{border-top:1px solid #ddd6ca!important;color:#5e5e56!important;padding:20px max(32px,calc((100% - 1400px)/2))!important}.footer-social a{font-size:13px!important;color:#41433b!important}.copyright{font-size:12px!important}
+.announcement{font-size:11px!important;letter-spacing:.08em!important}.section-kicker,.mini,.eyebrow{font-size:12px!important}.section-title{font-size:clamp(32px,4vw,58px)!important}.section-description{font-size:16px!important;line-height:1.7!important}.signature-copy p,.feature-copy span,.shop-info p{font-size:15px!important;line-height:1.65!important}.signature-copy h3,.feature-copy h3,.shop-info h3{font-size:clamp(23px,2vw,31px)!important}.text-link,.button{font-size:14px!important}
+@media(max-width:1050px){.footer-main{grid-template-columns:repeat(3,minmax(0,1fr))!important}.footer-brand{grid-column:1}.footer-newsletter{grid-column:2/4}}
+@media(max-width:760px){.nav{height:66px!important;width:calc(100% - 32px)!important;grid-template-columns:auto 1fr!important;gap:12px!important}.nav .brand img{width:clamp(128px,38vw,160px)!important;max-height:45px!important}.nav .main-menu{display:none!important}.nav .right{grid-column:2;justify-self:end;gap:7px!important}.menu-button{display:flex!important}.footer-main{width:calc(100% - 36px)!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:34px 22px!important;padding:42px 0 36px!important}.footer-brand,.footer-newsletter{grid-column:1/-1!important}.footer-column h2{font-size:12px!important}.footer-column li a{font-size:14px!important}.footer-lower{padding:18px!important;gap:15px!important}.section-description{font-size:15px!important}}
+
+/* Desktop category navigation and hover/focus dropdowns inspired by Belong Label. */
+.nav .main-menu{gap:clamp(14px,1.65vw,26px)!important;white-space:nowrap!important}
+.nav .main-menu>a,.nav .nav-item>a{font-size:clamp(11px,.85vw,13px)!important}
+.nav-item{position:relative;display:flex;align-items:center}
+.nav-chevron{font-size:14px;margin-left:4px;color:#76766d}
+.nav-dropdown{position:absolute;top:100%;left:-18px;min-width:190px;padding:12px 0;background:#faf8f2;border:1px solid #e5e0d6;box-shadow:0 12px 28px rgba(30,28,20,.12);display:none;z-index:100}
+.nav-dropdown a{display:block;padding:12px 18px!important;font-size:13px!important;color:#292a24!important;text-transform:none!important;letter-spacing:0!important}
+.nav-dropdown a:hover,.nav-dropdown a:focus{background:#efebe1}
+.nav-item:hover .nav-dropdown,.nav-item:focus-within .nav-dropdown{display:block}
+@media(max-width:1180px){.nav .main-menu{gap:12px!important}.nav .main-menu>a,.nav .nav-item>a{font-size:11px!important}.nav .brand img{width:145px!important}.nav{gap:18px!important}}
+@media(max-width:950px){.nav{grid-template-columns:auto 1fr!important}.nav .main-menu{display:none!important}.nav .right{grid-column:2!important;justify-self:end!important}.menu-button{display:flex!important}}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
 <div class="announcement"><span>OMIKA ATELIER · THE NEW SEASON</span><span aria-hidden="true">·</span><a href="#collections">Explore the collections ↗</a></div>
 <header class="site-header">
  <nav class="nav" aria-label="Main navigation">
-  <div class="nav-group desktop"><a href="#collections">Collections</a><a href="adah/index.html">Adah</a><a href="rasika/index.html">Rasika</a></div>
-  <button class="icon-button menu-button" id="menuToggle" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
   <a class="brand" href="#top" aria-label="Omika Couture home"><img id="brandLogo" src="assets/omika-logo-transparent.png" alt="Omika Couture"><span class="brand-fallback" id="brandFallback">OMIKA</span></a>
-  <div class="nav-group right"><!-- Removed from top-right navigation per request: <a class="nav-link" href="#wholesale">Wholesale</a> --><button class="icon-button" id="searchToggle" aria-label="Search collections" aria-expanded="false"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button><button class="icon-button saved-toggle" id="savedToggle" aria-label="Saved looks" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><path d="M20.4 8.8c0 5.1-8.4 10.1-8.4 10.1S3.6 13.9 3.6 8.8a4.3 4.3 0 0 1 8.4-1.3 4.3 4.3 0 0 1 8.4 1.3Z"/></svg><span class="saved-count" id="savedCount" hidden>0</span></button><a class="icon-button bag-link" href="cart/index.html" id="bagButton" aria-label="Open shopping bag"><svg viewBox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg><span class="saved-count bag-count" data-cart-count hidden>0</span></a></div>
+  <div class="nav-group desktop main-menu">
+   <a href="#collections">Special Prices</a><a href="#collections">New Arrivals</a>
+   <div class="nav-item has-dropdown"><a href="#collections" aria-haspopup="true">Shop By Collection <span class="nav-chevron">⌄</span></a><div class="nav-dropdown"><a href="adah/index.html">Adah</a><a href="rasika/index.html">Rasika</a></div></div>
+   <div class="nav-item has-dropdown"><a href="#collections" aria-haspopup="true">Shop By Occasion <span class="nav-chevron">⌄</span></a><div class="nav-dropdown"><a href="#collections">Wedding &amp; Occasion</a><a href="#collections">Festive</a><a href="#collections">Celebrations</a></div></div>
+   <div class="nav-item has-dropdown"><a href="#collections" aria-haspopup="true">Shop By Style <span class="nav-chevron">⌄</span></a><div class="nav-dropdown"><a href="#collections">Drapes</a><a href="#collections">Ready to Wear</a><a href="#collections">Statement Looks</a></div></div>
+   <a href="#celebrity">Shop the Look</a><a href="#celebrity">Celebrity Look</a>
+  </div>
+  <div class="nav-group right">
+   <button class="icon-button" id="searchToggle" aria-label="Search collections" aria-expanded="false"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button>
+   <button class="icon-button saved-toggle" id="savedToggle" aria-label="Saved looks" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><path d="M20.4 8.8c0 5.1-8.4 10.1-8.4 10.1S3.6 13.9 3.6 8.8a4.3 4.3 0 0 1 8.4-1.3 4.3 4.3 0 0 1 8.4 1.3Z"/></svg><span class="saved-count" id="savedCount" hidden>0</span></button>
+   <a class="icon-button bag-link" href="cart/index.html" id="bagButton" aria-label="Open shopping bag"><svg viewBox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg><span class="saved-count bag-count" data-cart-count hidden>0</span></a>
+   <button class="icon-button menu-button" id="menuToggle" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+  </div>
  </nav>
- <div class="mobile-menu" id="mobileMenu"><a href="#collections">Collections</a><a href="adah/index.html">Adah</a><a href="rasika/index.html">Rasika</a><a href="#celebrity">Celebrity Closet</a><a href="#influencers">Influencer Picks</a><!-- Removed from mobile navigation per request: <a href="#wholesale">Wholesale Enquiries</a> --><a href="https://www.instagram.com/omikaofficial.in/" target="_blank" rel="noopener">Instagram ↗</a></div>
+ <div class="mobile-menu" id="mobileMenu"><a href="#collections">New Arrivals</a><a href="adah/index.html">Adah</a><a href="rasika/index.html">Rasika</a><a href="#collections">Shop By Occasion</a><a href="#collections">Shop By Style</a><a href="#celebrity">Celebrity Look</a></div>
  <div class="search-panel" id="searchPanel"><label class="sr-only" for="searchInput">Search the homepage</label><input id="searchInput" type="search" placeholder="Try Adah or Rasika…"><button id="searchGo">Find the edit ↗</button></div>
 </header>
 <main id="top"><span id="main-content" class="main-anchor" tabindex="-1"></span>
@@ -346,15 +388,13 @@ END DISABLED SECTION -->
  </div></section>
  <section class="partner-band" id="wholesale" data-visual-card><div class="partner-copy"><div class="section-kicker">For our retail partners</div><h2>Bring the Omika story to your store.</h2><p>For boutiques, multi-brand stores and wholesale enquiries, connect with us to explore the collections and partnership opportunities.</p><a class="button primary" href="https://www.instagram.com/omikaofficial.in/" target="_blank" rel="noopener">Wholesale enquiries <span class="arrow">↗</span></a></div><div class="partner-visual"><img src="assets/hero-portrait-fit.jpg" alt="Omika model in a deep teal full-length embroidered outfit" width="1100" height="1556" loading="lazy" decoding="async"></div></section>
 </main>
-<footer class="site-footer">
- <div class="footer-main">
-  <div class="footer-brand"><a href="#top" aria-label="Back to Omika home"><img src="assets/omika-logo-transparent.png" alt="Omika Couture" width="1136" height="280" loading="lazy"></a><p>Contemporary Indian wear, shaped by expressive colour, considered details and the art of dressing beautifully.</p></div>
-  <div class="footer-column"><h2>Explore Omika</h2><ul><li><a href="#collections">Collections</a></li><li><a href="adah/index.html">Adah</a></li><li><a href="rasika/index.html">Rasika</a></li><li><a href="#celebrity">Celebrity Closet</a></li><li><a href="#influencers">Influencer Picks</a></li></ul></div>
-  <div class="footer-column"><h2>Discover</h2><ul><li><a href="#collections">Adah &amp; Rasika</a></li><li><a href="#celebrity">Style Inspiration</a></li><!-- Removed wholesale footer link from this list: <li><a href="#wholesale">Wholesale Enquiries</a></li> --><li><a href="https://www.instagram.com/omikaofficial.in/" target="_blank" rel="noopener">Instagram ↗</a></li></ul></div>
-  <div class="footer-column footer-newsletter" id="newsletter"><h2>Stay in the story</h2><p>Discover new collections, styling notes and behind-the-scenes moments from the Omika world.</p><a class="button outline footer-follow" href="https://www.instagram.com/omikaofficial.in/" target="_blank" rel="noopener">Follow Omika <span class="arrow">↗</span></a></div></div>
- </div>
- <div class="footer-lower"><div class="payment-logos" aria-label="Payment method placeholders"><span class="pay-logo">VISA</span><span class="pay-logo amex">AMEX</span><span class="master-mark" aria-label="Mastercard"></span><span class="pay-logo rupay">RuPay</span><span class="pay-logo upi">UPI</span><span class="pay-logo">PayPal</span></div><div class="footer-social"><a href="https://www.instagram.com/omikaofficial.in/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.6" cy="6.5" r="1"/></svg></a></div><div class="copyright">© <span id="year">2026</span> Omika Couture · All rights reserved</div></div>
-</footer>
+<footer class="site-footer"><div class="footer-main">
+<div class="footer-brand"><a href="#top" aria-label="Back to Omika home"><img src="assets/omika-logo-transparent.png" alt="Omika Couture" width="1136" height="280" loading="lazy"></a><p>Contemporary Indian wear, shaped by expressive colour, considered details and the art of dressing beautifully.</p></div>
+<div class="footer-column"><h2>Omika Story</h2><ul><li><a href="#collections">Our story</a></li><li><a href="#celebrity">Celebrity Look</a></li><li><a href="https://www.instagram.com/omikaofficial.in/" target="_blank" rel="noopener">Instagram ↗</a></li></ul></div>
+<div class="footer-column"><h2>Quick Links</h2><ul><li><a href="https://belonglabel.in/search">Search</a></li><li><a href="https://belonglabel.in/account">My Account</a></li><li><a href="https://belonglabel.in/pages/about-belong">About Belong</a></li><li><a href="https://belonglabel.in/pages/contact">Contact Us</a></li></ul></div>
+<div class="footer-column"><h2>Policies</h2><ul><li><a href="https://belonglabel.in/policies/terms-of-service">Terms of Service</a></li><li><a href="https://belonglabel.in/policies/privacy-policy">Privacy Policy</a></li><li><a href="https://belonglabel.in/policies/shipping-policy">Shipping Policy</a></li><li><a href="https://belonglabel.in/policies/refund-policy">Refund Policy</a></li></ul></div>
+<div class="footer-column footer-newsletter" id="newsletter"><h2>Subscribe to our Emails</h2><p>Don't Miss Updates On Latest Discounts, New Products Additions, Industry Updates, Trends</p><form class="newsletter-form" id="omikaEmailSignup"><label class="sr-only" for="newsletterEmail">Email address</label><input id="newsletterEmail" type="email" name="email" placeholder="Your email address" autocomplete="email" required><button type="submit" aria-label="Subscribe to emails">Subscribe ↗</button></form><p class="newsletter-note" id="newsletterNote" aria-live="polite">Join the Omika mailing list.</p></div>
+</div><div class="footer-lower"><div class="payment-logos" aria-label="Payment methods"><span class="pay-logo">VISA</span><span class="pay-logo amex">AMEX</span><span class="master-mark" aria-label="Mastercard"></span><span class="pay-logo rupay">RuPay</span><span class="pay-logo upi">UPI</span><span class="pay-logo">PayPal</span></div><div class="footer-social"><a href="https://www.instagram.com/omikaofficial.in/" target="_blank" rel="noopener">Instagram ↗</a></div><div class="copyright">© <span id="year">2026</span> Omika Couture · All rights reserved</div></div></footer>
 
 <div class="overlay" id="lookOverlay" hidden>
  <section class="look-modal" id="lookModal" role="dialog" aria-modal="true" aria-labelledby="lookModalTitle" aria-describedby="lookModalCopy" tabindex="-1">
@@ -585,5 +625,6 @@ END DISABLED SECTION -->
 })();
 </script>
 <script src="assets/shop.js" defer></script>
+<script>(()=>{const f=document.getElementById('omikaEmailSignup'),n=document.getElementById('newsletterNote');f?.addEventListener('submit',e=>{e.preventDefault();if(!f.reportValidity())return;if(n)n.textContent='Thank you. Connect this form to Omika’s email marketing platform to activate subscriptions.';});})();</script>
 </body>
 </html>
