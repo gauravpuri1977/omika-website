@@ -3,85 +3,49 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f8f7f3">
-<title>Founders’ Note | OMIKA</title>
-<meta name="description" content="The vision and story behind OMIKA, where elegance meets identity.">
+<meta name="theme-color" content="#faf7f1">
+<title>Founder’s Note | Omika Couture</title>
+<meta name="description" content="A note from the founders of Omika Couture, celebrating contemporary elegance, traditional craftsmanship and individuality.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Italiana&display=swap" rel="stylesheet">
 <style>
-:root{
-  --paper:#f8f7f3;
-  --paper-deep:#f0eee8;
-  --ink:#29251f;
-  --muted:#625b52;
-  --gold:#866b48;
-  --line:#e4ded4;
-  --serif:'Italiana',Georgia,serif;
-  --sans:'DM Sans','Avenir Next',Arial,sans-serif;
-}
+:root{--paper:#faf7f1;--ink:#24211d;--muted:#655d54;--accent:#806341;--line:#e5ddd2}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans','Avenir Next',Arial,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-.top-note{min-height:34px;display:flex;align-items:center;justify-content:center;padding:6px 16px;background:#e9dfd2;color:#574633;font-size:12px;letter-spacing:.07em}
-.header{height:82px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,5vw,72px);background:rgba(248,247,243,.97)}
-.header img{display:block;width:clamp(140px,14vw,180px);max-height:56px;object-fit:contain}
-.header .back{font-size:14px;font-weight:600;color:#59452e;border-bottom:1px solid #b8a58d;padding-bottom:4px}
-main{padding:clamp(58px,8vw,110px) 24px 100px}
-.note{width:min(880px,100%);margin:0 auto}
-.intro{text-align:center;padding-bottom:clamp(44px,6vw,76px);border-bottom:1px solid var(--line)}
-.kicker{font-size:12px;text-transform:uppercase;letter-spacing:.19em;color:var(--gold);font-weight:700}
-h1{font-family:var(--serif);font-size:clamp(48px,7.4vw,88px);font-weight:400;line-height:1.02;letter-spacing:-.025em;margin:20px 0 24px;color:#29251f}
-h1 em{font-style:normal;color:var(--gold)}
-.lead{max-width:690px;margin:0 auto;font-family:var(--serif);font-size:clamp(23px,3vw,31px);line-height:1.45;color:#494136}
-.divider{width:54px;height:1px;background:#b9a487;margin:32px auto 0}
-.copy{max-width:700px;margin:0 auto;padding-top:clamp(38px,5vw,62px)}
-.copy p{font-size:clamp(16px,1.55vw,18px);line-height:1.95;color:var(--muted);margin:0 0 25px}
-.copy p:first-child::first-letter{font-family:var(--serif);font-size:1.5em;color:var(--gold)}
-.closing{margin-top:42px;padding-top:30px;border-top:1px solid var(--line);text-align:center}
-.closing p{font-family:var(--serif);font-size:clamp(23px,3vw,30px);line-height:1.5;color:#514535;margin:0}
-.signature{font-family:var(--serif);font-size:27px;color:var(--gold);margin-top:16px}
-.footer{border-top:1px solid var(--line);padding:24px;text-align:center;font-size:12px;color:#746b60;background:var(--paper-deep)}
-@media(max-width:600px){
- .header{height:70px;padding:0 18px}
- .header img{width:128px}
- .header .back{font-size:13px}
- main{padding:54px 22px 70px}
- h1{font-size:52px}
- .copy p{line-height:1.85}
-}
+.top-note{min-height:34px;display:flex;align-items:center;justify-content:center;background:#e9dfd2;color:#574633;font-size:12px;letter-spacing:.06em}
+.header{height:84px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,5vw,72px);background:rgba(250,247,241,.97)}
+.header img{width:clamp(140px,14vw,180px);max-height:56px;object-fit:contain}
+.header .back{font-size:15px;font-weight:600;color:#4e3d2a;border-bottom:1px solid #b8a58d;padding-bottom:4px}
+main{min-height:calc(100vh - 180px);display:grid;place-items:center;padding:80px 24px}
+.note{width:min(900px,100%);text-align:center}
+.kicker{font-size:13px;text-transform:uppercase;letter-spacing:.16em;color:var(--accent);font-weight:700}
+h1{font-family:'Italiana',Georgia,serif;font-size:clamp(44px,7vw,78px);font-weight:400;line-height:1.05;margin:18px 0 28px}
+.rule{width:56px;height:1px;background:#b8a58d;margin:0 auto 32px}
+.note p{font-size:clamp(17px,2vw,20px);line-height:1.9;color:#514a42;margin:0 auto 24px;max-width:820px;text-align:justify;text-justify:inter-word}
+.signature{margin-top:34px;font-family:'Italiana',Georgia,serif;font-size:30px;color:#806341}
+.footer{border-top:1px solid var(--line);padding:24px;text-align:center;font-size:13px;color:#746b60}
+@media(max-width:600px){.header{height:72px}.header img{width:130px}.header .back{font-size:13px}main{padding:56px 22px}.note p{text-align:justify;line-height:1.8}}
 </style>
 </head>
 <body>
-<div class="top-note">A note from the founders</div>
+<div class="top-note">Founder’s Note</div>
 <header class="header">
-  <a href="index.html" aria-label="OMIKA home"><img src="assets/omika-logo-transparent.png" alt="OMIKA"></a>
-  <a class="back" href="index.html">← Back to OMIKA</a>
+<a href="index.html" aria-label="Omika Couture home"><img src="assets/omika-logo-transparent.png" alt="Omika Couture"></a>
+<a class="back" href="index.html">← Back to Omika</a>
 </header>
 <main>
-  <article class="note">
-    <header class="intro">
-      <div class="kicker">The OMIKA story</div>
-      <h1>Where Elegance<br><em>meets Identity</em></h1>
-      <p class="lead">OMIKA is not just a label; it is our expression of art, passion and a belief that true elegance never goes out of style.</p>
-      <div class="divider" aria-hidden="true"></div>
-    </header>
-
-    <section class="copy" aria-label="The founders' vision">
-      <p>As founders, Samaaira &amp; Tusharr bring together a vision to create a luxury label representing contemporary elegance and traditional craftsmanship.</p>
-
-      <p>As a founder and designer, my journey with OMIKA is deeply personal. Every collection depicts a story—my inspirations. I envisioned a label that celebrates understated luxury, redefined aesthetics, the finest fabrication and the beauty of individuality.</p>
-
-      <p>A passion for fashion, alongside Tushar’s expertise in jewellery design and retail, helped to launch our first flagship store in Gitorini—a story with every detail celebrating individuality, sophistication and the art of dressing.</p>
-
-      <div class="closing">
-        <p>At OMIKA, we aspire to creativity—the internal mirror of spiritual beauty.</p>
-        <div class="signature">Samaaira &amp; Tusharr</div>
-      </div>
-    </section>
-  </article>
+<article class="note">
+<div class="kicker">A note from the founders</div>
+<h1>Every detail begins<br>with a feeling.</h1>
+<div class="rule"></div>
+<p>As founders, Samaaira &amp; Tusharr bring together a shared vision to create a luxury label that represents contemporary elegance and traditional craftsmanship.</p>
+<p>As a founder and designer, my journey with OMIKA is deeply personal. Every collection tells a story—one shaped by my inspirations. I envisioned a label that celebrates understated luxury, redefined aesthetics, the finest fabrics and the beauty of individuality.</p>
+<p>A shared passion for fashion, complemented by Tushar’s expertise in jewellery design and retail, inspired us to launch our first flagship store in Gitorini. Every detail reflects our philosophy of celebrating individuality, sophistication and the art of dressing.</p>
+<div class="signature">With warmth,<br>Samaaira</div>
+</article>
 </main>
-<footer class="footer">© 2026 OMIKA · All rights reserved</footer>
+<footer class="footer">© 2026 Omika Couture · All rights reserved</footer>
 </body>
 </html>
