@@ -502,6 +502,14 @@ body{background-color:#f8f7f3!important}
 </style>
 
 
+
+<style id="omika-customer-login-button">
+.login-button{display:inline-flex!important;align-items:center!important;justify-content:center!important;min-height:38px!important;padding:0 16px!important;border:1px solid #806341!important;background:transparent!important;color:#574633!important;font-family:var(--sans)!important;font-size:13px!important;font-weight:600!important;letter-spacing:.015em!important;white-space:nowrap!important;transition:background .2s ease,color .2s ease,border-color .2s ease!important}
+.login-button:hover,.login-button:focus-visible{background:#806341!important;border-color:#806341!important;color:#fffdf9!important}
+@media(max-width:1280px){.nav .right{gap:7px!important}.login-button{padding:0 12px!important}}
+@media(max-width:720px){.nav .right{gap:4px!important}.login-button{min-height:32px!important;padding:0 9px!important;font-size:11px!important}}
+</style>
+
 <!-- Omika legal policy pages linked in footer. -->
 </head>
 <body>
@@ -521,7 +529,7 @@ body{background-color:#f8f7f3!important}
   <div class="nav-group right">
    <button class="icon-button" id="searchToggle" aria-label="Search collections" aria-expanded="false"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button>
    <button class="icon-button saved-toggle" id="savedToggle" aria-label="Saved looks" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><path d="M20.4 8.8c0 5.1-8.4 10.1-8.4 10.1S3.6 13.9 3.6 8.8a4.3 4.3 0 0 1 8.4-1.3 4.3 4.3 0 0 1 8.4 1.3Z"/></svg><span class="saved-count" id="savedCount" hidden>0</span></button>
-   <a class="icon-button bag-link" href="cart/index.html" id="bagButton" aria-label="Open shopping bag"><svg viewBox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg><span class="saved-count bag-count" data-cart-count hidden>0</span></a>
+   <a class="icon-button bag-link" href="cart/index.html" id="bagButton" aria-label="Open shopping bag"><svg viewBox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg><span class="saved-count bag-count" data-cart-count hidden>0</span></a><a class="login-button" href="account.html#sign-in" aria-label="Customer login">Login</a>
   </div>
  </nav>
  <div class="mobile-menu" id="mobileMenu"><a href="adah/index.html">Adah</a><a href="rasika/index.html">Rasika</a><a href="https://www.instagram.com/omikaofficial.in/" target="_blank" rel="noopener">Celebrity Closet</a></div>
@@ -629,7 +637,7 @@ END DISABLED SECTION -->
 </section></main>
 <footer class="site-footer"><div class="footer-main">
 <div class="footer-brand"><a href="#top" aria-label="Back to Omika home"><img src="assets/omika-logo-transparent.png" alt="Omika Couture" width="1136" height="280" loading="lazy"></a><p>Contemporary Indian wear, shaped by expressive colour, considered details and the art of dressing beautifully.</p></div>
-<div class="footer-column"><h2>Quick Links</h2><ul><li><a href="https://belonglabel.in/search">Search</a></li><li><a href="https://belonglabel.in/account">My Account</a></li><li><a href="https://belonglabel.in/pages/about-belong">About Belong</a></li><li><a href="https://belonglabel.in/pages/contact">Contact Us</a></li></ul></div>
+<div class="footer-column"><h2>Quick Links</h2><ul><li><a href="#top" aria-label="Return to the top of the page">Search</a></li><li><a href="account.html">My Account</a></li><li><a href="founder-note.html">About Omika</a></li><li><a href="https://wa.me/919997474682?text=Hello%20Omika%20team%2C%20I%20would%20like%20to%20get%20in%20touch." target="_blank" rel="noopener noreferrer">Contact Us</a></li></ul></div>
 <div class="footer-column"><h2>Policies</h2><ul><li><a href="shipping-policy.html">Shipping Policy</a></li><li><a href="returns-exchange.html">Returns &amp; Exchange</a></li><li><a href="terms-conditions.html">Terms &amp; Conditions</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="cancellation-policy.html">Cancellation Policy</a></li></ul></div>
 <div class="footer-column footer-newsletter" id="newsletter"><h2>Subscribe to our Emails</h2><p>Don't Miss Updates On Latest Discounts, New Products Additions, Industry Updates, Trends</p><form class="newsletter-form" id="omikaEmailSignup"><label class="sr-only" for="newsletterEmail">Email address</label><input id="newsletterEmail" type="email" name="email" placeholder="Your email address" autocomplete="email" required><button type="submit" aria-label="Subscribe to emails">Subscribe ↗</button></form><p class="newsletter-note" id="newsletterNote" aria-live="polite">Join the Omika mailing list.</p></div>
 </div><div class="footer-lower"><div class="payment-logos" aria-label="Payment methods"><span class="pay-logo">VISA</span><span class="pay-logo amex">AMEX</span><span class="master-mark" aria-label="Mastercard"></span><span class="pay-logo rupay">RuPay</span><span class="pay-logo upi">UPI</span><span class="pay-logo">PayPal</span></div><div class="footer-social"><a href="https://www.instagram.com/omikaofficial.in/" target="_blank" rel="noopener">Instagram ↗</a></div><div class="copyright">© <span id="year">2026</span> Omika Couture · All rights reserved</div></div></footer>

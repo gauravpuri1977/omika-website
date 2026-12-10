@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#faf7f1">
+<title>My Account | OMIKA Couture</title>
+<meta name="description" content="Create or access your OMIKA customer account.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Italiana&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#faf7f1;--white:#fffdf9;--ink:#24211d;--muted:#655d54;--gold:#806341;--line:#e5ddd2;--soft:#f0eae1;--serif:'Italiana',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,input{font:inherit}
+.topbar{height:82px;padding:0 clamp(20px,5vw,72px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:rgba(250,247,241,.96)}
+.logo img{display:block;width:clamp(135px,14vw,180px);height:auto;max-height:52px;object-fit:contain}.top-links{display:flex;align-items:center;gap:26px;font-size:13px;font-weight:600;color:#51483f}.top-links a:hover{color:var(--gold)}.top-links .login-active{padding:10px 16px;border:1px solid var(--gold);color:var(--gold)}
+main{width:min(1160px,calc(100% - 40px));margin:0 auto;padding:68px 0 82px}.page-intro{text-align:center;max-width:680px;margin:0 auto 42px}.eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:700}
+h1{font:normal clamp(42px,6vw,66px)/1.05 var(--serif);margin:12px 0 14px}.page-intro p{margin:0;color:var(--muted);font-size:15px;line-height:1.8}
+.account-layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.75fr);gap:24px;align-items:start}.account-card,.benefits-card{background:var(--white);border:1px solid var(--line);padding:clamp(24px,4vw,42px)}
+.account-card h2,.benefits-card h2{font:normal 31px/1.1 var(--serif);margin:0 0 10px}.card-intro{margin:0 0 26px;color:var(--muted);font-size:13px;line-height:1.7}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px 16px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}
+label{font-size:12px;font-weight:600;color:#4d463d}input[type="text"],input[type="email"],input[type="tel"],input[type="password"]{width:100%;height:47px;padding:0 13px;border:1px solid #d9d0c4;background:#fffefa;color:var(--ink);outline:none;border-radius:0;font-size:14px}input:focus{border-color:var(--gold);box-shadow:0 0 0 2px rgba(128,99,65,.10)}
+.check-row{display:flex;align-items:flex-start;gap:9px;margin:19px 0 21px;color:var(--muted);font-size:12px;line-height:1.6}.check-row input{margin-top:3px;accent-color:var(--gold)}.check-row a,.inline-link{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+.primary-button{width:100%;min-height:49px;border:1px solid var(--gold);background:var(--gold);color:#fffdf9;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}.primary-button:hover{background:#6d5234}.form-status{min-height:20px;margin:14px 0 0;color:#6b5237;font-size:12px;line-height:1.6}
+.benefits-card{background:var(--soft)}.benefits-card h2{font-size:29px}.benefits-card h2.benefit-heading{margin-top:0}.login-form{display:grid;gap:14px;margin-top:16px}.account-divider{height:1px;background:#d9cfc1;margin:26px 0}.benefits-card>p{font-size:13px;line-height:1.75;color:var(--muted);margin:0 0 22px}.benefit-list{list-style:none;margin:0;padding:0;display:grid;gap:17px}.benefit-list li{display:flex;gap:12px;align-items:flex-start;font-size:13px;line-height:1.6;color:#4f493f}.benefit-list li span{color:var(--gold);font-size:17px;line-height:1}
+.support-box{margin-top:28px;padding-top:22px;border-top:1px solid #d9cfc1}.support-box p{font-size:12px;color:var(--muted);line-height:1.7;margin:0 0 13px}.whatsapp-link{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 15px;border:1px solid var(--gold);color:var(--gold);font-size:12px;font-weight:700}.whatsapp-link:hover{background:var(--gold);color:white}
+.site-footer{padding:22px 20px;text-align:center;border-top:1px solid var(--line);color:#766d62;font-size:11px}
+@media(max-width:780px){main{padding:48px 0 58px}.account-layout{grid-template-columns:1fr}.benefits-card{order:2}}
+@media(max-width:520px){.topbar{height:70px;padding:0 16px}.top-links{gap:12px;font-size:11px}.top-links .about-link{display:none}.top-links .login-active{padding:8px 10px}main{width:calc(100% - 28px)}.page-intro{margin-bottom:28px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.account-card,.benefits-card{padding:23px 19px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="logo" href="index.html" aria-label="OMIKA home"><img src="assets/omika-logo-transparent.png" alt="OMIKA Couture"></a>
+  <nav class="top-links" aria-label="Account navigation"><a class="about-link" href="founder-note.html">About Omika</a><a href="index.html">Continue shopping</a><a class="login-active" href="#create-account">My Account</a></nav>
+</header>
+<main>
+  <section class="page-intro"><div class="eyebrow">A more personal Omika experience</div><h1>Your Omika Account</h1><p>Create an account to make your future visits easier. Keep your contact and delivery details together and, once account services are connected, access your orders and saved preferences in one place.</p></section>
+  <div class="account-layout">
+    <section class="account-card" id="create-account" aria-labelledby="create-title">
+      <h2 id="create-title">Create an account</h2><p class="card-intro">Share a few details to set up your customer profile.</p>
+      <form id="registerForm" novalidate>
+        <div class="form-grid">
+          <div class="field full"><label for="fullName">Full name</label><input id="fullName" name="fullName" type="text" autocomplete="name" placeholder="Enter your full name" required></div>
+          <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+          <div class="field"><label for="mobile">Mobile number</label><input id="mobile" name="mobile" type="tel" autocomplete="tel" placeholder="+91" required></div>
+          <div class="field"><label for="password">Create password</label><input id="password" name="password" type="password" autocomplete="new-password" placeholder="Create a password" minlength="8" required></div>
+          <div class="field"><label for="confirmPassword">Confirm password</label><input id="confirmPassword" name="confirmPassword" type="password" autocomplete="new-password" placeholder="Re-enter your password" minlength="8" required></div>
+        </div>
+        <label class="check-row" for="termsConsent"><input id="termsConsent" name="termsConsent" type="checkbox" required><span>I agree to the <a href="terms-conditions.html">Terms &amp; Conditions</a> and acknowledge the <a href="privacy-policy.html">Privacy Policy</a>.</span></label>
+        <button class="primary-button" type="submit">Create account</button>
+        <p class="form-status" id="registerStatus" role="status" aria-live="polite">Account registration is not connected yet. This page does not submit or store your details.</p>
+      </form>
+    </section>
+    <aside class="benefits-card" id="sign-in">
+      <h2>Already have an account?</h2><p class="card-intro">Sign in to your customer account.</p>
+      <form id="loginForm" class="login-form" novalidate>
+        <div class="field"><label for="loginEmail">Email address</label><input id="loginEmail" name="loginEmail" type="email" autocomplete="username" placeholder="you@example.com" required></div>
+        <div class="field"><label for="loginPassword">Password</label><input id="loginPassword" name="loginPassword" type="password" autocomplete="current-password" placeholder="Enter your password" required></div>
+        <button class="primary-button" type="submit">Login</button>
+        <p class="form-status" id="loginStatus" role="status" aria-live="polite">Customer sign-in is not connected yet. Your details will not be submitted or stored.</p>
+      </form>
+      <div class="account-divider"></div>
+      <h2 class="benefit-heading">Your Omika profile</h2><p>When customer accounts are enabled, your profile is intended to make shopping and order management more convenient.</p>
+      <ul class="benefit-list"><li><span>✦</span><span>Keep your name, email and mobile number together.</span></li><li><span>✦</span><span>Manage delivery details for future purchases.</span></li><li><span>✦</span><span>View order updates and purchase history.</span></li><li><span>✦</span><span>Return to your favourite Omika looks with ease.</span></li></ul>
+      <div class="support-box"><p>Need help with an order or have a question about your account? Our team can assist you on WhatsApp.</p><a class="whatsapp-link" href="https://wa.me/919997474682?text=Hello%20Omika%20team%2C%20I%20need%20help%20with%20my%20customer%20account." target="_blank" rel="noopener noreferrer">Chat with Omika ↗</a></div>
+    </aside>
+  </div>
+</main>
+<footer class="site-footer">© <span id="year"></span> OMIKA Couture · All rights reserved</footer>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+document.getElementById('loginForm').addEventListener('submit', function(event){
+  event.preventDefault();
+  if (!event.currentTarget.reportValidity()) return;
+  document.getElementById('loginStatus').textContent = 'Customer sign-in is not active yet. Your details have not been submitted or stored. Please contact Omika on WhatsApp for assistance.';
+});
+document.getElementById('registerForm').addEventListener('submit', function(event){
+  event.preventDefault();
+  const form = event.currentTarget;
+  const status = document.getElementById('registerStatus');
+  const password = document.getElementById('password').value;
+  const confirmPassword = document.getElementById('confirmPassword').value;
+  if (!form.reportValidity()) return;
+  if (password !== confirmPassword) {
+    status.textContent = 'The passwords do not match. Please check and try again.';
+    document.getElementById('confirmPassword').focus();
+    return;
+  }
+  status.textContent = 'Thank you. Online account creation is not active yet, so your details have not been submitted or stored. Please contact Omika on WhatsApp for assistance.';
+});
+</script>
+</body>
+</html>
