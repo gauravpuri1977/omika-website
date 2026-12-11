@@ -115,9 +115,10 @@
     }
   ],
   "changed_existing_paths": [
-    "index.html",
     "adah/index.html",
-    "cart/index.html"
+    "cart/index.html",
+    "products/*.html",
+    "assets/omika-whatsapp.js"
   ],
   "new_assets": [
     "assets/omika-refresh.css",
@@ -125,8 +126,27 @@
     "assets/adah-products.json",
     "assets/pure-fabrics.png",
     "assets/worldwide-shipping.png",
-    "assets/customisation-available.png"
+    "assets/customisation-available.png",
+    "assets/omika-light-commerce.css"
   ],
   "whatsapp_number": "+91 9997474682",
-  "delivery_checker": "removed"
+  "delivery_checker": "removed",
+  "theme": "Warm light editorial theme aligned to the current homepage: #faf7f1 / #24211d / #806341",
+  "listing_updates": [
+    "Removed the product-count label and product-type filter chips.",
+    "Retained keyword search and price sorting.",
+    "Added a floating back-to-top control."
+  ],
+  "product_page_updates": [
+    "Aligned announcement bar, header, burger menu, desktop navigation, login and footer with the current homepage.",
+    "Changed the primary purchase CTA label to Buy Now while retaining WhatsApp handoff behaviour.",
+    "Added separate upper- and lower-garment size-chart dialogs.",
+    "Retained the Pure Fabrics, Worldwide Shipping and Customisation Available graphics."
+  ],
+  "size_chart_note": "Chart values are indicative body measurements in inches, not Omika-approved garment measurements; confirm with Omika before production.",
+  "cart_updates": [
+    "Aligned announcement bar, header, burger menu, desktop navigation, login and footer with the current homepage.",
+    "Applied the warm light editorial palette and typography.",
+    "Preserved existing WhatsApp cart handoff and quantity/removal behaviour."
+  ]
 }

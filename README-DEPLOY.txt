@@ -1,75 +1,77 @@
-OMIKA COUTURE — UPDATED DEPLOYMENT PACKAGE
-==========================================
+OMIKA COUTURE — LIGHT THEME COMMERCE UPDATE
+=============================================
 
-This is a deployment overlay for the existing GitHub Pages repository:
+This is an updated deployment overlay for the existing GitHub Pages repository:
 https://github.com/gauravpuri1977/omika-website
 
-It contains every changed or newly created file for this update. It does not duplicate unchanged production assets already in the repository.
+It builds on the corrected homepage deployment package. The homepage file is included unchanged;
+the Adah listing, all 16 product pages and the cart have been aligned to the current homepage.
 
-WHAT THIS PACKAGE UPDATES
+WHAT THIS UPDATE CHANGES
+------------------------
+1. Adah listing (adah/index.html)
+   - Matches the homepage Founder’s Note top bar, navigation header, burger menu, logo,
+     login and footer.
+   - Uses the current warm light palette and the homepage's DM Sans / Italiana typography.
+   - Removes the product-count label and the four product-type filter chips.
+   - Retains product search and price sorting.
+   - Adds a floating up-arrow that appears after scrolling and smoothly returns to the top.
+
+2. Product pages (products/*.html — all 16 pages)
+   - Matches the homepage top bar, header, desktop navigation, burger menu, login and footer.
+   - Uses the same warm light palette, fonts, surfaces and accent colour.
+   - Changes the primary CTA label to “Buy Now”; the action still opens the WhatsApp enquiry
+     for the selected product and selected upper/lower sizes.
+   - Adds separate “Size chart” controls for upper and lower garments.
+   - Retains the three promise graphics: Pure Fabrics, Worldwide Shipping and
+     Customisation Available.
+   - Keeps separate upper/lower size selection, quantity, custom-size notes, policy links,
+     and the “More from Adah” suggestions.
+
+3. Cart (cart/index.html)
+   - Matches the homepage top bar, header, burger menu, login and footer.
+   - Uses the same warm light theme and typography.
+   - Preserves the existing cart contents, quantity controls, remove action and WhatsApp handoff.
+
+4. Shared assets
+   - assets/omika-light-commerce.css: light theme and homepage-aligned commerce layout.
+   - assets/omika-whatsapp.js: menu, size-chart, newsletter-feedback and back-to-top interactions,
+     plus the existing WhatsApp cart/product behaviour.
+
+SIZE CHART IMPORTANT NOTE
 -------------------------
-1. index.html
-   - Restores a visible Login / My Account link to account.html#sign-in.
-   - Shows named Adah product cards instead of product codes.
-   - Makes product cards open individual product detail pages.
-   - View all Adah pieces opens adah/index.html.
+The supplied product workbook contains size labels (XS, S, M, L, XL, Custom), but it does not
+contain numeric body or garment measurements. To make the size-chart interaction reviewable,
+this build uses clearly labelled indicative body measurements in inches:
 
-2. adah/index.html
-   - Replaces the six-item/sample listing with all 16 Adah products from the supplied Excel workbook.
-   - Adds search, product-type filters and price sorting.
-   - Product cards show descriptive names, colours and prices, not SKUs.
+Upper garment: bust, waist and shoulder.
+Lower garment: waist and hip.
 
-3. products/<product-slug>.html (16 new pages)
-   - Individual detail pages for all 16 Adah products.
-   - Separate upper-garment and lower-garment size selectors (XS, S, M, L, XL, Custom).
-   - Product descriptions, set includes, colour and care instructions are based on the Excel catalogue.
-   - Removes the “Material & craftsmanship” and “Fit & size” sections.
-   - Links Shipping, Returns & Exchanges and Cancellation policies.
-   - Retains a “More from Adah” section with four other products on each page.
-   - Uses the three icon-and-caption lockups cropped from the screenshot supplied in this conversation.
-
-4. cart/index.html and assets/omika-whatsapp.js
-   - Removes the delivery PIN-code checker and all demo-checkout content.
-   - Buy Now opens WhatsApp for the selected single product.
-   - The bag can hold multiple products and opens one WhatsApp enquiry containing all selected items.
-   - WhatsApp destination: +91 9997474682.
-   - Cart items retain upper/lower sizes, quantity and optional custom measurement notes.
-
-5. assets/omika-refresh.css, assets/adah-products.json and three promise-logo PNGs
-   - New styling additions, catalogue data and the screenshot-derived promise graphics.
+These are not verified Omika measurements and are not garment measurements. Please replace
+or approve the values with Omika's final size chart before the pages are published for sales.
 
 DEPLOYMENT
 ----------
-1. Download and unzip this package.
-2. Copy the contents of the unzipped folder into the ROOT of the existing omika-website repository.
-3. Preserve the folder structure. Allow the three existing paths to be replaced:
-   - index.html
-   - adah/index.html
-   - cart/index.html
-4. Add the new products/*.html and assets/* files.
-5. Commit and push the changes to the repository's main branch (or your chosen deployment branch).
-6. Wait for GitHub Pages to publish, then test the homepage, Adah listing, each product page, bag and WhatsApp handoff.
+1. Unzip this package.
+2. Copy the contents into the ROOT of the existing omika-website repository.
+3. Preserve the folder structure and allow the updated files to replace their matching paths.
+4. Preserve the existing root CNAME; this package does not include or replace it.
+5. Keep all existing repository assets listed below.
+6. Commit and push only when you are ready to deploy.
 
 UNCHANGED FILES REQUIRED FROM THE EXISTING REPOSITORY
 -----------------------------------------------------
-The package intentionally reuses existing assets and pages. Keep these in place:
 - assets/omika-logo-transparent.png
 - assets/shop.css
-- assets/film-silhouette.mp4, film-details.mp4, film-feeling.mp4, film-entrance.mp4
-- assets/poster-silhouette.jpg, poster-details.jpg, poster-feeling.jpg, poster-entrance.jpg
-- Adah/Images/OM-1009.jpg.webp, OM-1026.jpg.webp, OM-1027.jpg.webp, OM-1028.jpg.webp,
-  OM-1029.jpg.webp, OM-1030.jpg.webp, OM-1034.jpg.webp, OM-1035.jpg.webp,
-  OM-1110.jpg.webp, OM-1111.jpg.webp, OM-1112.jpg.webp, OM-1113.jpg.webp,
-  OM-1114.jpg.webp, OM-1115.jpg.webp, OM-1116.jpg.webp, OM-1117.jpg.webp
-- account.html, rasika/index.html and the existing policy pages.
+- Existing product images in Adah/Images/
+- Existing homepage videos/posters and editorial assets
+- account.html, rasika/index.html, founder-note.html and policy pages
 
-CATALOGUE IMAGE NOTE
---------------------
-The workbook row for OM-1035 lists OM-1036 as its image filename. The existing repository's Adah/Images folder contains OM-1035.jpg.webp and does not contain OM-1036.jpg.webp. This package uses OM-1035.jpg.webp to match the product SKU and the actual repository asset.
-
-IMPORTANT FUNCTIONAL NOTES
---------------------------
-- DTDC serviceability lookup has been removed completely, as requested. No PIN-code check is displayed.
-- WhatsApp ordering is a customer enquiry/order handoff; the website does not take payment or create a carrier shipment.
-- The Login link is restored and points to the existing account page. The account page's authentication service itself remains unconnected.
-- The three promise graphics are taken from the screenshot provided and are not redesigned artwork.
+FUNCTIONAL NOTES
+----------------
+- No files have been changed directly in GitHub; this is a deployment package only.
+- The product “Buy Now” action continues to open WhatsApp at +91 9997474682.
+- The cart continues to send the selected items and sizes to WhatsApp.
+- The website does not process online payment or create a carrier shipment.
+- The newsletter form displays a setup notice; connect it to an email marketing platform to activate subscriptions.
+- The DTDC serviceability checker remains removed.

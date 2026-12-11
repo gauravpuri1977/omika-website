@@ -91,12 +91,64 @@
   $('#qtyPlus')?.addEventListener('click',()=>{const field=$('#productQuantity');if(field)field.value=String(Math.min(10,(parseInt(field.value||'1',10)||1)+1));});
   $('#commerceMenuToggle')?.addEventListener('click',()=>{
     const menu=$('#commerceMobileMenu'); if(!menu)return;
-    const open=menu.classList.toggle('open'); $('#commerceMenuToggle').setAttribute('aria-expanded',String(open));
+    const button=$('#commerceMenuToggle');
+    const open=menu.classList.toggle('open');
+    button.setAttribute('aria-expanded',String(open));
+    button.setAttribute('aria-label',open?'Close menu':'Open menu');
   });
+  $$('#commerceMobileMenu a').forEach(link=>link.addEventListener('click',()=>{
+    $('#commerceMobileMenu')?.classList.remove('open');
+    $('#commerceMenuToggle')?.setAttribute('aria-expanded','false');
+    $('#commerceMenuToggle')?.setAttribute('aria-label','Open menu');
+  }));
   document.addEventListener('keydown',event=>{
     if(event.key==='Escape'){
       $('#commerceMobileMenu')?.classList.remove('open');
       $('#commerceMenuToggle')?.setAttribute('aria-expanded','false');
+      $('#commerceMenuToggle')?.setAttribute('aria-label','Open menu');
+      $$('[data-size-chart-modal]').forEach(modal=>modal.hidden=true);
+      document.body.classList.remove('size-chart-open');
+    }
+  });
+
+  // Separate upper- and lower-garment size charts.
+  function closeSizeChart(modal){
+    if(modal)modal.hidden=true;
+    if(!$$('[data-size-chart-modal]:not([hidden])').length)document.body.classList.remove('size-chart-open');
+  }
+  $$('[data-open-size-chart]').forEach(button=>button.addEventListener('click',()=>{
+    const modal=$(`[data-size-chart-modal="${button.dataset.openSizeChart}"]`);
+    if(!modal)return;
+    $$('[data-size-chart-modal]').forEach(other=>other.hidden=true);
+    modal.hidden=false;
+    document.body.classList.add('size-chart-open');
+    modal.querySelector('[data-close-size-chart]')?.focus();
+  }));
+  $$('[data-close-size-chart]').forEach(button=>button.addEventListener('click',()=>closeSizeChart(button.closest('[data-size-chart-modal]'))));
+  $$('[data-size-chart-modal]').forEach(modal=>modal.addEventListener('click',event=>{
+    if(event.target===modal)closeSizeChart(modal);
+  }));
+
+  // Homepage-style back-to-top control on the Adah listing.
+  const backToTop=$('#backToTop');
+  function updateBackToTop(){backToTop?.classList.toggle('visible',window.scrollY>500);}
+  if(backToTop){
+    window.addEventListener('scroll',updateBackToTop,{passive:true});
+    updateBackToTop();
+    backToTop.addEventListener('click',()=>{
+      const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({top:0,behavior:reduced?'auto':'smooth'});
+    });
+  }
+
+  // Newsletter visual feedback; connect the form to an email platform to activate subscriptions.
+  const newsletterForm=$('#omikaEmailSignup'), newsletterNote=$('#newsletterNote');
+  newsletterForm?.addEventListener('submit',event=>{
+    event.preventDefault();
+    if(!newsletterForm.reportValidity())return;
+    if(newsletterNote){
+      newsletterNote.textContent='Thank you. Connect this form to Omika’s email marketing platform to activate subscriptions.';
+      newsletterNote.classList.add('visible');
     }
   });
 
