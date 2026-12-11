@@ -1,0 +1,16 @@
+OMIKA HOMEPAGE UPDATE — DEPLOYMENT NOTES
+
+1. Replace the existing root index.html with this package's index.html.
+2. Upload the complete Adah/Images folder to the website root, preserving the folder name and image filenames.
+3. Replace the five root policy pages with the included versions:
+   - shipping-policy.html
+   - returns-exchange.html
+   - terms-conditions.html
+   - privacy-policy.html
+   - cancellation-policy.html
+4. Keep the existing assets, products, adah, rasika, cart and other website folders in place.
+5. The homepage now displays four Adah products: OM-1034, OM-1009, OM-1026 and OM-1027.
+6. The Rasika product section has been removed from the homepage. The burger menu now opens as a vertical dropdown at the top-left with five placeholder options.
+7. All 16 supplied product images are included in Adah/Images. The homepage uses the four images matching the four listed product codes.
+
+The ZIP contains only the updated homepage, the five updated policy pages and the new Adah/Images assets. It does not include or replace the rest of the existing website.
