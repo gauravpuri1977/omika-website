@@ -1,0 +1,40 @@
+
+/* Omika deployment refresh — additions layered over the existing commerce stylesheet */
+.commerce-nav .commerce-login{display:inline-flex;align-items:center;justify-content:center;padding:9px 14px;border:1px solid var(--shop-sage);color:var(--shop-sage);white-space:nowrap}
+.commerce-nav .commerce-login:hover{background:var(--shop-sage);color:var(--shop-ink)}
+.product-colour{display:flex;justify-content:space-between;gap:16px;margin:0;color:#9da697;font-size:10px;line-height:1.7}
+.product-colour strong{font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:#cbd2c4}
+.product-size-block{margin:20px 0 18px}
+.product-size-block .option-label{margin-bottom:11px}
+.product-size-block .option-label strong{font-weight:600}
+.product-size-block .size-options{gap:8px}
+.product-size-block .size-option{min-width:45px;padding:0 9px}
+.product-size-block .size-option[aria-pressed="true"]{background:var(--shop-sage);border-color:var(--shop-sage);color:var(--shop-ink)}
+.product-size-block .custom-size-option{width:auto;min-width:76px}
+.custom-size-notes{margin:14px 0 4px}
+.custom-size-notes[hidden]{display:none!important}
+.custom-size-notes label{display:block;color:#cbd2c4;font-size:9px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+.custom-size-notes label span{color:#8d9988;letter-spacing:0;text-transform:none}
+.custom-size-notes textarea{display:block;width:100%;min-height:74px;resize:vertical;padding:11px 12px;border:1px solid var(--shop-line);background:transparent;color:var(--shop-bone);font:11px var(--shop-sans)}
+.custom-size-notes textarea::placeholder{color:#778272}
+.product-trust.promise-strip{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:24px}
+.product-trust.promise-strip .trust-item{display:flex;align-items:center;justify-content:center;min-height:145px;padding:6px;background:#f8f7f3;border:1px solid #e5ddd2}
+.product-trust.promise-strip .trust-item img{display:block;width:100%;height:132px;max-width:100%;object-fit:contain}
+.product-accordions a{color:var(--shop-sage);text-decoration:underline;text-underline-offset:3px}
+.product-accordions a:hover{color:#e4ebdd}
+.cart-summary .commerce-note{margin:18px 0}
+.cart-summary [data-whatsapp-cart]{margin-top:8px}
+.cart-line-meta{line-height:1.9}
+.cart-line-title:hover{color:var(--shop-sage)}
+.product-card-info h2{overflow-wrap:anywhere}
+.product-card-tag{z-index:2}
+.inventory-empty[hidden]{display:none!important}
+.commerce-mobile-menu a:hover{color:var(--shop-sage)}
+@media(max-width:650px){
+ .commerce-nav .commerce-login{padding:7px 9px}
+ .product-trust.promise-strip{gap:6px}
+ .product-trust.promise-strip .trust-item{min-height:104px;padding:4px}
+ .product-trust.promise-strip .trust-item img{height:94px}
+ .product-size-block .size-option{min-width:39px;height:40px}
+ .product-size-block .custom-size-option{min-width:68px}
+}

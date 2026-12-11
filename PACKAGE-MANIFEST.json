@@ -1,0 +1,132 @@
+{
+  "product_count": 16,
+  "products": [
+    {
+      "sku": "OM-1034",
+      "name": "Grey-Purple Banarasi Corset & Skirt Set",
+      "price_inr": 36000,
+      "page": "products/grey-purple-banarasi-corset-skirt-set.html",
+      "image": "Adah/Images/OM-1034.jpg.webp"
+    },
+    {
+      "sku": "OM-1009",
+      "name": "Black & Red Woven Silk Shirt & Palazzo Set",
+      "price_inr": 18000,
+      "page": "products/black-red-woven-silk-shirt-palazzo-set.html",
+      "image": "Adah/Images/OM-1009.jpg.webp"
+    },
+    {
+      "sku": "OM-1026",
+      "name": "Onion Pink & Green Brocade Kurta Set",
+      "price_inr": 40000,
+      "page": "products/onion-pink-green-brocade-kurta-set.html",
+      "image": "Adah/Images/OM-1026.jpg.webp"
+    },
+    {
+      "sku": "OM-1027",
+      "name": "Silver Grey Brocade Kurta Set",
+      "price_inr": 40000,
+      "page": "products/silver-grey-brocade-kurta-set.html",
+      "image": "Adah/Images/OM-1027.jpg.webp"
+    },
+    {
+      "sku": "OM-1028",
+      "name": "Green Monga Silk Ankle Palazzo Set",
+      "price_inr": 30000,
+      "page": "products/green-monga-silk-ankle-palazzo-set.html",
+      "image": "Adah/Images/OM-1028.jpg.webp"
+    },
+    {
+      "sku": "OM-1029",
+      "name": "Rust Monga Silk Ankle Palazzo Set",
+      "price_inr": 30000,
+      "page": "products/rust-monga-silk-ankle-palazzo-set.html",
+      "image": "Adah/Images/OM-1029.jpg.webp"
+    },
+    {
+      "sku": "OM-1030",
+      "name": "Beige Multicolour Handwoven Kurta Set",
+      "price_inr": 28000,
+      "page": "products/beige-multicolour-handwoven-kurta-set.html",
+      "image": "Adah/Images/OM-1030.jpg.webp"
+    },
+    {
+      "sku": "OM-1035",
+      "name": "Grey & Mustard Banarasi Corset & Skirt Set",
+      "price_inr": 36000,
+      "page": "products/grey-mustard-banarasi-corset-skirt-set.html",
+      "image": "Adah/Images/OM-1035.jpg.webp"
+    },
+    {
+      "sku": "OM-1110",
+      "name": "Purple & Neon Green Velvet Shirt & Pant Set",
+      "price_inr": 40000,
+      "page": "products/purple-neon-green-velvet-shirt-pant-set.html",
+      "image": "Adah/Images/OM-1110.jpg.webp"
+    },
+    {
+      "sku": "OM-1111",
+      "name": "Magenta & Cherry Red Velvet Shirt & Pant Set",
+      "price_inr": 40000,
+      "page": "products/magenta-cherry-red-velvet-shirt-pant-set.html",
+      "image": "Adah/Images/OM-1111.jpg.webp"
+    },
+    {
+      "sku": "OM-1112",
+      "name": "Rust Orange Chanderi Kurta & Salwar Set",
+      "price_inr": 23000,
+      "page": "products/rust-orange-chanderi-kurta-salwar-set.html",
+      "image": "Adah/Images/OM-1112.jpg.webp"
+    },
+    {
+      "sku": "OM-1113",
+      "name": "Grey-Purple Lurex Bandhej Corset & Skirt Set",
+      "price_inr": 23000,
+      "page": "products/grey-purple-lurex-bandhej-corset-skirt-set.html",
+      "image": "Adah/Images/OM-1113.jpg.webp"
+    },
+    {
+      "sku": "OM-1114",
+      "name": "Mehendi Green & Rust Batik Kurta Set",
+      "price_inr": 35000,
+      "page": "products/mehendi-green-rust-batik-kurta-set.html",
+      "image": "Adah/Images/OM-1114.jpg.webp"
+    },
+    {
+      "sku": "OM-1115",
+      "name": "Grey & Fuchsia Batik Kurta Set",
+      "price_inr": 35000,
+      "page": "products/grey-fuchsia-batik-kurta-set.html",
+      "image": "Adah/Images/OM-1115.jpg.webp"
+    },
+    {
+      "sku": "OM-1116",
+      "name": "Magenta & Cherry Red Monga Silk Kurta Set",
+      "price_inr": 35000,
+      "page": "products/magenta-cherry-red-monga-silk-kurta-set.html",
+      "image": "Adah/Images/OM-1116.jpg.webp"
+    },
+    {
+      "sku": "OM-1117",
+      "name": "Neon Green Monga Silk Kurta Set",
+      "price_inr": 35000,
+      "page": "products/neon-green-monga-silk-kurta-set.html",
+      "image": "Adah/Images/OM-1117.jpg.webp"
+    }
+  ],
+  "changed_existing_paths": [
+    "index.html",
+    "adah/index.html",
+    "cart/index.html"
+  ],
+  "new_assets": [
+    "assets/omika-refresh.css",
+    "assets/omika-whatsapp.js",
+    "assets/adah-products.json",
+    "assets/pure-fabrics.png",
+    "assets/worldwide-shipping.png",
+    "assets/customisation-available.png"
+  ],
+  "whatsapp_number": "+91 9997474682",
+  "delivery_checker": "removed"
+}
