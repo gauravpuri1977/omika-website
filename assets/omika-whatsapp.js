@@ -191,18 +191,63 @@
     if(empty)empty.hidden=true;if(layout)layout.hidden=false;
     items.forEach((item,index)=>{
       const line=document.createElement('article');line.className='cart-line';
-      const image=document.createElement('img');image.src=item.image||'';image.alt=item.name||'Omika product';image.loading='lazy';image.addEventListener('error',()=>image.remove(),{once:true});
+
+      const image=document.createElement('img');
+      image.src=item.image||'';image.alt=item.name||'Omika product';image.loading='lazy';
+      image.addEventListener('error',()=>image.remove(),{once:true});
+
       const info=document.createElement('div');
-      const title=document.createElement('a');title.className='cart-line-title';title.href=item.href||'../adah/index.html';title.textContent=item.name||'Omika piece';
-      const meta=document.createElement('div');meta.className='cart-line-meta';meta.textContent=`SKU ${item.sku||''} · Upper ${item.upperSize||'—'} · Lower ${item.lowerSize||'—'} · ${item.collection||'Adah'}`;
-      if(item.customNotes){const note=document.createElement('div');note.className='cart-line-meta';note.textContent=`Custom notes: ${item.customNotes}`;info.append(note);}
+      const title=document.createElement('a');
+      title.className='cart-line-title';title.href=item.href||'../adah/index.html';
+      title.textContent=item.name||'Omika piece';
+
+      const meta=document.createElement('div');
+      meta.className='cart-line-meta';
+      meta.textContent=`SKU ${item.sku||'—'} · ${item.collection||'Adah'}`;
+
+      const sizes=document.createElement('div');
+      sizes.className='cart-line-sizes';
+      [['Upper garment',item.upperSize],['Lower garment',item.lowerSize]].forEach(([label,value])=>{
+        const chip=document.createElement('span');chip.className='cart-size-chip';
+        const sizeLabel=document.createElement('span');sizeLabel.textContent=label;
+        const sizeValue=document.createElement('strong');sizeValue.textContent=value||'Not selected';
+        chip.append(sizeLabel,sizeValue);sizes.append(chip);
+      });
+
+      let note=null;
+      if(item.customNotes){
+        note=document.createElement('div');note.className='cart-line-custom-note';
+        note.textContent=`Custom notes: ${item.customNotes}`;
+      }
+
       const controls=document.createElement('div');controls.className='cart-line-controls';
-      const minus=document.createElement('button');minus.type='button';minus.textContent='−';minus.setAttribute('aria-label',`Decrease quantity of ${item.name}`);minus.addEventListener('click',()=>changeQuantity(index,-1));
-      const quantity=document.createElement('span');quantity.textContent=String(item.qty||1);quantity.style.minWidth='18px';quantity.style.textAlign='center';
-      const plus=document.createElement('button');plus.type='button';plus.textContent='+';plus.setAttribute('aria-label',`Increase quantity of ${item.name}`);plus.addEventListener('click',()=>changeQuantity(index,1));
-      const remove=document.createElement('button');remove.type='button';remove.className='remove-line';remove.textContent='Remove';remove.addEventListener('click',()=>removeItem(index));
-      controls.append(minus,quantity,plus,remove);info.append(title,meta,controls);
-      const price=document.createElement('div');price.className='cart-line-price';price.textContent=money((Number(item.price)||0)*(Number(item.qty)||1));
+      const minus=document.createElement('button');minus.type='button';minus.textContent='−';
+      minus.setAttribute('aria-label',`Decrease quantity of ${item.name}`);
+      minus.addEventListener('click',()=>changeQuantity(index,-1));
+
+      const quantityLabel=document.createElement('span');
+      quantityLabel.className='cart-qty-label';quantityLabel.textContent='Qty';
+
+      const quantity=document.createElement('strong');
+      quantity.className='cart-quantity-value';quantity.textContent=String(item.qty||1);
+
+      const plus=document.createElement('button');plus.type='button';plus.textContent='+';
+      plus.setAttribute('aria-label',`Increase quantity of ${item.name}`);
+      plus.addEventListener('click',()=>changeQuantity(index,1));
+
+      const remove=document.createElement('button');remove.type='button';
+      remove.className='remove-line';remove.textContent='Remove';
+      remove.addEventListener('click',()=>removeItem(index));
+
+      controls.append(minus,quantityLabel,quantity,plus,remove);
+      info.append(title,meta,sizes);
+      if(note)info.append(note);
+      info.append(controls);
+
+      const price=document.createElement('div');
+      price.className='cart-line-price';
+      price.textContent=money((Number(item.price)||0)*(Number(item.qty)||1));
+
       line.append(image,info,price);list.append(line);
     });
     const subtotal=items.reduce((sum,item)=>sum+(Number(item.price)||0)*(Number(item.qty)||1),0);

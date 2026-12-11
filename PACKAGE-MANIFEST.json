@@ -118,7 +118,8 @@
     "adah/index.html",
     "cart/index.html",
     "products/*.html",
-    "assets/omika-whatsapp.js"
+    "assets/omika-whatsapp.js",
+    "index.html"
   ],
   "new_assets": [
     "assets/omika-refresh.css",
@@ -148,5 +149,18 @@
     "Aligned announcement bar, header, burger menu, desktop navigation, login and footer with the current homepage.",
     "Applied the warm light editorial palette and typography.",
     "Preserved existing WhatsApp cart handoff and quantity/removal behaviour."
+  ],
+  "brand_promise_assets": [
+    "assets/pure-fabrics.png",
+    "assets/worldwide-shipping.png",
+    "assets/customisation-available.png"
+  ],
+  "brand_promise_source": "Cropped from the user-supplied Screenshot 2026-12-11 at 8.06.25 AM.webp.",
+  "readability_updates": [
+    "Applied a consistent DM Sans body typeface with Italiana reserved for editorial/product display headings.",
+    "Increased Adah listing descriptions and prices to align with homepage product-card typography.",
+    "Increased size chart, size selection, Add to bag and Buy Now control sizes.",
+    "Increased cart selected-size and quantity visibility using distinct upper/lower size chips.",
+    "Increased the WhatsApp information note on the cart page."
   ]
 }

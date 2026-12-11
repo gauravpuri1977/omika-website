@@ -75,3 +75,23 @@ FUNCTIONAL NOTES
 - The website does not process online payment or create a carrier shipment.
 - The newsletter form displays a setup notice; connect it to an email marketing platform to activate subscriptions.
 - The DTDC serviceability checker remains removed.
+
+
+LATEST READABILITY AND BRAND-PROMISE UPDATE
+-------------------------------------------
+- Replaced the three earlier generic promise icons with the exact three illustrations
+  cropped from the latest user-supplied reference screenshot.
+- Added the visible titles and supporting descriptions under each illustration:
+  Pure Fabrics, Worldwide Shipping and Customisation Available.
+- Enlarged size-chart links, XS/S/M/L/XL/Custom size selectors, Add to bag and Buy Now.
+- The cart now displays upper-garment and lower-garment selections as separate,
+  high-contrast size chips, with a larger quantity label/value.
+- Enlarged the cart's WhatsApp confirmation note.
+- Aligned Adah listing short descriptions and prices to the homepage's product-card
+  typography and improved the homepage catalogue text size for consistency.
+- Applied a consistent DM Sans body typeface, higher-contrast text, comfortable
+  line spacing and larger key controls across the commerce experience.
+- Italiana remains reserved for display headings to preserve Omika's editorial style.
+
+The existing size-chart caveat remains: numeric measurements are indicative only and
+must be approved/replaced with Omika's actual sizing before production.
