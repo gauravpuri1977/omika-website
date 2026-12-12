@@ -1110,3 +1110,10 @@ body.account-page .site-footer .copyright {
     line-height: 1.65 !important;
   }
 }
+
+
+/* Footer brand paragraph: full paragraph justification on every page. */
+.site-footer .footer-brand p {
+  text-align: justify !important;
+  text-align-last: left !important;
+}
