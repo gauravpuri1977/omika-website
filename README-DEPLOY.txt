@@ -65,7 +65,7 @@ UNCHANGED FILES REQUIRED FROM THE EXISTING REPOSITORY
 - assets/shop.css
 - Existing product images in Adah/Images/
 - Existing homepage videos/posters and editorial assets
-- account.html, rasika/index.html, founder-note.html and policy pages
+- account.html, founder-note.html and policy pages
 
 FUNCTIONAL NOTES
 ----------------
@@ -164,3 +164,25 @@ New root pages included in this overlay:
 
 Preserve the existing CNAME and repository assets not explicitly replaced by this
 package. This is an overlay package; it does not push changes to GitHub.
+
+
+SITE-WIDE CONSISTENCY REFINEMENT — 12 DECEMBER 2026
+---------------------------------------------------
+- Top navigation now contains only direct links; all desktop dropdown submenus and
+  chevrons have been removed. The burger menu remains available for mobile navigation.
+- Obsolete second-collection references and the unused empty-cart link have been removed.
+- Founder’s Note ribbon and its link now have clear borders, with no top gap.
+- Homepage hamburger button now has a visible border.
+- Newsletter input and Subscribe button have a visible gap. Subscribe uses the same
+  border, radius, typography scale and button proportions as Login.
+- Footer payment icons have been removed. Instagram now sits left-aligned in their
+  former position, with copyright aligned to the right.
+- Product listing metadata, titles and descriptions use fixed, consistent text rows
+  to align all product cards across both three-column and four-column views.
+- Listing search and sort controls now have rounded, consistent borders.
+- Text and arrows have additional inset spacing in bordered controls; the cart
+  quantity badge sits inside the bag-control border.
+- Adah collection headings and breadcrumb label are bold.
+
+This remains an overlay package. Preserve the existing root CNAME and all existing
+repository assets not explicitly replaced. No GitHub changes have been made.

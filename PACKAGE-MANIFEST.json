@@ -210,5 +210,16 @@
     "terms-conditions.html",
     "privacy-policy.html",
     "cancellation-policy.html"
+  ],
+  "sitewide_consistency_refinement_2026_12_12": [
+    "Removed all desktop top-navigation dropdown submenus while retaining top-level links.",
+    "Removed obsolete second-collection references and the unused empty-cart link; Adah is the only active collection.",
+    "Added borders to the homepage hamburger button and the Founder’s Note ribbon/link; removed top spacing above the ribbon.",
+    "Added a clear gap between newsletter email input and Subscribe button; matched button typography, border and radius to Login.",
+    "Removed footer payment icons and left-aligned Instagram in their place.",
+    "Aligned product listing metadata, product titles and descriptions to consistent row heights.",
+    "Rounded search and sort controls and improved text/arrow padding in bordered controls.",
+    "Moved the cart count badge inward so it no longer touches the bag-control border.",
+    "Bolded Adah collection headings and unified bordered control geometry."
   ]
 }
