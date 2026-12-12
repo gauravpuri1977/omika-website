@@ -670,3 +670,109 @@ html body .site-footer .newsletter-form button{
     grid-template-rows:79px 70px 21px!important;
   }
 }
+
+
+/* December 12 product-detail and recommendation alignment refinements */
+.commerce-page .product-details h1{
+  margin:8px 0 7px!important;
+}
+.commerce-page .product-details .product-short{
+  display:block!important;
+  max-width:100%!important;
+  margin:0 0 2px!important;
+  font-size:13px!important;
+  line-height:1.45!important;
+  color:#51483f!important;
+}
+.commerce-page .product-details .product-price{
+  display:block!important;
+  margin:0 0 12px!important;
+  padding:0!important;
+  font-size:21px!important;
+  line-height:1.35!important;
+  font-weight:700!important;
+}
+/* Quantity numeral sits precisely in the centre of its control. */
+.commerce-page .quantity-control{
+  align-items:stretch!important;
+}
+.commerce-page .quantity-control input,
+.commerce-page #productQuantity{
+  display:flex!important;
+  align-self:stretch!important;
+  box-sizing:border-box!important;
+  text-align:center!important;
+  text-align-last:center!important;
+  line-height:normal!important;
+  padding-left:0!important;
+  padding-right:0!important;
+  -moz-appearance:textfield!important;
+}
+.commerce-page #productQuantity::-webkit-inner-spin-button,
+.commerce-page #productQuantity::-webkit-outer-spin-button{
+  -webkit-appearance:none!important;
+  margin:0!important;
+}
+/* Recommendation cards use one shared title/description/price grid on every product page. */
+.commerce-page .similar-grid .product-card-info{
+  display:grid!important;
+  grid-template-rows:52px 44px 24px!important;
+  row-gap:5px!important;
+  align-content:start!important;
+  align-items:start!important;
+  padding:12px 1px 0!important;
+  min-width:0!important;
+}
+.commerce-page .similar-grid .product-card-meta{display:none!important}
+.commerce-page .similar-grid .product-card-info h2{
+  display:-webkit-box!important;
+  -webkit-box-orient:vertical!important;
+  -webkit-line-clamp:2!important;
+  height:52px!important;
+  min-height:52px!important;
+  max-height:52px!important;
+  overflow:hidden!important;
+  margin:0!important;
+  padding:0!important;
+  font-family:'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif!important;
+  font-size:18px!important;
+  font-weight:700!important;
+  line-height:1.28!important;
+  letter-spacing:0!important;
+  color:#29251f!important;
+}
+.commerce-page .similar-grid .product-card-info p{
+  display:-webkit-box!important;
+  -webkit-box-orient:vertical!important;
+  -webkit-line-clamp:2!important;
+  height:44px!important;
+  min-height:44px!important;
+  max-height:44px!important;
+  overflow:hidden!important;
+  margin:0!important;
+  padding:0!important;
+  font-family:'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif!important;
+  font-size:13px!important;
+  line-height:1.55!important;
+  color:#51483f!important;
+}
+.commerce-page .similar-grid .product-card-price{
+  display:block!important;
+  height:24px!important;
+  min-height:24px!important;
+  margin:0!important;
+  padding:0!important;
+  font-family:'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif!important;
+  font-size:16px!important;
+  line-height:1.5!important;
+  font-weight:700!important;
+  color:#2d261f!important;
+  white-space:nowrap!important;
+}
+@media(max-width:720px){
+  .commerce-page .product-details .product-short{font-size:13px!important;line-height:1.45!important}
+  .commerce-page .similar-grid .product-card-info{grid-template-rows:50px 42px 22px!important;row-gap:4px!important}
+  .commerce-page .similar-grid .product-card-info h2{height:50px!important;min-height:50px!important;max-height:50px!important;font-size:17px!important}
+  .commerce-page .similar-grid .product-card-info p{height:42px!important;min-height:42px!important;max-height:42px!important;font-size:12px!important}
+  .commerce-page .similar-grid .product-card-price{height:22px!important;min-height:22px!important;font-size:15px!important}
+}
