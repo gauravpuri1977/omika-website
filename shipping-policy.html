@@ -48,129 +48,6 @@ h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,6vw,66px);line-
 <link rel="shortcut icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/assets/omika-favicon.png">
   <link rel="stylesheet" href="assets/omika-final-consistency.css" data-omika-final-consistency="true">
-
-
-
-
-
-
-
-
-
-
-<style id="omika-footer-three-section-layout">
-/* Footer now contains three sections: Quick Links, Policies and Newsletter. */
-html body footer#omikaFooter.site-footer .footer-main {
-  display: grid !important;
-  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-  column-gap: clamp(32px, 5vw, 88px) !important;
-  row-gap: 22px !important;
-  width: min(1440px, calc(100% - 64px)) !important;
-  max-width: none !important;
-  margin: 0 auto !important;
-  padding: 28px 0 22px !important;
-  box-sizing: border-box !important;
-  align-items: start !important;
-}
-html body footer#omikaFooter.site-footer .footer-main > .footer-column {
-  display: block !important;
-  width: 100% !important;
-  min-width: 0 !important;
-  max-width: none !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  box-sizing: border-box !important;
-  text-align: left !important;
-}
-html body footer#omikaFooter.site-footer .footer-column h2 {
-  margin: 0 0 14px !important;
-  padding: 0 !important;
-  text-align: left !important;
-}
-html body footer#omikaFooter.site-footer .footer-column ul {
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: flex-start !important;
-  gap: 6px !important;
-  width: 100% !important;
-  margin: 0 !important;
-  padding: 0 !important;
-}
-html body footer#omikaFooter.site-footer .footer-column li,
-html body footer#omikaFooter.site-footer .footer-column li a {
-  display: block !important;
-  width: auto !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  font-family: 'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif !important;
-  font-size: 15px !important;
-  font-weight: 400 !important;
-  line-height: 1.5 !important;
-  letter-spacing: 0 !important;
-  color: #51483f !important;
-  text-align: left !important;
-}
-html body footer#omikaFooter.site-footer .footer-newsletter p {
-  width: 100% !important;
-  max-width: 100% !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  font-family: 'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif !important;
-  font-size: 15px !important;
-  font-weight: 400 !important;
-  line-height: 1.5 !important;
-  letter-spacing: 0 !important;
-  color: #51483f !important;
-  text-align: left !important;
-}
-html body footer#omikaFooter.site-footer .newsletter-form {
-  display: grid !important;
-  grid-template-columns: minmax(0, 1fr) auto !important;
-  gap: 10px !important;
-  width: 100% !important;
-  margin: 14px 0 0 !important;
-}
-html body footer#omikaFooter.site-footer .newsletter-form input {
-  width: 100% !important;
-  min-width: 0 !important;
-  box-sizing: border-box !important;
-}
-html body footer#omikaFooter.site-footer .newsletter-note {
-  margin: 7px 0 0 !important;
-  font-family: 'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif !important;
-  font-size: 13px !important;
-  line-height: 1.45 !important;
-  color: #51483f !important;
-}
-@media (max-width: 900px) {
-  html body footer#omikaFooter.site-footer .footer-main {
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    column-gap: 36px !important;
-    row-gap: 26px !important;
-    width: calc(100% - 48px) !important;
-  }
-  html body footer#omikaFooter.site-footer .footer-newsletter {
-    grid-column: 1 / -1 !important;
-  }
-}
-@media (max-width: 600px) {
-  html body footer#omikaFooter.site-footer .footer-main {
-    grid-template-columns: 1fr !important;
-    column-gap: 0 !important;
-    row-gap: 22px !important;
-    width: calc(100% - 36px) !important;
-    padding: 22px 0 18px !important;
-  }
-  html body footer#omikaFooter.site-footer .footer-newsletter {
-    grid-column: auto !important;
-  }
-  html body footer#omikaFooter.site-footer .footer-column li a,
-  html body footer#omikaFooter.site-footer .footer-newsletter p {
-    font-size: 14px !important;
-  }
-}
-</style>
-
 </head>
 <body>
 <header class="policy-header">
@@ -203,7 +80,8 @@ html body footer#omikaFooter.site-footer .newsletter-note {
 </div>
   <div class="policy-contact"><h2>Questions or assistance?</h2><p>For help with an order or a question about this policy, contact Omika through our <a href="https://www.instagram.com/omikaofficial.in/" target="_blank" rel="noopener">official Instagram account</a>. Please include your order number where relevant.</p></div>
 </main>
-<footer id="omikaFooter" class="site-footer"><div class="footer-main">
+<footer class="site-footer"><div class="footer-main">
+<div class="footer-brand"><a href="index.html#top" aria-label="Back to Omika home"><img src="assets/omika-logo-transparent.png" alt="Omika Couture" width="1136" height="280" loading="lazy"></a><p>Contemporary Indian wear, shaped by expressive colour, considered details and the art of dressing beautifully.</p></div>
 <div class="footer-column"><h2>Quick Links</h2><ul><li><a href="index.html#top" aria-label="Return to the top of the page">Search</a></li><li><a href="account.html">My Account</a></li><li><a href="founder-note.html">About Omika</a></li><li><a href="https://wa.me/919997474682?text=Hello%20Omika%20team%2C%20I%20would%20like%20to%20get%20in%20touch." target="_blank" rel="noopener noreferrer">Contact Us</a></li></ul></div>
 <div class="footer-column"><h2>Policies</h2><ul><li><a href="shipping-policy.html">Shipping Policy</a></li><li><a href="returns-exchange.html">Returns &amp; Exchange</a></li><li><a href="terms-conditions.html">Terms &amp; Conditions</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="cancellation-policy.html">Cancellation Policy</a></li></ul></div>
 <div class="footer-column footer-newsletter" id="newsletter"><h2>Subscribe to our Emails</h2><p>Don't Miss Updates On Latest Discounts, New Products Additions, Industry Updates, Trends</p><form class="newsletter-form" id="omikaEmailSignup"><label class="sr-only" for="newsletterEmail">Email address</label><input id="newsletterEmail" type="email" name="email" placeholder="Your email address" autocomplete="email" required><button type="submit" aria-label="Subscribe to emails">Subscribe ↗</button></form><p class="newsletter-note" id="newsletterNote" aria-live="polite">Join the Omika mailing list.</p></div>
