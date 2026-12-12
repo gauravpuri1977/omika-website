@@ -1117,3 +1117,20 @@ body.account-page .site-footer .copyright {
   text-align: justify !important;
   text-align-last: left !important;
 }
+
+
+/* FOOTER LINK RHYTHM — compact Quick Links and Policies to balance the newsletter column. */
+html body .site-footer .footer-column ul {
+  row-gap: 4px !important;
+  gap: 4px !important;
+}
+html body .site-footer .footer-column li,
+html body .site-footer .footer-column li a {
+  line-height: 1.4 !important;
+}
+@media (max-width: 720px) {
+  html body .site-footer .footer-column ul {
+    row-gap: 3px !important;
+    gap: 3px !important;
+  }
+}
