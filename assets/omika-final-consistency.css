@@ -939,3 +939,48 @@ html body .site-footer .newsletter-form button{
     font-size: 17px !important;
   }
 }
+
+
+/* THREE-COLUMN ADah listing (adah/index.html): remove fixed title row height.
+   Earlier fixed 54px grid row left a blank band below one-line titles. */
+.adah-listing-page .product-card-info {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  gap: 0 !important;
+  row-gap: 0 !important;
+  padding-top: 12px !important;
+}
+.adah-listing-page .product-card-info h2 {
+  display: block !important;
+  flex: 0 0 auto !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.28 !important;
+}
+.adah-listing-page .product-card-info .product-card-description,
+.adah-listing-page .product-card-info p:not(.product-card-price) {
+  display: -webkit-box !important;
+  -webkit-box-orient: vertical !important;
+  -webkit-line-clamp: 2 !important;
+  flex: 0 0 auto !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: 2.9em !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.45 !important;
+}
+.adah-listing-page .product-card-info .product-card-price {
+  display: block !important;
+  flex: 0 0 auto !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin: 10px 0 0 !important;
+  padding: 0 !important;
+  line-height: 1.4 !important;
+}
