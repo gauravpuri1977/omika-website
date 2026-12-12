@@ -1275,3 +1275,110 @@ html body .site-footer .newsletter-form {
     font-size: 14px !important;
   }
 }
+
+
+/* FINAL SCREENSHOT-BASED FOOTER CORRECTION:
+   Four equal-width columns with identical start-to-start spacing. */
+html body .site-footer .footer-main {
+  box-sizing: border-box !important;
+  width: calc(100% - 36px) !important;
+  max-width: none !important;
+  margin: 0 auto !important;
+  padding: 24px 0 18px !important;
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  column-gap: 24px !important;
+  row-gap: 18px !important;
+  align-items: start !important;
+  justify-items: stretch !important;
+}
+html body .site-footer .footer-main > .footer-brand,
+html body .site-footer .footer-main > .footer-column,
+html body .site-footer .footer-main > .footer-newsletter {
+  grid-column: auto !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  margin: 0 !important;
+  justify-self: stretch !important;
+  align-self: start !important;
+  text-align: left !important;
+}
+html body .site-footer .footer-main > .footer-brand p,
+html body .site-footer .footer-main > .footer-newsletter p,
+html body .site-footer .footer-main > .footer-column li a,
+html body .site-footer .footer-main > .footer-newsletter .newsletter-note {
+  font-family: 'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  line-height: 1.5 !important;
+  letter-spacing: 0 !important;
+  color: #51483f !important;
+}
+html body .site-footer .footer-main > .footer-brand p,
+html body .site-footer .footer-main > .footer-newsletter p {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 10px 0 0 !important;
+}
+html body .site-footer .footer-main > .footer-column h2,
+html body .site-footer .footer-main > .footer-newsletter h2 {
+  margin: 0 0 12px !important;
+  text-align: left !important;
+}
+html body .site-footer .footer-main > .footer-column ul {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 4px !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+html body .site-footer .footer-main > .footer-column li,
+html body .site-footer .footer-main > .footer-column li a {
+  display: block !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.5 !important;
+  text-align: left !important;
+}
+html body .site-footer .footer-main > .footer-newsletter .newsletter-form {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  gap: 10px !important;
+  width: 100% !important;
+  margin: 12px 0 0 !important;
+}
+html body .site-footer .footer-main > .footer-newsletter .newsletter-form input {
+  min-width: 0 !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+html body .site-footer .footer-main > .footer-newsletter .newsletter-form button {
+  white-space: nowrap !important;
+}
+@media (max-width: 1050px) {
+  html body .site-footer .footer-main {
+    width: calc(100% - 48px) !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    column-gap: 28px !important;
+    row-gap: 22px !important;
+  }
+}
+@media (max-width: 600px) {
+  html body .site-footer .footer-main {
+    width: calc(100% - 36px) !important;
+    grid-template-columns: 1fr !important;
+    column-gap: 0 !important;
+    row-gap: 18px !important;
+    padding: 22px 0 16px !important;
+  }
+  html body .site-footer .footer-main > .footer-brand p,
+  html body .site-footer .footer-main > .footer-newsletter p,
+  html body .site-footer .footer-main > .footer-column li a,
+  html body .site-footer .footer-main > .footer-newsletter .newsletter-note {
+    font-size: 14px !important;
+  }
+}
