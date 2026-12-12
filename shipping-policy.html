@@ -48,6 +48,131 @@ h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,6vw,66px);line-
 <link rel="shortcut icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/assets/omika-favicon.png">
   <link rel="stylesheet" href="assets/omika-final-consistency.css" data-omika-final-consistency="true">
+
+<style id="omika-footer-layout-final">
+/* This page-level override is intentionally loaded after every stylesheet. */
+html body footer#omikaFooter.site-footer .footer-main {
+  box-sizing: border-box !important;
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  column-gap: 0 !important;
+  row-gap: 18px !important;
+  width: calc(100% - 40px) !important;
+  max-width: none !important;
+  margin: 0 auto !important;
+  padding: 24px 0 18px !important;
+  align-items: start !important;
+  justify-items: stretch !important;
+}
+html body footer#omikaFooter.site-footer .footer-main > .footer-brand,
+html body footer#omikaFooter.site-footer .footer-main > .footer-column,
+html body footer#omikaFooter.site-footer .footer-main > .footer-newsletter {
+  grid-column: auto !important;
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  text-align: left !important;
+  justify-self: stretch !important;
+}
+html body footer#omikaFooter.site-footer .footer-main > :first-child {
+  padding-left: 0 !important;
+}
+html body footer#omikaFooter.site-footer .footer-main > :last-child {
+  padding-right: 0 !important;
+}
+html body footer#omikaFooter.site-footer .footer-brand p,
+html body footer#omikaFooter.site-footer .footer-newsletter p,
+html body footer#omikaFooter.site-footer .footer-column li a,
+html body footer#omikaFooter.site-footer .newsletter-note {
+  font-family: 'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  line-height: 1.5 !important;
+  letter-spacing: 0 !important;
+  color: #51483f !important;
+}
+html body footer#omikaFooter.site-footer .footer-brand p,
+html body footer#omikaFooter.site-footer .footer-newsletter p {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 10px 0 0 !important;
+}
+html body footer#omikaFooter.site-footer .footer-column h2,
+html body footer#omikaFooter.site-footer .footer-newsletter h2 {
+  margin: 0 0 12px !important;
+  text-align: left !important;
+}
+html body footer#omikaFooter.site-footer .footer-column ul {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 4px !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+html body footer#omikaFooter.site-footer .footer-column li,
+html body footer#omikaFooter.site-footer .footer-column li a {
+  display: block !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.5 !important;
+  text-align: left !important;
+}
+html body footer#omikaFooter.site-footer .newsletter-form {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  gap: 10px !important;
+  width: 100% !important;
+  margin: 12px 0 0 !important;
+}
+html body footer#omikaFooter.site-footer .newsletter-form input {
+  min-width: 0 !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+@media (max-width: 1050px) {
+  html body footer#omikaFooter.site-footer .footer-main {
+    width: calc(100% - 48px) !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    column-gap: 0 !important;
+    row-gap: 22px !important;
+  }
+  html body footer#omikaFooter.site-footer .footer-main > * {
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+  html body footer#omikaFooter.site-footer .footer-main > :nth-child(odd) {
+    padding-left: 0 !important;
+  }
+  html body footer#omikaFooter.site-footer .footer-main > :nth-child(even) {
+    padding-right: 0 !important;
+  }
+}
+@media (max-width: 600px) {
+  html body footer#omikaFooter.site-footer .footer-main {
+    width: calc(100% - 36px) !important;
+    grid-template-columns: 1fr !important;
+    row-gap: 18px !important;
+    padding: 22px 0 16px !important;
+  }
+  html body footer#omikaFooter.site-footer .footer-main > * {
+    padding: 0 !important;
+  }
+  html body footer#omikaFooter.site-footer .footer-brand p,
+  html body footer#omikaFooter.site-footer .footer-newsletter p,
+  html body footer#omikaFooter.site-footer .footer-column li a,
+  html body footer#omikaFooter.site-footer .newsletter-note {
+    font-size: 14px !important;
+  }
+}
+</style>
+
 </head>
 <body>
 <header class="policy-header">
@@ -80,7 +205,7 @@ h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,6vw,66px);line-
 </div>
   <div class="policy-contact"><h2>Questions or assistance?</h2><p>For help with an order or a question about this policy, contact Omika through our <a href="https://www.instagram.com/omikaofficial.in/" target="_blank" rel="noopener">official Instagram account</a>. Please include your order number where relevant.</p></div>
 </main>
-<footer class="site-footer"><div class="footer-main">
+<footer id="omikaFooter" class="site-footer"><div class="footer-main">
 <div class="footer-brand"><a href="index.html#top" aria-label="Back to Omika home"><img src="assets/omika-logo-transparent.png" alt="Omika Couture" width="1136" height="280" loading="lazy"></a><p>Contemporary Indian wear, shaped by expressive colour, considered details and the art of dressing beautifully.</p></div>
 <div class="footer-column"><h2>Quick Links</h2><ul><li><a href="index.html#top" aria-label="Return to the top of the page">Search</a></li><li><a href="account.html">My Account</a></li><li><a href="founder-note.html">About Omika</a></li><li><a href="https://wa.me/919997474682?text=Hello%20Omika%20team%2C%20I%20would%20like%20to%20get%20in%20touch." target="_blank" rel="noopener noreferrer">Contact Us</a></li></ul></div>
 <div class="footer-column"><h2>Policies</h2><ul><li><a href="shipping-policy.html">Shipping Policy</a></li><li><a href="returns-exchange.html">Returns &amp; Exchange</a></li><li><a href="terms-conditions.html">Terms &amp; Conditions</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="cancellation-policy.html">Cancellation Policy</a></li></ul></div>
