@@ -1196,3 +1196,82 @@ html body .site-footer .footer-lower {
     padding: 8px 0 !important;
   }
 }
+
+
+/* FINAL FOOTER GRID + TYPOGRAPHY — consistent spacing and unified body text on every page. */
+html body .site-footer .footer-main {
+  width: calc(100% - 64px) !important;
+  max-width: none !important;
+  margin: 0 auto !important;
+  display: grid !important;
+  grid-template-columns: 1.05fr 0.95fr 0.95fr 1.05fr !important;
+  column-gap: 28px !important;
+  row-gap: 18px !important;
+  align-items: start !important;
+  justify-items: stretch !important;
+}
+html body .site-footer .footer-brand,
+html body .site-footer .footer-column,
+html body .site-footer .footer-newsletter {
+  grid-column: auto !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  text-align: left !important;
+}
+html body .site-footer .footer-brand p,
+html body .site-footer .footer-newsletter p,
+html body .site-footer .footer-column li a,
+html body .site-footer .newsletter-note {
+  font-family: 'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  line-height: 1.5 !important;
+  letter-spacing: 0 !important;
+  color: #51483f !important;
+}
+html body .site-footer .footer-brand p,
+html body .site-footer .footer-newsletter p {
+  max-width: 100% !important;
+  margin-top: 10px !important;
+}
+html body .site-footer .footer-column ul {
+  gap: 4px !important;
+}
+html body .site-footer .footer-column li,
+html body .site-footer .footer-column li a {
+  margin: 0 !important;
+  padding: 0 !important;
+  text-align: left !important;
+}
+html body .site-footer .footer-column li a:hover {
+  color: #806341 !important;
+}
+html body .site-footer .footer-column h2 {
+  margin: 0 0 12px !important;
+}
+html body .site-footer .newsletter-form {
+  margin-top: 12px !important;
+}
+@media (max-width: 1050px) {
+  html body .site-footer .footer-main {
+    width: calc(100% - 48px) !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    column-gap: 28px !important;
+    row-gap: 22px !important;
+  }
+}
+@media (max-width: 600px) {
+  html body .site-footer .footer-main {
+    width: calc(100% - 36px) !important;
+    grid-template-columns: 1fr !important;
+    column-gap: 0 !important;
+    row-gap: 18px !important;
+  }
+  html body .site-footer .footer-brand p,
+  html body .site-footer .footer-newsletter p,
+  html body .site-footer .footer-column li a,
+  html body .site-footer .newsletter-note {
+    font-size: 14px !important;
+  }
+}
