@@ -142,6 +142,121 @@ html body footer#omikaFooter.site-footer .newsletter-form input {
 }
 </style>
 
+
+<style id="omika-footer-spacing-repair">
+/* Footer repair: give each column a real gutter and keep text inside its own column. */
+html body footer#omikaFooter.site-footer .footer-main {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  column-gap: 32px !important;
+  row-gap: 22px !important;
+  width: calc(100% - 40px) !important;
+  max-width: none !important;
+  margin: 0 auto !important;
+  padding: 26px 0 20px !important;
+  box-sizing: border-box !important;
+  align-items: start !important;
+}
+html body footer#omikaFooter.site-footer .footer-main > .footer-brand,
+html body footer#omikaFooter.site-footer .footer-main > .footer-column,
+html body footer#omikaFooter.site-footer .footer-main > .footer-newsletter {
+  grid-column: auto !important;
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  text-align: left !important;
+}
+html body footer#omikaFooter.site-footer .footer-brand p {
+  width: 100% !important;
+  max-width: 420px !important;
+  margin: 10px 0 0 !important;
+  text-align: left !important;
+  text-align-last: auto !important;
+  overflow-wrap: break-word !important;
+}
+html body footer#omikaFooter.site-footer .footer-newsletter p {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 10px 0 0 !important;
+  text-align: left !important;
+}
+html body footer#omikaFooter.site-footer .footer-brand p,
+html body footer#omikaFooter.site-footer .footer-newsletter p,
+html body footer#omikaFooter.site-footer .footer-column li a,
+html body footer#omikaFooter.site-footer .newsletter-note {
+  font-family: 'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  line-height: 1.5 !important;
+  letter-spacing: 0 !important;
+  color: #51483f !important;
+}
+html body footer#omikaFooter.site-footer .footer-column h2,
+html body footer#omikaFooter.site-footer .footer-newsletter h2 {
+  margin: 0 0 12px !important;
+  text-align: left !important;
+}
+html body footer#omikaFooter.site-footer .footer-column ul {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 4px !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+html body footer#omikaFooter.site-footer .footer-column li,
+html body footer#omikaFooter.site-footer .footer-column li a {
+  display: block !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.5 !important;
+  text-align: left !important;
+}
+html body footer#omikaFooter.site-footer .newsletter-form {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  gap: 10px !important;
+  width: 100% !important;
+  margin: 12px 0 0 !important;
+}
+html body footer#omikaFooter.site-footer .newsletter-form input {
+  min-width: 0 !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+@media (max-width: 1050px) {
+  html body footer#omikaFooter.site-footer .footer-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    column-gap: 28px !important;
+    row-gap: 24px !important;
+    width: calc(100% - 48px) !important;
+  }
+  html body footer#omikaFooter.site-footer .footer-brand p {
+    max-width: 100% !important;
+  }
+}
+@media (max-width: 600px) {
+  html body footer#omikaFooter.site-footer .footer-main {
+    grid-template-columns: 1fr !important;
+    column-gap: 0 !important;
+    row-gap: 18px !important;
+    width: calc(100% - 36px) !important;
+    padding: 22px 0 16px !important;
+  }
+  html body footer#omikaFooter.site-footer .footer-brand p,
+  html body footer#omikaFooter.site-footer .footer-newsletter p,
+  html body footer#omikaFooter.site-footer .footer-column li a,
+  html body footer#omikaFooter.site-footer .newsletter-note {
+    font-size: 14px !important;
+  }
+}
+</style>
+
 </head>
 <body class="commerce-page founder-note-page" id="top">
 <header class="site-header">
