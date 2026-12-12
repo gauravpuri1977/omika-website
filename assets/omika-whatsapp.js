@@ -173,7 +173,9 @@
     }).forEach(card=>inventory.append(card));
     const visibleCards=cards.filter(card=>!card.hidden);
     const visible=visibleCards.length;
-    const columns=window.matchMedia('(max-width: 900px)').matches?2:3;
+    const compactViewport=window.matchMedia('(max-width: 900px)').matches;
+    const fourColumnDesktop=document.body.classList.contains('adah-four-column-page') && window.innerWidth>1100;
+    const columns=compactViewport?2:(fourColumnDesktop?4:3);
     if(visible===1 || (visible>1 && visible%columns===1)){
       visibleCards[visible-1].classList.add('is-lone-last-card');
     }

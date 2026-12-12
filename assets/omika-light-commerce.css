@@ -624,3 +624,28 @@ body.commerce-page{
 @media(prefers-reduced-motion:reduce){
  .commerce-page *{scroll-behavior:auto!important;transition-duration:.01ms!important}
 }
+
+
+/* Shared compact footer spacing — consistent across homepage, listing, product and cart pages. */
+.site-footer .footer-main{
+  padding:32px 0 22px!important;
+  gap:clamp(18px,2.2vw,30px)!important;
+  align-items:start!important;
+}
+.site-footer .footer-brand img{max-height:48px}
+.site-footer .footer-brand p{margin-top:10px!important;line-height:1.55!important}
+.site-footer .footer-column h2{margin:0 0 13px!important;line-height:1.4!important}
+.site-footer .footer-column ul{gap:8px!important}
+.site-footer .footer-newsletter p{margin-top:8px!important;line-height:1.55!important}
+.site-footer .newsletter-form{margin-top:12px!important}
+.site-footer .newsletter-note{margin-top:6px!important}
+.site-footer .footer-lower{min-height:56px!important;padding:12px 0!important;gap:14px!important}
+@media(max-width:1050px){
+  .site-footer .footer-main{padding:28px 0 20px!important;gap:22px!important}
+}
+@media(max-width:720px){
+  .site-footer .footer-main{padding:26px 0 20px!important;gap:22px 18px!important}
+  .site-footer .footer-column h2{margin-bottom:10px!important}
+  .site-footer .footer-column ul{gap:7px!important}
+  .site-footer .footer-lower{padding:12px 0!important}
+}

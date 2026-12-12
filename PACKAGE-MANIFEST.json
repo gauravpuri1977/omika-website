@@ -119,7 +119,8 @@
     "cart/index.html",
     "products/*.html",
     "assets/omika-whatsapp.js",
-    "index.html"
+    "index.html",
+    "assets/adah-listing-refinements.css"
   ],
   "new_assets": [
     "assets/omika-refresh.css",
@@ -129,7 +130,8 @@
     "assets/worldwide-shipping.png",
     "assets/customisation-available.png",
     "assets/omika-light-commerce.css",
-    "assets/adah-listing-refinements.css"
+    "assets/adah-listing-refinements.css",
+    "adah/four-column.html"
   ],
   "whatsapp_number": "+91 9997474682",
   "delivery_checker": "removed",
@@ -171,5 +173,18 @@
     "Removed the Adah stamp from all 16 product images.",
     "Removed the View piece label from all 16 product cards; cards remain clickable.",
     "Centres a single remaining product in the final grid row, including after search and on responsive layouts."
+  ],
+  "adah_listing_updates_2026_12_12": [
+    "Removed the long introductory sentence beneath the Adah title.",
+    "Added a top-right link to the alternate four-column product listing.",
+    "Added a return link from the four-column listing to the standard three-column listing.",
+    "Created adah/four-column.html with four product cards per row on desktop and adjusted image and text sizing.",
+    "Compacted the shared commerce footer to reduce unused vertical space.",
+    "Updated final-row centring logic for both three- and four-column desktop layouts."
+  ],
+  "site_wide_footer_spacing": [
+    "Reduced footer top and bottom padding.",
+    "Reduced footer heading margins, link-list gaps and newsletter spacing.",
+    "Applied consistently to homepage, Adah listing, product detail pages and cart."
   ]
 }

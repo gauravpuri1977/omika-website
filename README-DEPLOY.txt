@@ -110,3 +110,25 @@ ADAH LISTING COMPACT LAYOUT UPDATE
 
 New listing-only stylesheet:
 - assets/adah-listing-refinements.css
+
+
+ADAH LISTING ALTERNATE VIEW AND FOOTER REFINEMENT
+-------------------------------------------------
+- Removed the introductory sentence below the Adah title.
+- Added a top-right “View 4-column layout” link on adah/index.html.
+- Added adah/four-column.html, showing four products across on desktop with adjusted
+  image proportions and smaller product-card typography to suit the denser grid.
+- The alternate page has a “View 3-column layout” link back to adah/index.html.
+- Both pages retain the same products, product links, search, sorting, header and footer.
+- On tablet and mobile, the alternate view gracefully adapts to three or two columns.
+- Final-row centring logic accounts for the active layout.
+- Reduced shared footer padding, heading/list gaps and newsletter spacing to remove
+  unnecessary vertical whitespace while keeping the existing content and links.
+
+
+SITE-WIDE FOOTER SPACING
+------------------------
+The footer has also been compacted consistently on the homepage, Adah listing,
+all product detail pages and the cart. Reduced top/bottom padding, heading margins,
+link-list gaps and newsletter spacing preserve all existing footer content while
+reducing unused vertical space.
