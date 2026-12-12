@@ -776,3 +776,166 @@ html body .site-footer .newsletter-form button{
   .commerce-page .similar-grid .product-card-info p{height:42px!important;min-height:42px!important;max-height:42px!important;font-size:12px!important}
   .commerce-page .similar-grid .product-card-price{height:22px!important;min-height:22px!important;font-size:15px!important}
 }
+
+
+/* FINAL OVERRIDE — December 12: remove artificial vertical gaps and unify card typography.
+   The same three-row rhythm is used by catalogue cards and product-page recommendations. */
+.collection-product-info,
+.adah-listing-page .product-card-info {
+  display: grid !important;
+  grid-template-rows: 54px 44px 24px !important;
+  row-gap: 0 !important;
+  align-content: start !important;
+  align-items: start !important;
+}
+.collection-product-info h3,
+.adah-listing-page .product-card-info h2 {
+  height: 54px !important;
+  min-height: 54px !important;
+  max-height: 54px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-family: 'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif !important;
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  line-height: 1.28 !important;
+  letter-spacing: 0 !important;
+}
+.collection-product-info .product-description,
+.adah-listing-page .product-card-info .product-card-description,
+.adah-listing-page .product-card-info p {
+  height: 44px !important;
+  min-height: 44px !important;
+  max-height: 44px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  -webkit-line-clamp: 2 !important;
+  font-family: 'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  line-height: 1.45 !important;
+  color: #51483f !important;
+}
+.collection-product-info .product-price,
+.adah-listing-page .product-card-info .product-card-price {
+  height: 24px !important;
+  min-height: 24px !important;
+  max-height: 24px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-family: 'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  line-height: 1.5 !important;
+  color: #2d261f !important;
+}
+
+/* Product detail heading, short description and price: contiguous vertical stack. */
+.commerce-page .product-details h1 {
+  margin: 0 !important;
+  padding: 0 !important;
+  font-family: 'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif !important;
+  line-height: 1.2 !important;
+}
+.commerce-page .product-details .product-short {
+  margin: 0 !important;
+  padding: 0 !important;
+  font-family: 'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif !important;
+  font-size: 14px !important;
+  line-height: 1.4 !important;
+}
+.commerce-page .product-details .product-price {
+  margin: 0 0 12px !important;
+  padding: 0 !important;
+  font-family: 'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif !important;
+  line-height: 1.35 !important;
+}
+
+/* Related products: same typography, left edge and zero-gap title → description → price stack. */
+.commerce-page .similar-grid .product-card-info {
+  display: grid !important;
+  grid-template-rows: 52px 42px 24px !important;
+  row-gap: 0 !important;
+  align-content: start !important;
+  align-items: start !important;
+  padding: 12px 1px 0 !important;
+}
+.commerce-page .similar-grid .product-card-info h2 {
+  height: 52px !important;
+  min-height: 52px !important;
+  max-height: 52px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-family: 'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif !important;
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  line-height: 1.28 !important;
+  letter-spacing: 0 !important;
+}
+.commerce-page .similar-grid .product-card-info p {
+  height: 42px !important;
+  min-height: 42px !important;
+  max-height: 42px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  -webkit-line-clamp: 2 !important;
+  font-family: 'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  line-height: 1.45 !important;
+  color: #51483f !important;
+}
+.commerce-page .similar-grid .product-card-price {
+  height: 24px !important;
+  min-height: 24px !important;
+  max-height: 24px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-family: 'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  line-height: 1.5 !important;
+  color: #2d261f !important;
+}
+@media (max-width: 720px) {
+  .collection-product-info,
+  .adah-listing-page .product-card-info {
+    grid-template-rows: 50px 42px 22px !important;
+    row-gap: 0 !important;
+  }
+  .collection-product-info h3,
+  .adah-listing-page .product-card-info h2 {
+    height: 50px !important;
+    min-height: 50px !important;
+    max-height: 50px !important;
+    font-size: 18px !important;
+    line-height: 1.28 !important;
+  }
+  .collection-product-info .product-description,
+  .adah-listing-page .product-card-info .product-card-description,
+  .adah-listing-page .product-card-info p,
+  .commerce-page .similar-grid .product-card-info p {
+    height: 42px !important;
+    min-height: 42px !important;
+    max-height: 42px !important;
+    font-size: 13px !important;
+  }
+  .collection-product-info .product-price,
+  .adah-listing-page .product-card-info .product-card-price,
+  .commerce-page .similar-grid .product-card-price {
+    height: 22px !important;
+    min-height: 22px !important;
+    max-height: 22px !important;
+    font-size: 15px !important;
+  }
+  .commerce-page .similar-grid .product-card-info {
+    grid-template-rows: 50px 42px 22px !important;
+    row-gap: 0 !important;
+  }
+  .commerce-page .similar-grid .product-card-info h2 {
+    height: 50px !important;
+    min-height: 50px !important;
+    max-height: 50px !important;
+    font-size: 17px !important;
+  }
+}
