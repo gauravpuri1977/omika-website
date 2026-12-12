@@ -28,11 +28,57 @@ label{font-size:12px;font-weight:600;color:#4d463d}input[type="text"],input[type
 @media(max-width:780px){main{padding:48px 0 58px}.account-layout{grid-template-columns:1fr}.benefits-card{order:2}}
 @media(max-width:520px){.topbar{height:70px;padding:0 16px}.top-links{gap:12px;font-size:11px}.top-links .about-link{display:none}.top-links .login-active{padding:8px 10px}main{width:calc(100% - 28px)}.page-intro{margin-bottom:28px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.account-card,.benefits-card{padding:23px 19px}}
 </style>
+<link rel="stylesheet" href="assets/shop.css">
+<link rel="stylesheet" href="assets/omika-refresh.css">
+<link rel="stylesheet" href="assets/omika-light-commerce.css">
+<link rel="stylesheet" href="assets/omika-global-polish.css">
+
+
+<link rel="apple-touch-icon" href="/assets/omika-favicon.png">
 </head>
-<body>
-<header class="topbar">
-  <a class="logo" href="index.html" aria-label="OMIKA home"><img src="assets/omika-logo-transparent.png" alt="OMIKA Couture"></a>
-  <nav class="top-links" aria-label="Account navigation"><a class="about-link" href="founder-note.html">About Omika</a><a href="index.html">Continue shopping</a><a class="login-active" href="#create-account">My Account</a></nav>
+<body class="commerce-page account-page" id="top">
+<header class="site-header">
+ <nav class="nav" aria-label="Main navigation">
+  <button class="icon-button menu-button" id="commerceMenuToggle" type="button" aria-label="Open menu" aria-expanded="false">
+   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+  </button>
+  <a class="brand" href="index.html" aria-label="Omika Couture home"><img src="assets/omika-logo-transparent.png" alt="Omika Couture"></a>
+  <div class="nav-group desktop main-menu">
+   <a href="adah/index.html">Special Prices</a>
+   <a href="adah/index.html">New Arrivals</a>
+   <div class="nav-item has-dropdown">
+    <a href="adah/index.html" aria-haspopup="true">Shop By Collection <span class="nav-chevron">⌄</span></a>
+    <div class="nav-dropdown"><a href="adah/index.html">Adah</a><a href="rasika/index.html">Rasika</a></div>
+   </div>
+   <div class="nav-item has-dropdown">
+    <a href="adah/index.html" aria-haspopup="true">Shop By Occasion <span class="nav-chevron">⌄</span></a>
+    <div class="nav-dropdown"><a href="adah/index.html">Wedding &amp; Occasion</a><a href="adah/index.html">Festive</a><a href="adah/index.html">Celebrations</a></div>
+   </div>
+   <div class="nav-item has-dropdown">
+    <a href="adah/index.html" aria-haspopup="true">Shop By Style <span class="nav-chevron">⌄</span></a>
+    <div class="nav-dropdown"><a href="adah/index.html">Drapes</a><a href="adah/index.html">Ready to Wear</a><a href="adah/index.html">Statement Looks</a></div>
+   </div>
+   <a href="https://www.instagram.com/omikaofficial.in/" target="_blank" rel="noopener">Shop the Look</a>
+   <a href="https://www.instagram.com/omikaofficial.in/" target="_blank" rel="noopener">Celebrity Look</a>
+  </div>
+  <div class="nav-group right">
+   <a class="icon-button" href="adah/index.html#inventorySearch" aria-label="Search Adah collection">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+   </a>
+   <a class="icon-button bag-link" href="cart/index.html" aria-label="Open shopping bag">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+    <span class="saved-count bag-count" data-cart-count hidden>0</span>
+   </a>
+   <a class="login-button" href="account.html#sign-in" aria-label="Customer login">Login</a>
+  </div>
+ </nav>
+ <div class="mobile-menu" id="commerceMobileMenu">
+  <a href="adah/index.html">New Arrivals</a>
+  <a href="adah/index.html">Shop by Occasion</a>
+  <a href="adah/index.html">Shop by Style</a>
+  <a href="adah/index.html">The Omika Edit</a>
+  <a href="https://www.instagram.com/omikaofficial.in/" target="_blank" rel="noopener">Contact</a>
+ </div>
 </header>
 <main>
   <section class="page-intro"><div class="eyebrow">A more personal Omika experience</div><h1>Your Omika Account</h1><p>Create an account to make your future visits easier. Keep your contact and delivery details together and, once account services are connected, access your orders and saved preferences in one place.</p></section>
@@ -63,11 +109,19 @@ label{font-size:12px;font-weight:600;color:#4d463d}input[type="text"],input[type
       <div class="account-divider"></div>
       <h2 class="benefit-heading">Your Omika profile</h2><p>When customer accounts are enabled, your profile is intended to make shopping and order management more convenient.</p>
       <ul class="benefit-list"><li><span>✦</span><span>Keep your name, email and mobile number together.</span></li><li><span>✦</span><span>Manage delivery details for future purchases.</span></li><li><span>✦</span><span>View order updates and purchase history.</span></li><li><span>✦</span><span>Return to your favourite Omika looks with ease.</span></li></ul>
-      <div class="support-box"><p>Need help with an order or have a question about your account? Our team can assist you on WhatsApp.</p><a class="whatsapp-link" href="https://wa.me/919997474682?text=Hello%20Omika%20team%2C%20I%20need%20help%20with%20my%20customer%20account." target="_blank" rel="noopener noreferrer">Chat with Omika ↗</a></div>
+      <div class="support-box"><p>Need help with an order or have a question about your account? Our team can assist you on WhatsApp.</p><a class="whatsapp-link" href="https://wa.me/919997474682?text=Hello%20Omika%20team%2C%20I%20need%20help%20with%20my%20customer%20account." target="_blank" rel="noopener noreferrer"><svg class="whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M20.2 3.8A9.7 9.7 0 0 0 4.8 16.6L3.5 21l4.5-1.2A9.7 9.7 0 1 0 20.2 3.8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M8.1 7.7c.2-.4.5-.5.8-.5h.5c.2 0 .4.1.5.4l.8 1.8c.1.2.1.4 0 .6l-.6.8c-.1.2-.2.3 0 .5.5.8 1.2 1.5 2 2 .2.1.4.2.5 0l.8-.9c.2-.2.4-.2.6-.1l1.8.9c.2.1.3.3.3.5 0 .3-.1.8-.5 1.1-.4.4-.9.6-1.5.6-.4 0-1-.1-1.7-.4-1.2-.5-2.4-1.4-3.3-2.4-.9-1.1-1.4-2.2-1.5-2.9-.1-.7.1-1.4.5-2Z" fill="currentColor"/>
+</svg><span>Chat with Omika</span><span aria-hidden="true">↗</span></a></div>
     </aside>
   </div>
 </main>
-<footer class="site-footer">© <span id="year"></span> OMIKA Couture · All rights reserved</footer>
+<footer class="site-footer"><div class="footer-main">
+<div class="footer-brand"><a href="index.html#top" aria-label="Back to Omika home"><img src="assets/omika-logo-transparent.png" alt="Omika Couture" width="1136" height="280" loading="lazy"></a><p>Contemporary Indian wear, shaped by expressive colour, considered details and the art of dressing beautifully.</p></div>
+<div class="footer-column"><h2>Quick Links</h2><ul><li><a href="index.html#top" aria-label="Return to the top of the page">Search</a></li><li><a href="account.html">My Account</a></li><li><a href="founder-note.html">About Omika</a></li><li><a href="https://wa.me/919997474682?text=Hello%20Omika%20team%2C%20I%20would%20like%20to%20get%20in%20touch." target="_blank" rel="noopener noreferrer">Contact Us</a></li></ul></div>
+<div class="footer-column"><h2>Policies</h2><ul><li><a href="shipping-policy.html">Shipping Policy</a></li><li><a href="returns-exchange.html">Returns &amp; Exchange</a></li><li><a href="terms-conditions.html">Terms &amp; Conditions</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="cancellation-policy.html">Cancellation Policy</a></li></ul></div>
+<div class="footer-column footer-newsletter" id="newsletter"><h2>Subscribe to our Emails</h2><p>Don't Miss Updates On Latest Discounts, New Products Additions, Industry Updates, Trends</p><form class="newsletter-form" id="omikaEmailSignup"><label class="sr-only" for="newsletterEmail">Email address</label><input id="newsletterEmail" type="email" name="email" placeholder="Your email address" autocomplete="email" required><button type="submit" aria-label="Subscribe to emails">Subscribe ↗</button></form><p class="newsletter-note" id="newsletterNote" aria-live="polite">Join the Omika mailing list.</p></div>
+</div><div class="footer-lower"><div class="payment-logos" aria-label="Payment methods"><span class="pay-logo">VISA</span><span class="pay-logo amex">AMEX</span><span class="master-mark" aria-label="Mastercard"></span><span class="pay-logo rupay">RuPay</span><span class="pay-logo upi">UPI</span><span class="pay-logo">PayPal</span></div><div class="footer-social"><a href="https://www.instagram.com/omikaofficial.in/" target="_blank" rel="noopener">Instagram ↗</a></div><div class="copyright">© <span id="year">2026</span> Omika Couture · All rights reserved</div></div></footer>
 <script>
 document.getElementById('year').textContent = new Date().getFullYear();
 document.getElementById('loginForm').addEventListener('submit', function(event){
@@ -88,6 +142,15 @@ document.getElementById('registerForm').addEventListener('submit', function(even
     return;
   }
   status.textContent = 'Thank you. Online account creation is not active yet, so your details have not been submitted or stored. Please contact Omika on WhatsApp for assistance.';
+});
+</script>
+<div class="commerce-toast" id="commerceToast" role="status" aria-live="polite"></div>
+<script src="assets/omika-whatsapp.js" defer></script>
+<script>
+document.getElementById('omikaEmailSignup')?.addEventListener('submit', function(event){
+  event.preventDefault();
+  const note = document.getElementById('newsletterNote');
+  if(note){ note.textContent = 'Thank you for your interest. Newsletter sign-up is not connected yet.'; note.classList.add('visible'); }
 });
 </script>
 </body>

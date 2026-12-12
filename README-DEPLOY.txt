@@ -132,3 +132,35 @@ The footer has also been compacted consistently on the homepage, Adah listing,
 all product detail pages and the cart. Reduced top/bottom padding, heading margins,
 link-list gaps and newsletter spacing preserve all existing footer content while
 reducing unused vertical space.
+
+
+SITE-WIDE DESIGN AND ACCOUNT / FOUNDER UPDATE — 12 DECEMBER 2026
+----------------------------------------------------------------
+- All interactive buttons now use rounded edges and stronger visible borders.
+- Product titles are smaller and bold across homepage, Adah listings, product detail
+  pages, related products and cart.
+- The homepage header is sticky and remains visible while scrolling.
+- Added OMIKA favicon assets (PNG and ICO) for the browser tab.
+- The founders' note now uses the supplied founders' portrait, a compact editorial
+  two-column layout, justified bold main paragraphs, and the shared site header/footer.
+- The account/create-account page has a tighter layout, shared site header and full
+  shared footer. Its “Chat with Omika” link includes a WhatsApp icon.
+- The cart/WhatsApp checkout CTA includes a WhatsApp icon and the checkout layout
+  has reduced vertical spacing.
+- Product detail pages have reduced gaps between title, price, sizing, actions,
+  brand promises and accordions.
+- The shared full footer is included on account, founders' note and all policy pages.
+- Newsletter sign-up remains a presentation-only placeholder and does not store or
+  submit email addresses.
+
+New root pages included in this overlay:
+- founder-note.html
+- account.html
+- shipping-policy.html
+- returns-exchange.html
+- terms-conditions.html
+- privacy-policy.html
+- cancellation-policy.html
+
+Preserve the existing CNAME and repository assets not explicitly replaced by this
+package. This is an overlay package; it does not push changes to GitHub.

@@ -1,0 +1,121 @@
+/* OMIKA GLOBAL POLISH — December 2026 */
+:root{--omika-ink:#29251f;--omika-muted:#625b52;--omika-gold:#806341;--omika-border:#9b805e;--omika-paper:#f8f7f3}
+html{scroll-behavior:smooth}
+.site-header{position:sticky!important;top:0!important;z-index:1400!important;isolation:isolate;background:rgba(250,247,241,.97)!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(80,62,42,.10)}
+/* Rounded buttons with visible, high-contrast borders. */
+button,input[type="button"],input[type="submit"],input[type="reset"],.button,.btn,a.button,a.btn,.commerce-btn,.primary-button,.login-button,.whatsapp-link,.listing-view-switch,a.icon-button{
+ border:1.6px solid var(--omika-border)!important;border-radius:11px!important
+}
+button{border:1.6px solid var(--omika-border)!important;border-radius:10px!important}
+button.icon-button,a.icon-button{min-width:38px;min-height:38px;display:inline-flex;align-items:center;justify-content:center;border-color:rgba(128,99,65,.72)!important;background:rgba(255,253,249,.7)}
+button.size-option{border:1.6px solid #9b805e!important;border-radius:8px!important}
+button.size-chart-link{padding:6px 10px!important;border:1.5px solid #9b805e!important;border-radius:8px!important;background:#fffdf9!important}
+.quantity-control button{border-radius:8px!important}
+button.size-chart-close{border-radius:10px!important}
+button.back-to-top{border-radius:50%!important}
+button:focus-visible,a.button:focus-visible,a.btn:focus-visible,a.icon-button:focus-visible{outline:3px solid rgba(128,99,65,.42)!important;outline-offset:3px!important}
+.commerce-btn,.primary-button{min-height:50px!important;border-width:1.8px!important;font-weight:700!important;letter-spacing:.045em!important}
+.login-button{border-width:1.6px!important}
+.newsletter-form button{border:1.5px solid #9b805e!important;border-radius:9px!important;padding:9px 13px!important}
+.whatsapp-icon{display:inline-block;flex:0 0 auto;width:19px;height:19px;vertical-align:middle}
+.whatsapp-link{display:inline-flex;align-items:center;justify-content:center;gap:9px}
+/* Smaller bold product titles throughout the store. */
+.collection-product-info h3{font-family:'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif!important;font-size:clamp(18px,1.45vw,21px)!important;font-weight:700!important;line-height:1.28!important}
+.product-card-info h2,.similar-grid .product-card-info h2{font-family:'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif!important;font-size:clamp(17px,1.35vw,20px)!important;font-weight:700!important;line-height:1.28!important}
+.product-details h1{font-family:'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif!important;font-size:clamp(29px,3vw,37px)!important;font-weight:700!important;line-height:1.2!important;letter-spacing:-.025em!important}
+.cart-line-title{font-family:'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif!important;font-size:19px!important;font-weight:700!important;line-height:1.3!important}
+/* Product detail page: reduce vertical gaps. */
+.product-page-main{padding-bottom:32px!important}
+.product-layout{gap:clamp(20px,3vw,44px)!important;padding:0 0 30px!important}
+.product-details{top:92px!important}
+.product-details h1{margin:8px 0 9px!important}
+.product-price{margin:13px 0 6px!important}
+.product-short{margin:12px 0 14px!important;line-height:1.7!important}
+.product-divider{margin:14px 0!important}
+.product-size-block{margin:12px 0 11px!important}
+.quantity-row{margin:14px 0 12px!important}
+.product-trust.promise-strip{margin-top:16px!important}
+.product-accordions{margin-top:18px!important}
+.similar-section{padding:36px 0 46px!important}
+.similar-heading{margin-bottom:18px!important}
+/* Cart / WhatsApp checkout: tighter heading, list and summary. */
+.cart-page{padding-bottom:34px!important}
+.cart-heading{padding:16px 0 19px!important}
+.cart-heading h1{font-size:clamp(38px,4.5vw,52px)!important;margin:7px 0 8px!important}
+.cart-layout{gap:clamp(18px,2.5vw,30px)!important;padding:18px 0!important}
+.cart-line{padding:13px 0!important;gap:14px!important}
+.cart-line-controls{margin-top:9px!important}
+.cart-summary{padding:18px!important}
+.cart-summary h2{margin-bottom:14px!important;font-size:27px!important}
+.summary-row{margin:11px 0!important}
+.summary-row.total{padding-top:12px!important}
+.cart-summary .commerce-btn{margin-top:9px!important}
+.cart-summary .commerce-note{font-size:14px!important;line-height:1.6!important;margin:12px 0 8px!important}
+/* Create-account page: compact but readable. */
+.account-page main{padding:30px 0 42px!important}
+.account-page .page-intro{margin:0 auto 23px!important}
+.account-page .page-intro h1{font-size:clamp(38px,4.5vw,52px)!important;margin:8px 0 9px!important}
+.account-page .page-intro p{font-size:14px!important;line-height:1.65!important}
+.account-page .account-layout{gap:16px!important}
+.account-page .account-card,.account-page .benefits-card{padding:clamp(20px,2.5vw,29px)!important}
+.account-page .account-card h2,.account-page .benefits-card h2{font-size:27px!important;margin-bottom:8px!important}
+.account-page .card-intro{margin-bottom:16px!important;line-height:1.6!important}
+.account-page .form-grid{gap:12px 14px!important}
+.account-page .check-row{margin:13px 0 14px!important}
+.account-page .benefit-list{gap:10px!important}
+.account-page .support-box{margin-top:18px!important;padding-top:16px!important}
+.account-page .login-form{gap:11px!important;margin-top:12px!important}
+/* Founder note: compact editorial layout and justified bold body copy. */
+.founder-note-page .founder-main{width:min(1320px,calc(100% - 64px));margin:0 auto;padding:34px 0 42px;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(320px,.92fr);align-items:center;gap:clamp(24px,4vw,54px)}
+.founder-note-page .founder-copy{min-width:0}
+.founder-note-page .founder-kicker{color:#806341;font-size:11px;font-weight:700;letter-spacing:.17em;text-transform:uppercase}
+.founder-note-page .founder-copy h1{margin:10px 0 12px;color:#29251f;font:normal clamp(42px,5vw,62px)/1.02 'Italiana',Georgia,serif;letter-spacing:-.02em}
+.founder-note-page .founder-lead{margin:0 0 18px;color:#574b3d;font:normal clamp(19px,2vw,24px)/1.45 'Italiana',Georgia,serif}
+.founder-note-page .founder-copy p:not(.founder-lead){margin:0 0 14px;color:#4c443b;font-family:'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif;font-size:15px;line-height:1.68;font-weight:700;text-align:justify}
+.founder-note-page .founder-closing{margin-top:18px;padding-top:15px;border-top:1px solid #e2d9cd;color:#594831;font:normal 22px/1.4 'Italiana',Georgia,serif}
+.founder-note-page .founder-signature{display:block;margin-top:6px;color:#806341;font-size:24px}
+.founder-note-page .founder-portrait{margin:0;position:relative;min-width:0}
+.founder-note-page .founder-portrait img{display:block;width:100%;max-height:660px;aspect-ratio:4/5;object-fit:cover;object-position:center 42%;border:1px solid #e4d9ca;border-radius:14px;box-shadow:0 16px 44px rgba(49,38,25,.12)}
+.founder-note-page .top-note{min-height:30px;padding:4px 14px;font-size:11px}
+.site-footer{margin-top:0}
+.site-footer .footer-main{padding:34px 0 23px!important;gap:clamp(18px,2.2vw,30px)!important;align-items:start!important}
+.site-footer .footer-brand img{max-height:48px!important}
+.site-footer .footer-brand p{margin-top:10px!important;line-height:1.55!important}
+.site-footer .footer-column h2{margin:0 0 13px!important;line-height:1.4!important}
+.site-footer .footer-column ul{gap:8px!important}
+.site-footer .footer-newsletter p{margin-top:8px!important;line-height:1.55!important}
+.site-footer .newsletter-form{margin-top:12px!important}
+.site-footer .footer-lower{min-height:56px!important;padding:12px 0!important;gap:14px!important}
+@media(max-width:900px){
+ .product-layout{grid-template-columns:minmax(0,1fr) minmax(280px,.95fr)!important}
+ .founder-note-page .founder-main{width:calc(100% - 40px);gap:22px}
+}
+@media(max-width:720px){
+ .product-layout{grid-template-columns:1fr!important;gap:18px!important}
+ .product-details{position:static!important}
+ .product-details h1{font-size:30px!important}
+ .product-short{margin:10px 0 12px!important}
+ .similar-section{padding:28px 0 36px!important}
+ .cart-heading{padding:13px 0 16px!important}
+ .cart-layout{padding:14px 0!important}
+ .cart-summary{padding:16px!important}
+ .account-page main{padding:24px 0 32px!important}
+ .account-page .page-intro{margin-bottom:18px!important}
+ .account-page .account-card,.account-page .benefits-card{padding:19px 17px!important}
+ .founder-note-page .founder-main{width:calc(100% - 36px);padding:24px 0 30px;grid-template-columns:1fr;gap:18px}
+ .founder-note-page .founder-copy h1{font-size:44px}
+ .founder-note-page .founder-copy p:not(.founder-lead){font-size:14px;line-height:1.65}
+ .founder-note-page .founder-portrait{grid-row:2}
+ .site-footer .footer-main{padding:26px 0 18px!important;gap:20px 18px!important}
+ .site-footer .footer-lower{padding:11px 0!important}
+}
+
+/* Also cover anchors styled as buttons, including homepage collection/view controls. */
+a[class*="button"],a[class*="btn"],[role="button"]{
+  border:1.6px solid var(--omika-border)!important;
+  border-radius:11px!important;
+}
+a.collection-view-button{
+  border-width:1.8px!important;
+  border-radius:12px!important;
+}

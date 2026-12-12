@@ -131,7 +131,12 @@
     "assets/customisation-available.png",
     "assets/omika-light-commerce.css",
     "assets/adah-listing-refinements.css",
-    "adah/four-column.html"
+    "adah/four-column.html",
+    "assets/omika-global-polish.css",
+    "assets/omika-favicon.png",
+    "assets/founders-portrait.webp",
+    "assets/omika-logo-transparent.png",
+    "favicon.ico"
   ],
   "whatsapp_number": "+91 9997474682",
   "delivery_checker": "removed",
@@ -186,5 +191,24 @@
     "Reduced footer top and bottom padding.",
     "Reduced footer heading margins, link-list gaps and newsletter spacing.",
     "Applied consistently to homepage, Adah listing, product detail pages and cart."
+  ],
+  "sitewide_polish_2026_12_12": [
+    "Rounded all interactive buttons and added prominent borders across the packaged pages.",
+    "Reduced and bolded product titles across homepage, listing cards, product details, related products and cart.",
+    "Added an OMIKA browser favicon and favicon.ico.",
+    "Made the homepage header sticky so it remains visible while scrolling.",
+    "Rebuilt founders' note with the supplied portrait, compact layout, justified bold main copy and shared header/footer.",
+    "Added the shared full footer to account and policy pages.",
+    "Added WhatsApp icons to the checkout Continue on WhatsApp action and account Chat with Omika link.",
+    "Reduced vertical whitespace on product detail, cart/checkout and create-account pages."
+  ],
+  "new_root_pages": [
+    "founder-note.html",
+    "account.html",
+    "shipping-policy.html",
+    "returns-exchange.html",
+    "terms-conditions.html",
+    "privacy-policy.html",
+    "cancellation-policy.html"
   ]
 }

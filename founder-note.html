@@ -4,84 +4,95 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f8f7f3">
-<title>Founders’ Note | OMIKA</title>
+<title>Founders’ Note | OMIKA Couture</title>
 <meta name="description" content="The vision and story behind OMIKA, where elegance meets identity.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Italiana&display=swap" rel="stylesheet">
-<style>
-:root{
-  --paper:#f8f7f3;
-  --paper-deep:#f0eee8;
-  --ink:#29251f;
-  --muted:#625b52;
-  --gold:#866b48;
-  --line:#e4ded4;
-  --serif:'Italiana',Georgia,serif;
-  --sans:'DM Sans','Avenir Next',Arial,sans-serif;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-.top-note{min-height:34px;display:flex;align-items:center;justify-content:center;padding:6px 16px;background:#e9dfd2;color:#574633;font-size:12px;letter-spacing:.07em}
-.header{height:82px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,5vw,72px);background:rgba(248,247,243,.97)}
-.header img{display:block;width:clamp(140px,14vw,180px);max-height:56px;object-fit:contain}
-.header .back{font-size:14px;font-weight:600;color:#59452e;border-bottom:1px solid #b8a58d;padding-bottom:4px}
-main{padding:clamp(58px,8vw,110px) 24px 100px}
-.note{width:min(880px,100%);margin:0 auto}
-.intro{text-align:center;padding-bottom:clamp(44px,6vw,76px);border-bottom:1px solid var(--line)}
-.kicker{font-size:12px;text-transform:uppercase;letter-spacing:.19em;color:var(--gold);font-weight:700}
-h1{font-family:var(--serif);font-size:clamp(48px,7.4vw,88px);font-weight:400;line-height:1.02;letter-spacing:-.025em;margin:20px 0 24px;color:#29251f}
-h1 em{font-style:normal;color:var(--gold)}
-.lead{max-width:690px;margin:0 auto;font-family:var(--serif);font-size:clamp(23px,3vw,31px);line-height:1.45;color:#494136}
-.divider{width:54px;height:1px;background:#b9a487;margin:32px auto 0}
-.copy{max-width:700px;margin:0 auto;padding-top:clamp(38px,5vw,62px)}
-.copy p{font-size:clamp(16px,1.55vw,18px);line-height:1.95;color:var(--muted);margin:0 0 25px}
-.copy p:first-child::first-letter{font-family:var(--serif);font-size:1.5em;color:var(--gold)}
-.closing{margin-top:42px;padding-top:30px;border-top:1px solid var(--line);text-align:center}
-.closing p{font-family:var(--serif);font-size:clamp(23px,3vw,30px);line-height:1.5;color:#514535;margin:0}
-.signature{font-family:var(--serif);font-size:27px;color:var(--gold);margin-top:16px}
-.footer{border-top:1px solid var(--line);padding:24px;text-align:center;font-size:12px;color:#746b60;background:var(--paper-deep)}
-@media(max-width:600px){
- .header{height:70px;padding:0 18px}
- .header img{width:128px}
- .header .back{font-size:13px}
- main{padding:54px 22px 70px}
- h1{font-size:52px}
- .copy p{line-height:1.85}
-}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Italiana&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/shop.css">
+<link rel="stylesheet" href="assets/omika-refresh.css">
+<link rel="stylesheet" href="assets/omika-light-commerce.css">
+<link rel="stylesheet" href="assets/omika-global-polish.css">
+<link rel="icon" type="image/png" href="/assets/omika-favicon.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/assets/omika-favicon.png">
 </head>
-<body>
+<body class="commerce-page founder-note-page" id="top">
 <div class="top-note">A note from the founders</div>
-<header class="header">
-  <a href="index.html" aria-label="OMIKA home"><img src="assets/omika-logo-transparent.png" alt="OMIKA"></a>
-  <a class="back" href="index.html">← Back to OMIKA</a>
+<header class="site-header">
+ <nav class="nav" aria-label="Main navigation">
+  <button class="icon-button menu-button" id="commerceMenuToggle" type="button" aria-label="Open menu" aria-expanded="false">
+   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+  </button>
+  <a class="brand" href="index.html" aria-label="Omika Couture home"><img src="assets/omika-logo-transparent.png" alt="Omika Couture"></a>
+  <div class="nav-group desktop main-menu">
+   <a href="adah/index.html">Special Prices</a>
+   <a href="adah/index.html">New Arrivals</a>
+   <div class="nav-item has-dropdown">
+    <a href="adah/index.html" aria-haspopup="true">Shop By Collection <span class="nav-chevron">⌄</span></a>
+    <div class="nav-dropdown"><a href="adah/index.html">Adah</a><a href="rasika/index.html">Rasika</a></div>
+   </div>
+   <div class="nav-item has-dropdown">
+    <a href="adah/index.html" aria-haspopup="true">Shop By Occasion <span class="nav-chevron">⌄</span></a>
+    <div class="nav-dropdown"><a href="adah/index.html">Wedding &amp; Occasion</a><a href="adah/index.html">Festive</a><a href="adah/index.html">Celebrations</a></div>
+   </div>
+   <div class="nav-item has-dropdown">
+    <a href="adah/index.html" aria-haspopup="true">Shop By Style <span class="nav-chevron">⌄</span></a>
+    <div class="nav-dropdown"><a href="adah/index.html">Drapes</a><a href="adah/index.html">Ready to Wear</a><a href="adah/index.html">Statement Looks</a></div>
+   </div>
+   <a href="https://www.instagram.com/omikaofficial.in/" target="_blank" rel="noopener">Shop the Look</a>
+   <a href="https://www.instagram.com/omikaofficial.in/" target="_blank" rel="noopener">Celebrity Look</a>
+  </div>
+  <div class="nav-group right">
+   <a class="icon-button" href="adah/index.html#inventorySearch" aria-label="Search Adah collection">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+   </a>
+   <a class="icon-button bag-link" href="cart/index.html" aria-label="Open shopping bag">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+    <span class="saved-count bag-count" data-cart-count hidden>0</span>
+   </a>
+   <a class="login-button" href="account.html#sign-in" aria-label="Customer login">Login</a>
+  </div>
+ </nav>
+ <div class="mobile-menu" id="commerceMobileMenu">
+  <a href="adah/index.html">New Arrivals</a>
+  <a href="adah/index.html">Shop by Occasion</a>
+  <a href="adah/index.html">Shop by Style</a>
+  <a href="adah/index.html">The Omika Edit</a>
+  <a href="https://www.instagram.com/omikaofficial.in/" target="_blank" rel="noopener">Contact</a>
+ </div>
 </header>
-<main>
-  <article class="note">
-    <header class="intro">
-      <div class="kicker">The OMIKA story</div>
-      <h1>Where Elegance<br><em>meets Identity</em></h1>
-      <p class="lead">OMIKA is not just a label; it is our expression of art, passion and a belief that true elegance never goes out of style.</p>
-      <div class="divider" aria-hidden="true"></div>
-    </header>
-
-    <section class="copy" aria-label="The founders' vision">
-      <p>As founders, Samaaira &amp; Tusharr bring together a vision to create a luxury label representing contemporary elegance and traditional craftsmanship.</p>
-
-      <p>As a founder and designer, my journey with OMIKA is deeply personal. Every collection depicts a story—my inspirations. I envisioned a label that celebrates understated luxury, redefined aesthetics, the finest fabrication and the beauty of individuality.</p>
-
-      <p>A passion for fashion, alongside Tushar’s expertise in jewellery design and retail, helped to launch our first flagship store in Gitorini—a story with every detail celebrating individuality, sophistication and the art of dressing.</p>
-
-      <div class="closing">
-        <p>At OMIKA, we aspire to creativity—the internal mirror of spiritual beauty.</p>
-        <div class="signature">Samaaira &amp; Tusharr</div>
-      </div>
-    </section>
-  </article>
+<main class="founder-main">
+  <section class="founder-copy" aria-label="The founders' vision">
+    <div class="founder-kicker">The OMIKA story</div>
+    <h1>Where Elegance<br>meets Identity</h1>
+    <p class="founder-lead">OMIKA is not just a label; it is our expression of art, passion and a belief that true elegance never goes out of style.</p>
+    <p>As founders, Samaaira &amp; Tusharr bring together a vision to create a luxury label representing contemporary elegance and traditional craftsmanship.</p>
+    <p>As a founder and designer, my journey with OMIKA is deeply personal. Every collection depicts a story—my inspirations. I envisioned a label that celebrates understated luxury, redefined aesthetics, the finest fabrication and the beauty of individuality.</p>
+    <p>A passion for fashion, alongside Tushar’s expertise in jewellery design and retail, helped to launch our first flagship store in Gitorini—a story with every detail celebrating individuality, sophistication and the art of dressing.</p>
+    <div class="founder-closing">At OMIKA, we aspire to creativity—the internal mirror of spiritual beauty.
+      <span class="founder-signature">Samaaira &amp; Tusharr</span>
+    </div>
+  </section>
+  <figure class="founder-portrait">
+    <img src="assets/founders-portrait.webp" alt="Samaaira and Tusharr, founders of OMIKA" loading="eager" decoding="async">
+  </figure>
 </main>
-<footer class="footer">© 2026 OMIKA · All rights reserved</footer>
+<footer class="site-footer"><div class="footer-main">
+<div class="footer-brand"><a href="index.html#top" aria-label="Back to Omika home"><img src="assets/omika-logo-transparent.png" alt="Omika Couture" width="1136" height="280" loading="lazy"></a><p>Contemporary Indian wear, shaped by expressive colour, considered details and the art of dressing beautifully.</p></div>
+<div class="footer-column"><h2>Quick Links</h2><ul><li><a href="index.html#top" aria-label="Return to the top of the page">Search</a></li><li><a href="account.html">My Account</a></li><li><a href="founder-note.html">About Omika</a></li><li><a href="https://wa.me/919997474682?text=Hello%20Omika%20team%2C%20I%20would%20like%20to%20get%20in%20touch." target="_blank" rel="noopener noreferrer">Contact Us</a></li></ul></div>
+<div class="footer-column"><h2>Policies</h2><ul><li><a href="shipping-policy.html">Shipping Policy</a></li><li><a href="returns-exchange.html">Returns &amp; Exchange</a></li><li><a href="terms-conditions.html">Terms &amp; Conditions</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="cancellation-policy.html">Cancellation Policy</a></li></ul></div>
+<div class="footer-column footer-newsletter" id="newsletter"><h2>Subscribe to our Emails</h2><p>Don't Miss Updates On Latest Discounts, New Products Additions, Industry Updates, Trends</p><form class="newsletter-form" id="omikaEmailSignup"><label class="sr-only" for="newsletterEmail">Email address</label><input id="newsletterEmail" type="email" name="email" placeholder="Your email address" autocomplete="email" required><button type="submit" aria-label="Subscribe to emails">Subscribe ↗</button></form><p class="newsletter-note" id="newsletterNote" aria-live="polite">Join the Omika mailing list.</p></div>
+</div><div class="footer-lower"><div class="payment-logos" aria-label="Payment methods"><span class="pay-logo">VISA</span><span class="pay-logo amex">AMEX</span><span class="master-mark" aria-label="Mastercard"></span><span class="pay-logo rupay">RuPay</span><span class="pay-logo upi">UPI</span><span class="pay-logo">PayPal</span></div><div class="footer-social"><a href="https://www.instagram.com/omikaofficial.in/" target="_blank" rel="noopener">Instagram ↗</a></div><div class="copyright">© <span id="year">2026</span> Omika Couture · All rights reserved</div></div></footer>
+<div class="commerce-toast" id="commerceToast" role="status" aria-live="polite"></div>
+<script src="assets/omika-whatsapp.js" defer></script>
+<script>
+document.getElementById('year')?.textContent = String(new Date().getFullYear());
+document.getElementById('omikaEmailSignup')?.addEventListener('submit', function(event){
+  event.preventDefault();
+  const note = document.getElementById('newsletterNote');
+  if(note){ note.textContent = 'Thank you for your interest. Newsletter sign-up is not connected yet.'; note.classList.add('visible'); }
+});
+</script>
 </body>
 </html>
