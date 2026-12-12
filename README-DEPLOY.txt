@@ -105,7 +105,7 @@ ADAH LISTING COMPACT LAYOUT UPDATE
   the product grid starts much higher in the viewport.
 - Search placeholder now reads “Search”.
 - Removed the “Adah” stamp from the top-left of all 16 product images.
-- Removed “View piece” text from all product cards; the entire card remains clickable.
+- Removed the text CTA from all product recommendation cards; the entire card remains clickable.
 - A single item in the final product row is centred. This also applies to one search
   result and adapts to desktop and mobile grid columns.
 
@@ -229,3 +229,26 @@ This is an overlay for the existing repository. Preserve the existing root CNAME
 assets/shop.css, assets/shop.js, logo, product images, homepage videos/posters and
 other repository assets not included in this package. Do not replace them with
 older copies. No changes have been made directly to GitHub.
+
+
+LATEST REQUESTED REFINEMENTS — 12 DECEMBER 2026
+-----------------------------------------------
+- Removed the product recommendation-card text CTA from all 16 product detail pages.
+- Removed the “A note from the founders” strip from the Founder’s Note page only.
+- Set the Founder’s Note body paragraphs to regular (non-bold) weight.
+- Updated the upper and lower size-chart note to: “For sizing questions or further
+  details, please contact the Omika team. We’ll be happy to assist.”
+- Centre-aligned the quantity number field on every product detail page.
+- Rebuilt both Adah listing card text blocks in the same order as the homepage:
+  product name, short description, then price.
+- For the four products also featured on the homepage, the listing now uses the exact
+  same name, short description and price as the homepage.
+- Aligned product title, description and price rows across homepage, three-column
+  listing and four-column listing cards. Reduced the gap between title and description.
+- Increased the seven desktop navigation labels (Special Prices, New Arrivals,
+  Shop By Collection, Shop By Occasion, Shop By Style, Shop the Look, Celebrity Look)
+  to 14px, with a responsive 13px size on small screens.
+
+The final stylesheet remains linked last on all HTML pages. The package remains an
+overlay for the existing repository; preserve root CNAME and existing base assets.
+No changes have been made directly to GitHub.

@@ -152,7 +152,7 @@
     "Added separate upper- and lower-garment size-chart dialogs.",
     "Retained the Pure Fabrics, Worldwide Shipping and Customisation Available graphics."
   ],
-  "size_chart_note": "Chart values are indicative body measurements in inches, not Omika-approved garment measurements; confirm with Omika before production.",
+  "size_chart_note": "For sizing questions or further details, please contact the Omika team. We’ll be happy to assist.",
   "cart_updates": [
     "Aligned announcement bar, header, burger menu, desktop navigation, login and footer with the current homepage.",
     "Applied the warm light editorial palette and typography.",
@@ -176,7 +176,7 @@
     "Reduced breadcrumb, collection hero and search/sort vertical spacing so products begin much higher on the page.",
     "Changed search placeholder to Search.",
     "Removed the Adah stamp from all 16 product images.",
-    "Removed the View piece label from all 16 product cards; cards remain clickable.",
+    "Removed the card-level text CTA from product recommendation cards; cards remain clickable.",
     "Centres a single remaining product in the final grid row, including after search and on responsive layouts."
   ],
   "adah_listing_updates_2026_12_12": [
@@ -197,7 +197,7 @@
     "Reduced and bolded product titles across homepage, listing cards, product details, related products and cart.",
     "Added an OMIKA browser favicon and favicon.ico.",
     "Made the homepage header sticky so it remains visible while scrolling.",
-    "Rebuilt founders' note with the supplied portrait, compact layout, justified bold main copy and shared header/footer.",
+    "Rebuilt founders' note with the supplied portrait, compact layout, justified regular-weight main copy and shared header/footer.",
     "Added the shared full footer to account and policy pages.",
     "Added WhatsApp icons to the checkout Continue on WhatsApp action and account Chat with Omika link.",
     "Reduced vertical whitespace on product detail, cart/checkout and create-account pages."
@@ -240,5 +240,36 @@
     "chromium_rendered_qa_passed": true,
     "listing_title_and_description_rows_verified": true,
     "newsletter_subscribe_login_typography_verified": true
+  },
+  "recent_updates": [],
+  "latest_requested_refinements_2026_12_12": {
+    "recommendation_card_cta_elements_removed": 64,
+    "founder_note_top_strip_removed": true,
+    "founder_note_body_font_weight": 400,
+    "size_chart_note_updated": "For sizing questions or further details, please contact the Omika team. We’ll be happy to assist.",
+    "quantity_input_center_aligned": true,
+    "adah_listing_content_order": [
+      "product name",
+      "short description",
+      "price"
+    ],
+    "homepage_featured_products_match_listing_exactly": true,
+    "homepage_and_listing_card_rows_aligned": true,
+    "title_description_gap_reduced": true,
+    "desktop_navigation_font_size_px": 14,
+    "mobile_navigation_font_size_px": 13,
+    "github_modified": false,
+    "view_piece_text_occurrences_remaining": 0,
+    "view_piece_cta_elements_removed": 64,
+    "founder_note_top_note_present": false,
+    "founder_note_body_paragraphs_regular_weight": true,
+    "size_chart_note_replaced_count": 32,
+    "quantity_input_text_align": "center",
+    "homepage_featured_product_copy_exact_match_count": 4,
+    "adah_listing_pages_with_aligned_text_rows": 2,
+    "desktop_nav_font_size_px": 14,
+    "responsive_mobile_card_alignment_verified": true,
+    "desktop_four_column_card_alignment_verified": true,
+    "homepage_card_alignment_verified": true
   }
 }

@@ -510,3 +510,163 @@ html body .site-footer .newsletter-form button{
     font-size:11px!important;
   }
 }
+
+
+/* OMIKA — 12 DECEMBER REFINEMENTS */
+
+/* All catalogue cards use the same text hierarchy and row geometry as the homepage. */
+.collection-product-info,
+.adah-listing-page .product-card-info{
+  display:grid!important;
+  grid-template-rows:2.56em 4.8em 1.4em!important;
+  row-gap:2px!important;
+  align-content:start!important;
+  align-items:start!important;
+  min-width:0!important;
+  padding-top:13px!important;
+}
+.collection-product-info h3,
+.adah-listing-page .product-card-info h2{
+  display:-webkit-box!important;
+  -webkit-box-orient:vertical!important;
+  -webkit-line-clamp:2!important;
+  height:2.56em!important;
+  min-height:2.56em!important;
+  max-height:2.56em!important;
+  overflow:hidden!important;
+  margin:0!important;
+  padding:0!important;
+  font-family:'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif!important;
+  font-size:clamp(18px,1.45vw,21px)!important;
+  font-weight:700!important;
+  line-height:1.28!important;
+  letter-spacing:0!important;
+  color:#29251f!important;
+  overflow-wrap:normal!important;
+}
+.collection-product-info h3 a{
+  color:inherit!important;
+  text-decoration:none!important;
+}
+.collection-product-info .product-description,
+.adah-listing-page .product-card-info .product-card-description{
+  display:-webkit-box!important;
+  -webkit-box-orient:vertical!important;
+  -webkit-line-clamp:3!important;
+  height:4.8em!important;
+  min-height:4.8em!important;
+  max-height:4.8em!important;
+  overflow:hidden!important;
+  margin:0!important;
+  padding:0!important;
+  font-family:'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif!important;
+  font-size:16px!important;
+  font-weight:400!important;
+  line-height:1.6!important;
+  color:#51483f!important;
+}
+.collection-product-info .product-price,
+.adah-listing-page .product-card-info .product-card-price{
+  display:block!important;
+  height:1.4em!important;
+  min-height:1.4em!important;
+  max-height:1.4em!important;
+  overflow:hidden!important;
+  margin:0!important;
+  padding:0!important;
+  font-family:'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif!important;
+  font-size:16px!important;
+  font-weight:700!important;
+  line-height:1.4!important;
+  color:#2d261f!important;
+  white-space:nowrap!important;
+}
+
+/* No colour/price metadata row above the title; the price now follows the description. */
+.adah-listing-page .product-card-meta{display:none!important}
+.adah-listing-page .product-card-info{padding-top:13px!important}
+
+/* Reduce the gap after product names while keeping all description and price baselines aligned. */
+.collection-product-info{row-gap:2px!important}
+.adah-listing-page .product-card-info{row-gap:2px!important}
+
+/* Larger desktop top navigation labels, including the seven requested menu items. */
+.site-header .nav .main-menu>a{
+  font-size:14px!important;
+  font-weight:600!important;
+  letter-spacing:.015em!important;
+  line-height:1.25!important;
+}
+.site-header .nav .main-menu{
+  gap:clamp(12px,1.15vw,20px)!important;
+}
+
+/* Founder Note: remove the old founders' ticker and render the main copy at regular weight. */
+.founder-note-page .top-note{display:none!important}
+.founder-note-page .founder-copy p,
+.founder-note-page .founder-copy p:not(.founder-lead),
+.founder-note-page .founder-copy .founder-lead{
+  font-weight:400!important;
+}
+
+/* Product quantity input value is centred inside its box. */
+.product-page-main .quantity-control input,
+.quantity-control #productQuantity,
+#productQuantity{
+  text-align:center!important;
+}
+
+/* The size chart now directs customers to Omika for sizing help. */
+.size-chart-note{
+  font-size:13px!important;
+  line-height:1.55!important;
+  font-weight:400!important;
+}
+
+/* Remove the recommendation-card text CTA completely; cards themselves remain clickable. */
+.product-card-cta{display:none!important}
+
+@media(max-width:720px){
+  .collection-product-info,
+  .adah-listing-page .product-card-info{
+    grid-template-rows:3.75em 4.65em 1.4em!important;
+    row-gap:2px!important;
+    padding-top:10px!important;
+  }
+  .collection-product-info h3,
+  .adah-listing-page .product-card-info h2{
+    height:3.75em!important;
+    min-height:3.75em!important;
+    max-height:3.75em!important;
+    -webkit-line-clamp:3!important;
+    font-size:21px!important;
+    line-height:1.25!important;
+  }
+  .collection-product-info .product-description,
+  .adah-listing-page .product-card-info .product-card-description{
+    height:4.65em!important;
+    min-height:4.65em!important;
+    max-height:4.65em!important;
+    font-size:15px!important;
+    line-height:1.55!important;
+  }
+  .collection-product-info .product-price,
+  .adah-listing-page .product-card-info .product-card-price{
+    font-size:15px!important;
+  }
+  .site-header .nav .main-menu>a{font-size:13px!important}
+}
+
+
+/* Use pixel tracks so the card's grid rows are measured against the child font sizes,
+   not the smaller inherited font size on the card wrapper. */
+.collection-product-info,
+.adah-listing-page .product-card-info{
+  grid-template-rows:54px 77px 22px!important;
+}
+@media(max-width:720px){
+  .collection-product-info,
+  .adah-listing-page .product-card-info{
+    grid-template-rows:79px 70px 21px!important;
+  }
+}
