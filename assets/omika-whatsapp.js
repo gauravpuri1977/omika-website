@@ -164,13 +164,20 @@
       const haystack=[card.dataset.name,card.dataset.category,card.dataset.sku,card.dataset.colour].join(' ').toLowerCase();
       const categoryOk=activeFilter==='all'||card.dataset.category===activeFilter;
       card.hidden=!(categoryOk&&haystack.includes(query));
+      card.classList.remove('is-lone-last-card');
     });
     cards.sort((a,b)=>{
       if(sort==='price-low')return Number(a.dataset.price)-Number(b.dataset.price);
       if(sort==='price-high')return Number(b.dataset.price)-Number(a.dataset.price);
       return Number(a.dataset.order)-Number(b.dataset.order);
     }).forEach(card=>inventory.append(card));
-    const visible=cards.filter(card=>!card.hidden).length;
+    const visibleCards=cards.filter(card=>!card.hidden);
+    const visible=visibleCards.length;
+    const columns=window.matchMedia('(max-width: 900px)').matches?2:3;
+    if(visible===1 || (visible>1 && visible%columns===1)){
+      visibleCards[visible-1].classList.add('is-lone-last-card');
+    }
+    inventory.classList.toggle('has-single-result',visible===1);
     const count=$('#inventoryVisibleCount'); if(count)count.textContent=String(visible);
     const empty=$('#inventoryEmpty'); if(empty)empty.hidden=visible!==0;
   }
@@ -181,6 +188,7 @@
   }));
   $('#inventorySearch')?.addEventListener('input',filterInventory);
   $('#inventorySort')?.addEventListener('change',filterInventory);
+  window.addEventListener('resize',filterInventory,{passive:true});
 
   // Cart rendering and quantity controls.
   function renderCart(){

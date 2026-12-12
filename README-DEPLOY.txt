@@ -95,3 +95,18 @@ LATEST READABILITY AND BRAND-PROMISE UPDATE
 
 The existing size-chart caveat remains: numeric measurements are indicative only and
 must be approved/replaced with Omika's actual sizing before production.
+
+
+ADAH LISTING COMPACT LAYOUT UPDATE
+----------------------------------
+- Reduced the announcement bar and navigation heights.
+- Tightened breadcrumb, collection heading, description and search/sort spacing so
+  the product grid starts much higher in the viewport.
+- Search placeholder now reads “Search”.
+- Removed the “Adah” stamp from the top-left of all 16 product images.
+- Removed “View piece” text from all product cards; the entire card remains clickable.
+- A single item in the final product row is centred. This also applies to one search
+  result and adapts to desktop and mobile grid columns.
+
+New listing-only stylesheet:
+- assets/adah-listing-refinements.css

@@ -1,0 +1,34 @@
+/* OMIKA ADAH LISTING — compact layout refinement */
+.adah-listing-page .announcement{min-height:28px;padding:2px 14px;font-size:11px;line-height:1.3}
+.adah-listing-page .announcement a{font-size:11px}
+.adah-listing-page .site-header .nav{height:70px}
+.adah-listing-page .site-header .nav .brand img{max-height:48px}
+.adah-listing-page .commerce-breadcrumb{margin:12px 0 7px;gap:7px;font-size:12px;line-height:1.4}
+.adah-listing-page .collection-hero{padding:8px 0 14px;gap:0;align-items:start}
+.adah-listing-page .collection-hero .commerce-kicker{margin:0 0 4px;font-size:11px;line-height:1.35}
+.adah-listing-page .collection-hero .commerce-title{margin:2px 0 8px;font-size:clamp(42px,4vw,58px);line-height:.98}
+.adah-listing-page .collection-hero .commerce-lede{max-width:780px;margin:0;font-size:15px;line-height:1.5}
+.adah-listing-page .inventory-tools{justify-content:flex-end;padding:11px 0 17px}
+.adah-listing-page .inventory-search-sort{gap:10px}
+.adah-listing-page .inventory-search-sort input{width:255px;max-width:100%;min-height:43px;padding:0 13px;font-size:14px}
+.adah-listing-page .inventory-search-sort select{min-width:170px;min-height:43px;font-size:14px}
+.adah-listing-page .product-grid{margin-top:0;padding-top:0;gap:27px 18px}
+.adah-listing-page .product-card-tag,.adah-listing-page .product-card-cta{display:none!important}
+.adah-listing-page .product-grid>.product-card.is-lone-last-card{grid-column:2}
+@media(max-width:1100px){.adah-listing-page .site-header .nav{height:66px}}
+@media(max-width:900px){
+ .adah-listing-page .product-grid>.product-card.is-lone-last-card{grid-column:1/-1;width:min(100%,440px);justify-self:center}
+}
+@media(max-width:720px){
+ .adah-listing-page .announcement{min-height:27px}
+ .adah-listing-page .site-header .nav{height:62px}
+ .adah-listing-page .commerce-breadcrumb{margin:9px 0 5px;font-size:11px}
+ .adah-listing-page .collection-hero{padding:6px 0 12px}
+ .adah-listing-page .collection-hero .commerce-title{margin:1px 0 7px;font-size:44px}
+ .adah-listing-page .collection-hero .commerce-lede{max-width:100%;font-size:14px;line-height:1.5}
+ .adah-listing-page .inventory-tools{padding:9px 0 14px}
+ .adah-listing-page .inventory-search-sort{display:grid;grid-template-columns:minmax(0,1fr) 130px;gap:8px;width:100%}
+ .adah-listing-page .inventory-search-sort input,.adah-listing-page .inventory-search-sort select{width:100%;min-width:0;min-height:42px;font-size:13px}
+ .adah-listing-page .product-grid{gap:21px 10px}
+}
+@media(max-width:390px){.adah-listing-page .inventory-search-sort{grid-template-columns:minmax(0,1fr) 112px}}

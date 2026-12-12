@@ -128,7 +128,8 @@
     "assets/pure-fabrics.png",
     "assets/worldwide-shipping.png",
     "assets/customisation-available.png",
-    "assets/omika-light-commerce.css"
+    "assets/omika-light-commerce.css",
+    "assets/adah-listing-refinements.css"
   ],
   "whatsapp_number": "+91 9997474682",
   "delivery_checker": "removed",
@@ -162,5 +163,13 @@
     "Increased size chart, size selection, Add to bag and Buy Now control sizes.",
     "Increased cart selected-size and quantity visibility using distinct upper/lower size chips.",
     "Increased the WhatsApp information note on the cart page."
+  ],
+  "adah_listing_layout_fixes": [
+    "Reduced announcement bar and navigation heights.",
+    "Reduced breadcrumb, collection hero and search/sort vertical spacing so products begin much higher on the page.",
+    "Changed search placeholder to Search.",
+    "Removed the Adah stamp from all 16 product images.",
+    "Removed the View piece label from all 16 product cards; cards remain clickable.",
+    "Centres a single remaining product in the final grid row, including after search and on responsive layouts."
   ]
 }
