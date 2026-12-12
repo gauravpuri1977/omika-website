@@ -211,15 +211,34 @@
     "privacy-policy.html",
     "cancellation-policy.html"
   ],
-  "sitewide_consistency_refinement_2026_12_12": [
-    "Removed all desktop top-navigation dropdown submenus while retaining top-level links.",
-    "Removed obsolete second-collection references and the unused empty-cart link; Adah is the only active collection.",
-    "Added borders to the homepage hamburger button and the Founder’s Note ribbon/link; removed top spacing above the ribbon.",
-    "Added a clear gap between newsletter email input and Subscribe button; matched button typography, border and radius to Login.",
-    "Removed footer payment icons and left-aligned Instagram in their place.",
-    "Aligned product listing metadata, product titles and descriptions to consistent row heights.",
-    "Rounded search and sort controls and improved text/arrow padding in bordered controls.",
-    "Moved the cart count badge inward so it no longer touches the bag-control border.",
-    "Bolded Adah collection headings and unified bordered control geometry."
-  ]
+  "final_consistency_repair_2026_12_12": {
+    "source_package": "omika-complete-site-polish-founder-account.zip",
+    "new_stylesheet": "assets/omika-final-consistency.css",
+    "stylesheet_load_order": "linked last in the head of every HTML page",
+    "product_card_stamps_removed": true,
+    "top_navigation_submenus_removed": true,
+    "footer_payment_icons_removed": true,
+    "instagram_left_aligned": true,
+    "listing_text_rows_aligned": true,
+    "newsletter_and_login_controls_standardised": true,
+    "founder_ribbon_and_link_bordered": true,
+    "homepage_hamburger_bordered": true,
+    "listing_search_sort_rounded": true,
+    "view_layout_link_padding_fixed": true,
+    "cart_count_inset": true,
+    "collection_heading_bold": true,
+    "github_modified": false,
+    "product_card_stamps_removed_count": 64,
+    "rendered_qa": [
+      "Four-column listing title rows and description rows have identical top coordinates across each row.",
+      "No Adah stamp elements remain in any HTML page.",
+      "Newsletter gap, button border, and typography match Login.",
+      "Founder ribbon/link border, hamburger border, rounded listing controls, view-layout padding, and inset bag count were checked in Chromium."
+    ],
+    "html_pages_verified": 27,
+    "product_pages_retained": 16,
+    "chromium_rendered_qa_passed": true,
+    "listing_title_and_description_rows_verified": true,
+    "newsletter_subscribe_login_typography_verified": true
+  }
 }

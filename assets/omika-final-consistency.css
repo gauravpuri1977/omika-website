@@ -1,0 +1,512 @@
+/* OMIKA FINAL SITE-WIDE CONSISTENCY — verified against actual page markup */
+
+/* Shared design tokens */
+:root{
+  --omika-border-soft:#ded4c7;
+  --omika-border-mid:#c9bba8;
+  --omika-border-strong:#806341;
+  --omika-control-radius:10px;
+}
+
+/* 1. No desktop navigation dropdowns or submenu affordances. */
+.nav-dropdown,
+.nav-chevron,
+.nav-item.has-dropdown{
+  display:none!important;
+}
+.nav .main-menu>a{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  min-height:40px;
+  padding:7px 10px!important;
+  text-decoration:none;
+}
+
+/* 2. Founder ribbon: flush to the top, framed ribbon and framed link. */
+html,body{margin-top:0!important}
+.announcement,
+.founder-note-page .top-note{
+  box-sizing:border-box!important;
+  margin-top:0!important;
+  border:1px solid var(--omika-border-mid)!important;
+}
+.announcement{
+  min-height:36px!important;
+  padding:3px 12px!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+}
+.announcement a{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  min-height:27px!important;
+  padding:3px 14px!important;
+  border:1.5px solid var(--omika-border-strong)!important;
+  border-radius:8px!important;
+  line-height:1.25!important;
+  text-decoration:none!important;
+}
+.founder-note-page .top-note{
+  min-height:36px!important;
+  padding:3px 12px!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+}
+
+/* 3. Hamburger: a visible frame on the homepage and every inner page. */
+.site-header button.menu-button,
+.site-header #menuToggle,
+.site-header #commerceMenuToggle{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:40px!important;
+  height:40px!important;
+  min-width:40px!important;
+  min-height:40px!important;
+  padding:7px!important;
+  border:1.6px solid var(--omika-border-strong)!important;
+  border-radius:10px!important;
+  background:#fffdf9!important;
+  color:#29251f!important;
+  box-sizing:border-box!important;
+}
+.site-header .menu-button svg{
+  width:22px!important;
+  height:22px!important;
+}
+
+/* 4. Newsletter: separated field and button, button geometry matches Login. */
+.site-footer .newsletter-form{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr) auto!important;
+  align-items:center!important;
+  gap:12px!important;
+  margin-top:15px!important;
+  padding:0!important;
+  border:0!important;
+}
+.site-footer .newsletter-form input{
+  display:block!important;
+  width:100%!important;
+  min-width:0!important;
+  min-height:40px!important;
+  padding:0 13px!important;
+  border:1.6px solid var(--omika-border-strong)!important;
+  border-radius:10px!important;
+  background:#fffdf9!important;
+  color:#29251f!important;
+  font:500 13px/1.25 'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif!important;
+  box-sizing:border-box!important;
+}
+.site-footer .newsletter-form button,
+.site-header .login-button{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  min-height:40px!important;
+  padding:0 16px!important;
+  border:1.6px solid var(--omika-border-strong)!important;
+  border-radius:10px!important;
+  background:transparent!important;
+  color:#574633!important;
+  font:600 13px/1.2 'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif!important;
+  letter-spacing:.015em!important;
+  white-space:nowrap!important;
+  box-sizing:border-box!important;
+}
+.site-footer .newsletter-form button:hover,
+.site-header .login-button:hover{
+  background:#806341!important;
+  color:#fffdf9!important;
+}
+
+/* 5. Footer: Instagram takes the left-most position; no payment logos. */
+.site-footer .payment-logos{display:none!important}
+.site-footer .footer-lower{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  gap:18px!important;
+}
+.site-footer .footer-social{
+  order:0!important;
+  display:flex!important;
+  justify-content:flex-start!important;
+  margin:0 auto 0 0!important;
+  text-align:left!important;
+}
+.site-footer .footer-social a{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:flex-start!important;
+  padding:7px 0!important;
+  color:#574633!important;
+  font-size:14px!important;
+}
+.site-footer .copyright{
+  margin-left:auto!important;
+  text-align:right!important;
+}
+
+/* 6. Product listing: lock metadata/title/description rows to shared heights.
+      This directly fixes the staggered text baselines in the supplied screenshot. */
+.adah-listing-page .product-grid{
+  align-items:start!important;
+}
+.adah-listing-page .product-card{
+  display:flex!important;
+  flex-direction:column!important;
+  min-width:0!important;
+  height:100%;
+}
+.adah-listing-page .product-card-tag,
+.adah-listing-page .product-card-cta{
+  display:none!important;
+}
+.adah-listing-page .product-card-info{
+  display:grid!important;
+  grid-template-rows:22px 2.4em 3em!important;
+  align-content:start!important;
+  gap:0!important;
+  min-width:0!important;
+  padding:13px 1px 0!important;
+}
+.adah-listing-page .product-card-meta{
+  display:flex!important;
+  align-items:flex-start!important;
+  justify-content:space-between!important;
+  gap:10px!important;
+  width:100%!important;
+  height:22px!important;
+  min-height:22px!important;
+  max-height:22px!important;
+  overflow:hidden!important;
+  font-family:'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif!important;
+  font-size:11px!important;
+  line-height:1.35!important;
+  letter-spacing:.07em!important;
+  text-transform:uppercase!important;
+}
+.adah-listing-page .product-card-meta span{
+  display:block!important;
+  min-width:0!important;
+  overflow:hidden!important;
+  text-overflow:ellipsis!important;
+  white-space:nowrap!important;
+}
+.adah-listing-page .product-card-meta span:last-child{
+  flex:0 0 auto!important;
+  font-size:13px!important;
+  font-weight:700!important;
+  letter-spacing:0!important;
+}
+.adah-listing-page .product-card-info h2{
+  display:-webkit-box!important;
+  -webkit-box-orient:vertical!important;
+  -webkit-line-clamp:2!important;
+  height:2.4em!important;
+  min-height:2.4em!important;
+  max-height:2.4em!important;
+  overflow:hidden!important;
+  margin:4px 0 7px!important;
+  color:#29251f!important;
+  font-family:'Italiana','Bodoni MT','Didot',Georgia,serif!important;
+  font-size:clamp(23px,1.45vw,30px)!important;
+  font-weight:400!important;
+  line-height:1.2!important;
+  letter-spacing:-.015em!important;
+  overflow-wrap:normal!important;
+}
+.adah-listing-page .product-card-info p{
+  display:-webkit-box!important;
+  -webkit-box-orient:vertical!important;
+  -webkit-line-clamp:2!important;
+  height:3em!important;
+  min-height:3em!important;
+  max-height:3em!important;
+  overflow:hidden!important;
+  margin:0!important;
+  color:#51483f!important;
+  font-family:'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif!important;
+  font-size:clamp(14px,.88vw,17px)!important;
+  font-weight:400!important;
+  line-height:1.5!important;
+}
+
+/* Similar-product cards follow the same typography; no collection stamp is rendered. */
+.similar-grid .product-card-tag{display:none!important}
+.similar-grid .product-card-info h2{
+  font-family:'Italiana','Bodoni MT','Didot',Georgia,serif!important;
+  font-weight:400!important;
+  line-height:1.2!important;
+}
+.similar-grid .product-card-info p{line-height:1.5!important}
+
+/* 7. Adah collection name is bold wherever it is used as a collection heading/label. */
+.adah-listing-page .collection-title-wrap .commerce-title,
+.adah-listing-page .commerce-breadcrumb a[href*="adah"],
+.adah-four-column-page .collection-title-wrap .commerce-title,
+.product-overline span,
+#adah-edit-title{
+  font-weight:700!important;
+}
+
+/* 8. Rounded search/sort controls and the four-column layout link. */
+.adah-listing-page .inventory-search-sort input,
+.adah-listing-page .inventory-search-sort select{
+  min-height:44px!important;
+  padding:0 15px!important;
+  border:1.6px solid var(--omika-border-strong)!important;
+  border-radius:11px!important;
+  background:#fffdf9!important;
+  color:#29251f!important;
+  box-sizing:border-box!important;
+}
+.adah-listing-page .inventory-search-sort select{
+  padding-right:34px!important;
+}
+.adah-listing-page .listing-view-switch{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:10px!important;
+  min-height:42px!important;
+  padding:9px 16px!important;
+  margin:4px 0!important;
+  border:1.6px solid var(--omika-border-strong)!important;
+  border-radius:10px!important;
+  box-sizing:border-box!important;
+  line-height:1.3!important;
+  white-space:nowrap!important;
+}
+.adah-listing-page .listing-view-switch span{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  padding:0 1px!important;
+  line-height:1!important;
+}
+
+/* 9. Shopping bag: inset the quantity badge so it sits inside the control border. */
+.site-header .bag-link{
+  position:relative!important;
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:42px!important;
+  height:42px!important;
+  min-width:42px!important;
+  min-height:42px!important;
+  padding:7px!important;
+  border:1.6px solid var(--omika-border-strong)!important;
+  border-radius:10px!important;
+  box-sizing:border-box!important;
+}
+.site-header .bag-link svg{
+  width:21px!important;
+  height:21px!important;
+}
+.site-header .bag-link .bag-count,
+.site-header .bag-link .saved-count{
+  top:2px!important;
+  right:2px!important;
+  min-width:17px!important;
+  height:17px!important;
+  padding:0 4px!important;
+  border:1px solid #fffdf9!important;
+  border-radius:999px!important;
+  line-height:15px!important;
+  box-sizing:border-box!important;
+  font-size:9px!important;
+}
+
+/* 10. Consistent geometry for other framed controls and existing bordered panels. */
+.site-header .icon-button:not(.menu-button):not(.bag-link){
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  min-width:40px!important;
+  min-height:40px!important;
+  padding:7px!important;
+  border:1.6px solid var(--omika-border-strong)!important;
+  border-radius:10px!important;
+  box-sizing:border-box!important;
+}
+.account-page .account-card,
+.account-page .benefits-card,
+.cart-page .cart-summary,
+.size-chart-dialog,
+.founder-note-page .founder-portrait img,
+.product-main-image,
+.product-card-image,
+.product-trust.promise-strip .trust-item{
+  border-color:var(--omika-border-soft)!important;
+  border-radius:8px!important;
+}
+.commerce-btn,.primary-button,.button,.btn,
+.size-chart-link,.quantity-control button{
+  box-sizing:border-box!important;
+}
+.commerce-btn,.primary-button,.button,.btn{
+  border-radius:10px!important;
+}
+
+/* Responsive alignment and control sizing. */
+@media(max-width:720px){
+  .site-footer .newsletter-form{grid-template-columns:minmax(0,1fr) auto!important;gap:9px!important}
+  .site-footer .newsletter-form input,
+  .site-footer .newsletter-form button,
+  .site-header .login-button{
+    min-height:36px!important;
+    font-size:11px!important;
+  }
+  .site-footer .newsletter-form input{padding:0 10px!important}
+  .site-footer .newsletter-form button,
+  .site-header .login-button{padding:0 12px!important}
+  .site-header button.menu-button,
+  .site-header #menuToggle,
+  .site-header #commerceMenuToggle{
+    width:38px!important;height:38px!important;
+    min-width:38px!important;min-height:38px!important;
+  }
+  .site-header .bag-link{
+    width:40px!important;height:40px!important;
+    min-width:40px!important;min-height:40px!important;
+  }
+  .adah-listing-page .product-card-info{
+    grid-template-rows:20px 3.6em 3em!important;
+    padding-top:10px!important;
+  }
+  .adah-listing-page .product-card-meta{
+    height:20px!important;min-height:20px!important;max-height:20px!important;
+  }
+  .adah-listing-page .product-card-info h2{
+    height:3.6em!important;min-height:3.6em!important;max-height:3.6em!important;
+    -webkit-line-clamp:3!important;
+    font-size:19px!important;
+  }
+  .adah-listing-page .product-card-info p{font-size:13px!important}
+}
+
+
+/* QA refinement: flex rows avoid margin overflow and guarantee aligned descriptions. */
+.adah-listing-page .product-card-info{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:stretch!important;
+  gap:6px!important;
+  padding:13px 1px 0!important;
+}
+.adah-listing-page .product-card-meta{
+  flex:0 0 22px!important;
+  width:100%!important;
+  margin:0!important;
+}
+.adah-listing-page .product-card-info h2{
+  flex:0 0 2.4em!important;
+  width:100%!important;
+  margin:0!important;
+  padding:0!important;
+  box-sizing:border-box!important;
+}
+.adah-listing-page .product-card-info p{
+  flex:0 0 3em!important;
+  width:100%!important;
+  margin:0!important;
+  padding:0!important;
+  box-sizing:border-box!important;
+}
+
+/* Keep the main navigation and action group in separate grid columns. */
+.site-header .nav{
+  grid-template-columns:40px auto minmax(0,1fr) auto!important;
+  gap:clamp(10px,1.35vw,20px)!important;
+}
+.site-header .nav .brand{
+  grid-column:2!important;
+  justify-self:start!important;
+  min-width:0!important;
+}
+.site-header .nav .main-menu{
+  grid-column:3!important;
+  justify-self:center!important;
+  min-width:0!important;
+  gap:clamp(8px,.95vw,15px)!important;
+  white-space:nowrap!important;
+}
+.site-header .nav .main-menu>a{
+  font-size:clamp(10px,.82vw,12px)!important;
+  padding:8px 0!important;
+}
+.site-header .nav .right{
+  grid-column:4!important;
+  justify-self:end!important;
+  gap:8px!important;
+}
+@media(max-width:1200px){
+  .site-header .nav{
+    grid-template-columns:40px auto minmax(0,1fr)!important;
+    gap:10px!important;
+  }
+  .site-header .nav .main-menu{display:none!important}
+  .site-header .nav .brand{grid-column:2!important}
+  .site-header .nav .right{grid-column:3!important;gap:6px!important}
+}
+@media(max-width:720px){
+  .site-header .nav{
+    grid-template-columns:38px minmax(0,1fr) auto!important;
+    width:calc(100% - 28px)!important;
+    gap:7px!important;
+  }
+  .site-header .nav .brand{grid-column:2!important;justify-self:start!important}
+  .site-header .nav .right{grid-column:3!important;gap:4px!important}
+  .site-header .nav .main-menu{display:none!important}
+  .adah-listing-page .product-card-info{
+    gap:5px!important;
+    padding-top:10px!important;
+  }
+  .adah-listing-page .product-card-meta{flex-basis:20px!important}
+  .adah-listing-page .product-card-info h2{
+    flex-basis:3.6em!important;
+    margin:0!important;
+  }
+  .adah-listing-page .product-card-info p{flex-basis:3em!important}
+}
+
+
+/* Final detail checks: no collection stamp can display; align footer links and Login/Subscribe. */
+.product-card-tag{display:none!important}
+.site-footer .footer-social,
+.site-footer .footer-social a{
+  flex:0 0 auto!important;
+  width:auto!important;
+  white-space:nowrap!important;
+}
+.site-footer .footer-social a{gap:4px!important}
+html body .site-header .nav a.login-button,
+html body .site-footer .newsletter-form button{
+  min-height:40px!important;
+  padding:0 16px!important;
+  border:1px solid var(--omika-border-strong)!important;
+  border-radius:10px!important;
+  font-family:'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif!important;
+  font-size:13px!important;
+  font-weight:600!important;
+  line-height:1.2!important;
+  letter-spacing:.015em!important;
+  text-transform:none!important;
+  box-sizing:border-box!important;
+}
+@media(max-width:720px){
+  html body .site-header .nav a.login-button,
+  html body .site-footer .newsletter-form button{
+    min-height:36px!important;
+    padding:0 12px!important;
+    font-size:11px!important;
+  }
+}
