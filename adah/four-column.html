@@ -252,6 +252,146 @@ html body footer#omikaFooter.site-footer .newsletter-form input {
 }
 </style>
 
+
+<style id="omika-footer-final-typography-and-spacing">
+/* Final footer geometry: four balanced columns with a visible, consistent gutter. */
+html body footer#omikaFooter.site-footer .footer-main {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  column-gap: 40px !important;
+  row-gap: 22px !important;
+  width: calc(100% - 40px) !important;
+  max-width: none !important;
+  margin: 0 auto !important;
+  padding: 26px 0 20px !important;
+  box-sizing: border-box !important;
+  align-items: start !important;
+}
+html body footer#omikaFooter.site-footer .footer-main > .footer-brand,
+html body footer#omikaFooter.site-footer .footer-main > .footer-column,
+html body footer#omikaFooter.site-footer .footer-main > .footer-newsletter {
+  display: block !important;
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  text-align: left !important;
+}
+html body footer#omikaFooter.site-footer .footer-brand > a {
+  display: inline-block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+html body footer#omikaFooter.site-footer .footer-brand img {
+  display: block !important;
+  width: 230px !important;
+  max-width: 100% !important;
+  height: auto !important;
+  max-height: 58px !important;
+  object-fit: contain !important;
+  object-position: left center !important;
+}
+html body footer#omikaFooter.site-footer .footer-brand p {
+  width: 100% !important;
+  max-width: 420px !important;
+  margin: 10px 0 0 !important;
+  padding: 0 !important;
+  font-family: 'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  line-height: 1.5 !important;
+  letter-spacing: 0 !important;
+  word-spacing: normal !important;
+  color: #51483f !important;
+  text-align: justify !important;
+  text-align-last: left !important;
+  text-justify: inter-word !important;
+  overflow-wrap: normal !important;
+  hyphens: none !important;
+}
+html body footer#omikaFooter.site-footer .footer-newsletter p {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 10px 0 0 !important;
+  padding: 0 !important;
+  font-family: 'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  line-height: 1.5 !important;
+  letter-spacing: 0 !important;
+  color: #51483f !important;
+  text-align: left !important;
+}
+html body footer#omikaFooter.site-footer .footer-column h2,
+html body footer#omikaFooter.site-footer .footer-newsletter h2 {
+  margin: 0 0 12px !important;
+  padding: 0 !important;
+  text-align: left !important;
+}
+html body footer#omikaFooter.site-footer .footer-column ul {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 4px !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+html body footer#omikaFooter.site-footer .footer-column li,
+html body footer#omikaFooter.site-footer .footer-column li a {
+  display: block !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-family: 'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  line-height: 1.5 !important;
+  letter-spacing: 0 !important;
+  color: #51483f !important;
+  text-align: left !important;
+}
+html body footer#omikaFooter.site-footer .newsletter-form {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  gap: 10px !important;
+  width: 100% !important;
+  margin: 12px 0 0 !important;
+}
+html body footer#omikaFooter.site-footer .newsletter-form input {
+  width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+@media (max-width: 1050px) {
+  html body footer#omikaFooter.site-footer .footer-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    column-gap: 32px !important;
+    row-gap: 24px !important;
+    width: calc(100% - 48px) !important;
+  }
+  html body footer#omikaFooter.site-footer .footer-brand p {
+    max-width: 100% !important;
+  }
+}
+@media (max-width: 600px) {
+  html body footer#omikaFooter.site-footer .footer-main {
+    grid-template-columns: 1fr !important;
+    column-gap: 0 !important;
+    row-gap: 18px !important;
+    width: calc(100% - 36px) !important;
+    padding: 22px 0 16px !important;
+  }
+  html body footer#omikaFooter.site-footer .footer-brand p,
+  html body footer#omikaFooter.site-footer .footer-newsletter p,
+  html body footer#omikaFooter.site-footer .footer-column li a {
+    font-size: 14px !important;
+  }
+}
+</style>
+
 </head>
 <body class="commerce-page adah-listing-page adah-four-column-page">
 <div class="announcement"><a href="../founder-note.html" aria-label="Read the Founder’s Note">Founder’s Note</a></div>
