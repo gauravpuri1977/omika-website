@@ -614,11 +614,127 @@ html body.adah-listing-page .product-card-info .product-card-price {
 }
 </style>
 
+
+
+
+
+<style id="omika-dec14-footer-spacing-half">
+/* Reduce the final content-to-footer breathing room by 50% across every page. */
+html body.home-page main > .collection-product-section:last-child {
+  padding-bottom: 28px !important;
+}
+html body main.founder-main {
+  padding-bottom: 21px !important;
+}
+html body main.policy-main {
+  padding-bottom: 48px !important;
+}
+html body main.product-page-main {
+  padding-bottom: 16px !important;
+}
+html body main.product-page-main .similar-section:last-child {
+  padding-bottom: 23px !important;
+}
+html body main.cart-page {
+  padding-bottom: 17px !important;
+}
+html body main.cart-page .cart-layout:last-child {
+  padding-bottom: 9px !important;
+}
+html body.account-page main {
+  padding-bottom: 21px !important;
+}
+html body.adah-listing-page main .product-grid:last-child,
+html body main.commerce-wrap .product-grid:last-child {
+  padding-bottom: 35px !important;
+}
+@media (max-width: 720px) {
+  html body.home-page main > .collection-product-section:last-child {
+    padding-bottom: 21px !important;
+  }
+  html body main.policy-main {
+    padding-bottom: 34px !important;
+  }
+  html body main.founder-main {
+    padding-bottom: 15px !important;
+  }
+  html body.account-page main {
+    padding-bottom: 16px !important;
+  }
+  html body main.product-page-main .similar-section:last-child {
+    padding-bottom: 18px !important;
+  }
+  html body main.cart-page .cart-layout:last-child {
+    padding-bottom: 7px !important;
+  }
+  html body.adah-listing-page main .product-grid:last-child,
+  html body main.commerce-wrap .product-grid:last-child {
+    padding-bottom: 23px !important;
+  }
+}
+</style>
+
+
+
+
+
+
+
+
+<style id="omika-dec14-shared-header-logo-refinement">
+/* Use the supplied Omika wordmark; hide the text fallback unless the image itself fails. */
+html body .site-header .brand-fallback {
+  display: none;
+}
+@media (max-width: 720px) {
+  html body .site-header .nav > .brand {
+    left: calc(50% - 53px) !important;
+    width: clamp(95px, 32vw, 125px) !important;
+    max-width: clamp(95px, 32vw, 125px) !important;
+    min-width: 0 !important;
+    flex: 0 1 auto !important;
+  }
+  html body .site-header .nav > .brand img {
+    width: 100% !important;
+    max-width: 100% !important;
+    max-height: 48px !important;
+    object-fit: contain !important;
+  }
+}
+</style>
+
 </head>
 <body>
-<header class="policy-header">
-  <a href="index.html" aria-label="Omika Couture home"><img src="assets/omika-logo-transparent.png" alt="Omika Couture"></a>
-  <a class="policy-home" href="index.html">← Back to Omika</a>
+<div class="announcement"><a href="founder-note.html" aria-label="Read the Founder’s Note">Founder’s Note</a></div>
+<header class="site-header">
+  <nav class="nav" aria-label="Main navigation">
+    <button class="icon-button menu-button" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
+    <a class="brand" href="index.html#top" aria-label="Omika Couture home">
+      <img id="brandLogo" src="assets/omika-logo-transparent.png" alt="Omika Couture">
+      <span class="brand-fallback" id="brandFallback">OMIKA</span>
+    </a>
+    <div class="nav-group right">
+      <a class="icon-button" href="adah/index.html#inventorySearch" aria-label="Search collections">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+      </a>
+      <a class="icon-button bag-link" href="cart/index.html" id="bagButton" aria-label="Open shopping bag">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+        <span class="saved-count bag-count" data-cart-count hidden>0</span>
+      </a>
+      <a class="login-button" href="account.html#sign-in" aria-label="Customer login">Login</a>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="adah/index.html">Special Prices</a>
+    <a href="index.html#adah-edit">New Arrivals</a>
+    <a href="index.html#adah-edit">Shop By Collection</a>
+    <a href="index.html#adah-edit">Shop By Occasion</a>
+    <a href="index.html#adah-edit">Shop By Style</a>
+    <a href="https://www.instagram.com/omikaofficial.in/" target="_blank" rel="noopener">Shop the Look</a>
+    <a href="https://www.instagram.com/omikaofficial.in/" target="_blank" rel="noopener">Celebrity Look</a>
+  </div>
 </header>
 <main class="policy-main">
   <p class="policy-eyebrow">Omika Couture · Customer Information</p>
@@ -661,5 +777,29 @@ document.getElementById('omikaEmailSignup')?.addEventListener('submit', function
 });
 </script>
 
+
+<script id="omika-policy-header-interactions">
+(() => {
+  const toggle = document.getElementById('menuToggle');
+  const menu = document.getElementById('mobileMenu');
+  if (!toggle || !menu) return;
+  const close = () => {
+    menu.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.setAttribute('aria-label', 'Open menu');
+  };
+  toggle.addEventListener('click', () => {
+    const isOpen = menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', String(isOpen));
+    toggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+  });
+  menu.querySelectorAll('a').forEach(link => link.addEventListener('click', close));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') close();
+  });
+})();
+</script>
+
+<script src="assets/omika-whatsapp.js" defer></script>
 </body>
 </html>

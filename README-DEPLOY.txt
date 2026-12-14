@@ -284,3 +284,21 @@ homepage/collection poster images referenced by the HTML. These are listed in
 MEDIA-ASSETS-NOT-IN-SOURCE.txt. They may already exist on the live server; preserve
 those existing image/video assets when applying this overlay. The source pack did not
 provide the media bytes, so this update does not fabricate or replace product imagery.
+
+
+LATEST FOLLOW-UP REFINEMENTS — 14 DECEMBER 2026
+-----------------------------------------------
+- Replaced the logo-only black header on all five policy pages with the homepage header:
+  Founder’s Note announcement strip, OMIKA wordmark, burger menu, search, cart and Login.
+- Added the same responsive menu behavior on the policy pages. Search navigates to the
+  Adah product search field; cart and Login link to their corresponding site pages.
+- Corrected the narrow-screen header wordmark placement so it does not collide with
+  the search/cart/Login controls. The supplied logo remains the only visible wordmark.
+- Added 16px of clear space between homepage product pricing and the View All row.
+  The View All button is centred both horizontally and vertically in its row and remains
+  40px high.
+- Reduced the final content-to-footer spacing by 50% on desktop and mobile:
+  homepage, Adah listings, all product pages, cart, account, Founder’s Note and all
+  five policy pages. For product and cart pages, both trailing section and main padding
+  were halved so the combined footer gap is reduced by 50%.
+- Rechecked desktop/mobile policy headers and responsive menu interaction.

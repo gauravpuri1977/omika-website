@@ -294,7 +294,12 @@
     "View All has no extra gap after product grid and matches Login at 40px height.",
     "Policy headers match homepage deep green background.",
     "Homepage burger anchors repaired; dead legacy shop.css/shop.js references removed.",
-    "All 27 HTML pages audited for duplicate IDs and broken non-media links/anchors."
+    "All 27 HTML pages audited for duplicate IDs and broken non-media links/anchors.",
+    "All five policy pages use the homepage announcement strip and full header with logo, burger, search, cart and Login.",
+    "Policy pages include responsive burger-menu behavior; search links to Adah search.",
+    "Mobile wordmark repositioned to prevent overlap with header controls.",
+    "Homepage View All now has 16px separation from product pricing and is vertically centred.",
+    "Footer lead-in spacing halved across homepage, Adah listings, product pages, cart, account, Founder’s Note and policies on desktop/mobile."
   ],
   "quality_checks": {
     "html_pages": 27,

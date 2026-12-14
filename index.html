@@ -1304,6 +1304,121 @@ html body.home-page .collection-view-all .collection-view-button {
 }
 </style>
 
+
+<style id="omika-dec14-viewall-spacing-centering">
+html body.home-page .collection-view-all {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+  min-height: 56px !important;
+  height: auto !important;
+  margin: 16px 0 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  line-height: 1 !important;
+}
+html body.home-page .collection-view-all .collection-view-button {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  height: 40px !important;
+  min-height: 40px !important;
+  max-height: 40px !important;
+  margin: 0 auto !important;
+  box-sizing: border-box !important;
+}
+</style>
+
+
+
+
+
+<style id="omika-dec14-footer-spacing-half">
+/* Reduce the final content-to-footer breathing room by 50% across every page. */
+html body.home-page main > .collection-product-section:last-child {
+  padding-bottom: 28px !important;
+}
+html body main.founder-main {
+  padding-bottom: 21px !important;
+}
+html body main.policy-main {
+  padding-bottom: 48px !important;
+}
+html body main.product-page-main {
+  padding-bottom: 16px !important;
+}
+html body main.product-page-main .similar-section:last-child {
+  padding-bottom: 23px !important;
+}
+html body main.cart-page {
+  padding-bottom: 17px !important;
+}
+html body main.cart-page .cart-layout:last-child {
+  padding-bottom: 9px !important;
+}
+html body.account-page main {
+  padding-bottom: 21px !important;
+}
+html body.adah-listing-page main .product-grid:last-child,
+html body main.commerce-wrap .product-grid:last-child {
+  padding-bottom: 35px !important;
+}
+@media (max-width: 720px) {
+  html body.home-page main > .collection-product-section:last-child {
+    padding-bottom: 21px !important;
+  }
+  html body main.policy-main {
+    padding-bottom: 34px !important;
+  }
+  html body main.founder-main {
+    padding-bottom: 15px !important;
+  }
+  html body.account-page main {
+    padding-bottom: 16px !important;
+  }
+  html body main.product-page-main .similar-section:last-child {
+    padding-bottom: 18px !important;
+  }
+  html body main.cart-page .cart-layout:last-child {
+    padding-bottom: 7px !important;
+  }
+  html body.adah-listing-page main .product-grid:last-child,
+  html body main.commerce-wrap .product-grid:last-child {
+    padding-bottom: 23px !important;
+  }
+}
+</style>
+
+
+
+
+
+
+
+
+<style id="omika-dec14-shared-header-logo-refinement">
+/* Use the supplied Omika wordmark; hide the text fallback unless the image itself fails. */
+html body .site-header .brand-fallback {
+  display: none;
+}
+@media (max-width: 720px) {
+  html body .site-header .nav > .brand {
+    left: calc(50% - 53px) !important;
+    width: clamp(95px, 32vw, 125px) !important;
+    max-width: clamp(95px, 32vw, 125px) !important;
+    min-width: 0 !important;
+    flex: 0 1 auto !important;
+  }
+  html body .site-header .nav > .brand img {
+    width: 100% !important;
+    max-width: 100% !important;
+    max-height: 48px !important;
+    object-fit: contain !important;
+  }
+}
+</style>
+
 </head>
 <body class="home-page">
 <a class="skip-link" href="#main-content">Skip to content</a>

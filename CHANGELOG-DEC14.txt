@@ -50,3 +50,16 @@ ADDITIONAL REFINEMENTS:
 - Audited all 27 HTML pages: zero duplicate IDs, broken local non-media references,
   broken same-page anchors or stale legacy references.
 - Source media limitation documented in MEDIA-ASSETS-NOT-IN-SOURCE.txt.
+
+14 DECEMBER 2026 — FOLLOW-UP HEADER / SPACING
+- All five policy pages now use the homepage announcement strip and full site header:
+  burger menu, supplied OMIKA logo, search, cart and Login.
+- Added responsive menu open/close interaction to policy pages.
+- Search icon routes to the Adah listing search field; cart and Login route correctly.
+- Adjusted mobile wordmark position to prevent collision with the right-side controls;
+  hid the text fallback while the supplied logo is present.
+- Added a 16px gap from product price to the View All row; View All is centred in a
+  56px row and the button itself is vertically centred at 40px height.
+- Halved combined bottom spacing before the footer on desktop and mobile, including
+  homepage collection section, Adah listing, product suggestions, cart layout, account,
+  Founder’s Note and policy content.
