@@ -1,0 +1,38 @@
+OMIKA MEDIA ASSETS NOT PRESENT IN THE SUPPLIED SOURCE ZIP
+==========================================================
+
+The HTML references these image files, but their bytes were not present in the
+deployment ZIP used for this update. Do not delete existing live-server copies.
+This patch is designed to be merged over the existing site, not used after a clean wipe.
+
+Adah product images:
+../Adah/Images/OM-1009.jpg.webp
+../Adah/Images/OM-1026.jpg.webp
+../Adah/Images/OM-1027.jpg.webp
+../Adah/Images/OM-1028.jpg.webp
+../Adah/Images/OM-1029.jpg.webp
+../Adah/Images/OM-1030.jpg.webp
+../Adah/Images/OM-1034.jpg.webp
+../Adah/Images/OM-1035.jpg.webp
+../Adah/Images/OM-1110.jpg.webp
+../Adah/Images/OM-1111.jpg.webp
+../Adah/Images/OM-1112.jpg.webp
+../Adah/Images/OM-1113.jpg.webp
+../Adah/Images/OM-1114.jpg.webp
+../Adah/Images/OM-1115.jpg.webp
+../Adah/Images/OM-1116.jpg.webp
+../Adah/Images/OM-1117.jpg.webp
+Adah/Images/OM-1009.jpg.webp
+Adah/Images/OM-1026.jpg.webp
+Adah/Images/OM-1027.jpg.webp
+Adah/Images/OM-1034.jpg.webp
+
+Homepage / collection poster imagery:
+assets/collection-adah.jpg
+assets/poster-details.jpg
+assets/poster-entrance.jpg
+assets/poster-feeling.jpg
+assets/poster-silhouette.jpg
+
+The supplied source ZIP therefore cannot be used as a clean-room replacement for the
+whole website unless these media files are separately retained/restored.

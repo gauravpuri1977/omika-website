@@ -287,7 +287,14 @@
     "Removed footer borders, outlines and shadows across all pages.",
     "Reduced homepage product title-to-price spacing.",
     "Matched homepage View All button dimensions to Login and reduced the gap above it.",
-    "Homepage View All and Login controls both use an exact 38px height."
+    "Homepage View All and Login controls both use an exact 38px height.",
+    "Screenshot-driven full-width three-column footer correction with uninterrupted background.",
+    "Homepage product cards now use content-sized title and price rows.",
+    "Product detail suggestions hide short descriptions and stack title directly above price.",
+    "View All has no extra gap after product grid and matches Login at 40px height.",
+    "Policy headers match homepage deep green background.",
+    "Homepage burger anchors repaired; dead legacy shop.css/shop.js references removed.",
+    "All 27 HTML pages audited for duplicate IDs and broken non-media links/anchors."
   ],
   "quality_checks": {
     "html_pages": 27,
@@ -302,5 +309,9 @@
     "founder_sentence_removed": true,
     "excel_present": true,
     "footer_override_pages": 27
+  },
+  "source_media_limitation": {
+    "missing_unique_media_paths": 25,
+    "note": "Media bytes were not present in the supplied source ZIP; preserve existing live media directories when applying the overlay."
   }
 }

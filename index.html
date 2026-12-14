@@ -255,7 +255,6 @@ body{background:var(--ink);color:var(--bone)}
 .saved-open,.saved-remove{color:#68785d}
 
 </style>
-<link rel="stylesheet" href="assets/shop.css">
 <style id="belong-inspired-header-footer">
 .site-header{background:rgba(250,248,242,.97)!important;border-bottom:1px solid #e5e0d6!important;color:#24251f!important}
 .nav{height:78px!important;width:min(1500px,calc(100% - 64px))!important;display:grid!important;grid-template-columns:auto 1fr auto!important;gap:clamp(24px,4vw,70px)!important}
@@ -998,6 +997,313 @@ html body.home-page .collection-view-button {
 }
 </style>
 
+
+<style id="omika-dec14-screenshot-final-fix">
+/* ---------- HOMEPAGE PRODUCT CARDS ---------- */
+/* Previous CSS reserved 54px + 44px rows even after hiding the description.
+   Use content-sized rows so price follows the title immediately. */
+html body.home-page .collection-product-info {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  gap: 0 !important;
+  row-gap: 0 !important;
+  padding: 10px 0 0 !important;
+  margin: 0 !important;
+  min-height: 0 !important;
+  height: auto !important;
+}
+html body.home-page .collection-product-info h3,
+html body.home-page .collection-product-info h3 a {
+  display: block !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-family: "Comic Sans MS", "Comic Sans", cursive !important;
+  font-size: clamp(19px, 1.45vw, 22px) !important;
+  font-weight: 400 !important;
+  line-height: 1.18 !important;
+}
+html body.home-page .collection-product-info .product-price {
+  display: block !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-family: "DM Sans", "Avenir Next", "Segoe UI", Arial, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  line-height: 1.25 !important;
+}
+
+/* View All sits directly under the product grid and keeps the same compact control height as Login. */
+html body.home-page .collection-view-all {
+  position: relative !important;
+  top: 0 !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1 !important;
+  min-height: 0 !important;
+}
+html body.home-page .collection-view-button,
+html body.home-page .login-button {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  height: 38px !important;
+  min-height: 38px !important;
+  padding: 0 16px !important;
+  box-sizing: border-box !important;
+  line-height: 1 !important;
+}
+html body.home-page .collection-product-grid {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+/* ---------- PRODUCT DETAIL SUGGESTIONS ---------- */
+/* Suggestions show only product name and price; short description belongs only on product detail itself. */
+html body.commerce-page .similar-grid .product-card-info {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 0 !important;
+  row-gap: 0 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 10px 0 0 !important;
+  margin: 0 !important;
+}
+html body.commerce-page .similar-grid .product-card-info > p:not(.product-card-price),
+html body.commerce-page .similar-grid .product-card-info > .product-card-description,
+html body.commerce-page .similar-grid .product-card-info > .product-description {
+  display: none !important;
+}
+html body.commerce-page .similar-grid .product-card-info h2 {
+  display: block !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-family: "Comic Sans MS", "Comic Sans", cursive !important;
+  font-size: 19px !important;
+  font-weight: 400 !important;
+  line-height: 1.18 !important;
+}
+html body.commerce-page .similar-grid .product-card-price {
+  display: block !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-family: "DM Sans", "Avenir Next", "Segoe UI", Arial, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  line-height: 1.25 !important;
+}
+
+/* ---------- THREE-COLUMN FOOTER ---------- */
+/* Use one uninterrupted background across the entire footer; no inset panel or side strips. */
+html body footer#omikaFooter.site-footer {
+  display: block !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: #f0efe9 !important;
+  background-color: #f0efe9 !important;
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+}
+html body footer#omikaFooter.site-footer .footer-main {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  column-gap: clamp(28px, 3.2vw, 66px) !important;
+  row-gap: 20px !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 30px clamp(24px, 3.2vw, 66px) 24px !important;
+  box-sizing: border-box !important;
+  background: #f0efe9 !important;
+  align-items: start !important;
+  justify-items: stretch !important;
+}
+html body footer#omikaFooter.site-footer .footer-main > .footer-column,
+html body footer#omikaFooter.site-footer .footer-main > .footer-newsletter {
+  display: block !important;
+  grid-column: auto !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  text-align: left !important;
+}
+html body footer#omikaFooter.site-footer .footer-lower {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  flex-wrap: wrap !important;
+  gap: 14px !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-height: 54px !important;
+  margin: 0 !important;
+  padding: 10px clamp(24px, 3.2vw, 66px) !important;
+  box-sizing: border-box !important;
+  background: #f0efe9 !important;
+  border: 0 !important;
+}
+html body footer#omikaFooter.site-footer,
+html body footer#omikaFooter.site-footer * {
+  border-top-color: transparent;
+}
+html body footer#omikaFooter.site-footer .footer-main > .footer-column h2,
+html body footer#omikaFooter.site-footer .footer-main > .footer-newsletter h2 {
+  margin: 0 0 12px !important;
+  padding: 0 !important;
+  text-align: left !important;
+}
+html body footer#omikaFooter.site-footer .footer-main > .footer-column ul {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 4px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+html body footer#omikaFooter.site-footer .footer-main > .footer-column li,
+html body footer#omikaFooter.site-footer .footer-main > .footer-column li a,
+html body footer#omikaFooter.site-footer .footer-main > .footer-newsletter p {
+  margin: 0 !important;
+  padding: 0 !important;
+  font-size: 15px !important;
+  line-height: 1.5 !important;
+  text-align: left !important;
+}
+html body footer#omikaFooter.site-footer .footer-main > .footer-newsletter .newsletter-form {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) max-content !important;
+  align-items: stretch !important;
+  gap: 10px !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 12px 0 0 !important;
+}
+html body footer#omikaFooter.site-footer .footer-main > .footer-newsletter .newsletter-form label.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0,0,0,0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+html body footer#omikaFooter.site-footer .footer-main > .footer-newsletter .newsletter-form input {
+  width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+html body footer#omikaFooter.site-footer .footer-main > .footer-newsletter .newsletter-form button {
+  width: auto !important;
+  min-width: max-content !important;
+  white-space: nowrap !important;
+  margin: 0 !important;
+}
+@media (max-width: 900px) {
+  html body footer#omikaFooter.site-footer .footer-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    column-gap: 28px !important;
+    row-gap: 24px !important;
+    padding: 26px 24px 20px !important;
+  }
+  html body footer#omikaFooter.site-footer .footer-main > .footer-newsletter {
+    grid-column: 1 / -1 !important;
+  }
+}
+@media (max-width: 600px) {
+  html body footer#omikaFooter.site-footer .footer-main {
+    grid-template-columns: 1fr !important;
+    row-gap: 20px !important;
+    padding: 24px 20px 18px !important;
+  }
+  html body footer#omikaFooter.site-footer .footer-main > .footer-newsletter {
+    grid-column: auto !important;
+  }
+  html body footer#omikaFooter.site-footer .footer-lower {
+    align-items: flex-start !important;
+    flex-direction: column !important;
+    padding: 10px 20px !important;
+  }
+}
+
+/* ---------- POLICY HEADER ---------- */
+/* Match the homepage's deep green header surface, while retaining the centred wordmark. */
+html body .policy-header {
+  background: rgba(17, 21, 17, .96) !important;
+  border-bottom: 0 !important;
+  box-shadow: none !important;
+}
+html body .policy-header .policy-home {
+  color: #d5d8cd !important;
+  border-bottom-color: rgba(213,216,205,.55) !important;
+}
+</style>
+
+
+<style id="omika-dec14-listing-description-guard">
+html body.adah-listing-page .product-card-info {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 0 !important;
+  row-gap: 0 !important;
+}
+html body.adah-listing-page .product-card-info > p:not(.product-card-price),
+html body.adah-listing-page .product-card-info > .product-card-description {
+  display: none !important;
+}
+html body.adah-listing-page .product-card-info h2,
+html body.adah-listing-page .product-card-info .product-card-price {
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+</style>
+
+
+
+
+
+<style id="omika-dec14-login-viewall-exact-height">
+html body.home-page .nav .login-button,
+html body.home-page .collection-view-all .collection-view-button {
+  height: 40px !important;
+  min-height: 40px !important;
+  max-height: 40px !important;
+  box-sizing: border-box !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  line-height: 1 !important;
+}
+</style>
+
 </head>
 <body class="home-page">
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -1013,11 +1319,11 @@ html body.home-page .collection-view-button {
   </div>
  </nav>
  <div class="mobile-menu" id="mobileMenu">
-  <a href="#collections">Special Prices</a>
-  <a href="#collections">New Arrivals</a>
-  <a href="#collections">Shop By Collection</a>
-  <a href="#collections">Shop By Occasion</a>
-  <a href="#collections">Shop By Style</a>
+  <a href="adah/index.html">Special Prices</a>
+  <a href="#adah-edit">New Arrivals</a>
+  <a href="#adah-edit">Shop By Collection</a>
+  <a href="#adah-edit">Shop By Occasion</a>
+  <a href="#adah-edit">Shop By Style</a>
   <a href="https://www.instagram.com/omikaofficial.in/" target="_blank" rel="noopener">Shop the Look</a>
   <a href="https://www.instagram.com/omikaofficial.in/" target="_blank" rel="noopener">Celebrity Look</a>
  </div>
@@ -1035,12 +1341,12 @@ html body.home-page .collection-view-button {
  <!-- SECTION DISABLED PER REQUEST: Contemporary Indian wear. Original markup retained below for easy restoration.
 <section class="intro">
   <div><div class="eyebrow">Contemporary Indian wear</div><h1>Indian craft.<br><em>Modern instinct.</em></h1></div>
-  <div class="intro-aside"><p>Expressive colour, considered detail and silhouettes that move with you — made for the moments you will remember.</p><div class="actions"><a class="button primary" href="#new-arrivals">Explore the collection <span class="arrow">↗</span></a><a class="button outline" href="#collections">Meet Adah</a></div></div>
+  <div class="intro-aside"><p>Expressive colour, considered detail and silhouettes that move with you — made for the moments you will remember.</p><div class="actions"><a class="button primary" href="#adah-edit">Explore the collection <span class="arrow">↗</span></a><a class="button outline" href="#adah-edit">Meet Adah</a></div></div>
  </section>
 END DISABLED SECTION -->
  <!-- SECTION DISABLED PER REQUEST: Fresh from the atelier / The new edit. Original markup retained below for easy restoration.
  <section class="section" id="new-arrivals">
-  <div class="section-head"><div><div class="section-kicker">Fresh from the atelier</div><h2 class="section-title">The new edit</h2><p class="section-description">New-season expressions, occasion-ready favourites and pieces worth coming back to.</p></div><a class="text-link" href="#collections">Explore all edits <span>↗</span></a></div>
+  <div class="section-head"><div><div class="section-kicker">Fresh from the atelier</div><h2 class="section-title">The new edit</h2><p class="section-description">New-season expressions, occasion-ready favourites and pieces worth coming back to.</p></div><a class="text-link" href="#adah-edit">Explore all edits <span>↗</span></a></div>
   <div class="edit-filter-bar" role="group" aria-label="Filter the new edit">
    <button type="button" class="edit-filter active" data-filter="all" aria-pressed="true">All looks</button>
    <button type="button" class="edit-filter" data-filter="occasion" aria-pressed="false">Occasion</button>
@@ -1049,10 +1355,10 @@ END DISABLED SECTION -->
    <span class="filter-status" id="filterStatus" aria-live="polite">Four edits to explore</span>
   </div>
   <div class="arrival-grid">
-   <a class="shop-card" href="#new-arrivals" data-visual-card data-look data-look-id="new-arrivals" data-look-title="New Arrivals" data-look-copy="New-season colour, confident embroidery and pieces that make an entrance." data-tags="occasion statement"><div class="image-frame"><img src="assets/category-new-arrivals.jpg" alt="Model in a vivid pink and red embroidered Omika ensemble" width="1100" height="1556" loading="eager" decoding="async"><span class="image-chip">Just arrived</span><span class="card-arrow">↗</span></div><div class="shop-info"><div><h3>New Arrivals</h3><p>Meet your next favourite</p></div><span class="simple-arrow">↗</span></div></a>
-   <a class="shop-card" href="#new-arrivals" data-visual-card data-look data-look-id="drapes" data-look-title="Drapes" data-look-copy="Soft movement, beautiful folds and an effortless way to make a statement." data-tags="statement occasion"><div class="image-frame"><img src="assets/category-drapes.jpg" alt="Model in an ivory ensemble with a flowing dupatta" width="1100" height="1556" loading="lazy" decoding="async"><span class="image-chip">The drape edit</span><span class="card-arrow">↗</span></div><div class="shop-info"><div><h3>Drapes</h3><p>Ease in every fold</p></div><span class="simple-arrow">↗</span></div></a>
-   <a class="shop-card" href="#new-arrivals" data-visual-card data-look data-look-id="ready-to-wear" data-look-title="Ready to Wear" data-look-copy="Considered silhouettes and expressive details for dressing beautifully, without the fuss." data-tags="everyday"><div class="image-frame"><img src="assets/category-ready-to-wear.jpg" alt="Model in a soft lilac embroidered ready-to-wear look" width="1100" height="1556" loading="lazy" decoding="async"><span class="image-chip">Ready when you are</span><span class="card-arrow">↗</span></div><div class="shop-info"><div><h3>Ready to Wear</h3><p>Statement made simple</p></div><span class="simple-arrow">↗</span></div></a>
-   <a class="shop-card" href="#new-arrivals" data-visual-card data-look data-look-id="festive-edit" data-look-title="Festive Edit" data-look-copy="Colour, craft and occasion dressing for the moments worth celebrating." data-tags="occasion statement"><div class="image-frame"><img src="assets/category-festive-edit.jpg" alt="Model in a vivid yellow and violet festive outfit" width="1100" height="1556" loading="lazy" decoding="async"><span class="image-chip">Occasion ready</span><span class="card-arrow">↗</span></div><div class="shop-info"><div><h3>Festive Edit</h3><p>Dress up, feel like you</p></div><span class="simple-arrow">↗</span></div></a>
+   <a class="shop-card" href="#adah-edit" data-visual-card data-look data-look-id="new-arrivals" data-look-title="New Arrivals" data-look-copy="New-season colour, confident embroidery and pieces that make an entrance." data-tags="occasion statement"><div class="image-frame"><img src="assets/category-new-arrivals.jpg" alt="Model in a vivid pink and red embroidered Omika ensemble" width="1100" height="1556" loading="eager" decoding="async"><span class="image-chip">Just arrived</span><span class="card-arrow">↗</span></div><div class="shop-info"><div><h3>New Arrivals</h3><p>Meet your next favourite</p></div><span class="simple-arrow">↗</span></div></a>
+   <a class="shop-card" href="#adah-edit" data-visual-card data-look data-look-id="drapes" data-look-title="Drapes" data-look-copy="Soft movement, beautiful folds and an effortless way to make a statement." data-tags="statement occasion"><div class="image-frame"><img src="assets/category-drapes.jpg" alt="Model in an ivory ensemble with a flowing dupatta" width="1100" height="1556" loading="lazy" decoding="async"><span class="image-chip">The drape edit</span><span class="card-arrow">↗</span></div><div class="shop-info"><div><h3>Drapes</h3><p>Ease in every fold</p></div><span class="simple-arrow">↗</span></div></a>
+   <a class="shop-card" href="#adah-edit" data-visual-card data-look data-look-id="ready-to-wear" data-look-title="Ready to Wear" data-look-copy="Considered silhouettes and expressive details for dressing beautifully, without the fuss." data-tags="everyday"><div class="image-frame"><img src="assets/category-ready-to-wear.jpg" alt="Model in a soft lilac embroidered ready-to-wear look" width="1100" height="1556" loading="lazy" decoding="async"><span class="image-chip">Ready when you are</span><span class="card-arrow">↗</span></div><div class="shop-info"><div><h3>Ready to Wear</h3><p>Statement made simple</p></div><span class="simple-arrow">↗</span></div></a>
+   <a class="shop-card" href="#adah-edit" data-visual-card data-look data-look-id="festive-edit" data-look-title="Festive Edit" data-look-copy="Colour, craft and occasion dressing for the moments worth celebrating." data-tags="occasion statement"><div class="image-frame"><img src="assets/category-festive-edit.jpg" alt="Model in a vivid yellow and violet festive outfit" width="1100" height="1556" loading="lazy" decoding="async"><span class="image-chip">Occasion ready</span><span class="card-arrow">↗</span></div><div class="shop-info"><div><h3>Festive Edit</h3><p>Dress up, feel like you</p></div><span class="simple-arrow">↗</span></div></a>
   </div>
  </section>
  END DISABLED SECTION -->
@@ -1065,7 +1371,7 @@ END DISABLED SECTION -->
    <p class="editorial-overline">Not just dressed.<br>Remembered.</p>
    <h2 id="editorial-title">The art of<br><em>the entrance.</em></h2>
    <p>Some looks are made for a moment. The best ones make the moment yours. Discover expressive Indian wear, finished with detail and designed to move with you.</p>
-   <a class="button outline" href="#collections">Explore collections <span class="arrow">↗</span></a>
+   <a class="button outline" href="#adah-edit">Explore collections <span class="arrow">↗</span></a>
    <div class="editorial-signature" aria-hidden="true">OMIKA <span>—</span> COUTURE</div>
   </div>
  </section>
@@ -1074,9 +1380,9 @@ END DISABLED SECTION -->
 <section class="category-section" id="categories"><div class="section">
   <div class="section-head center"><div class="section-kicker">Find your feeling</div><h2 class="section-title">Dress by mood, not by rules.</h2><p class="section-description">From understated elegance to a full entrance, find the look that feels like you.</p></div>
   <div class="category-grid">
-   <a class="category-card" href="#new-arrivals" data-visual-card data-look data-look-id="women-apparel" data-look-title="Women’s Apparel" data-look-copy="Personal style, beautifully expressed — with colour and detail that feel like you."><img src="assets/category-womens.jpg" alt="Model in a rich orange embroidered Omika ensemble" width="1100" height="1556" loading="lazy" decoding="async"><div class="category-copy"><span>Everyday elegance</span><h3>Women’s Apparel</h3><p>Personal style, beautifully expressed.</p></div></a>
-   <a class="category-card" href="#new-arrivals" data-visual-card data-look data-look-id="wedding-occasion" data-look-title="Wedding & Occasion" data-look-copy="Considered occasionwear for celebrations, gatherings and the moments that stay with you."><img src="assets/category-wedding.jpg" alt="Model in a deep navy and silver wedding ensemble" width="1100" height="1556" loading="lazy" decoding="async"><div class="category-copy"><span>For the big moments</span><h3>Wedding & Occasion</h3><p>Looks that stay with you.</p></div></a>
-   <a class="category-card" href="#new-arrivals" data-visual-card data-look data-look-id="bestsellers" data-look-title="Bestsellers" data-look-copy="A curated edit of expressive looks, rich details and memorable silhouettes."><img src="assets/category-bestsellers.jpg" alt="Model in a green and violet embroidered statement outfit" width="1100" height="1556" loading="lazy" decoding="async"><div class="category-copy"><span>Well-loved for a reason</span><h3>Bestsellers</h3><p>The pieces everyone remembers.</p></div></a>
+   <a class="category-card" href="#adah-edit" data-visual-card data-look data-look-id="women-apparel" data-look-title="Women’s Apparel" data-look-copy="Personal style, beautifully expressed — with colour and detail that feel like you."><img src="assets/category-womens.jpg" alt="Model in a rich orange embroidered Omika ensemble" width="1100" height="1556" loading="lazy" decoding="async"><div class="category-copy"><span>Everyday elegance</span><h3>Women’s Apparel</h3><p>Personal style, beautifully expressed.</p></div></a>
+   <a class="category-card" href="#adah-edit" data-visual-card data-look data-look-id="wedding-occasion" data-look-title="Wedding & Occasion" data-look-copy="Considered occasionwear for celebrations, gatherings and the moments that stay with you."><img src="assets/category-wedding.jpg" alt="Model in a deep navy and silver wedding ensemble" width="1100" height="1556" loading="lazy" decoding="async"><div class="category-copy"><span>For the big moments</span><h3>Wedding & Occasion</h3><p>Looks that stay with you.</p></div></a>
+   <a class="category-card" href="#adah-edit" data-visual-card data-look data-look-id="bestsellers" data-look-title="Bestsellers" data-look-copy="A curated edit of expressive looks, rich details and memorable silhouettes."><img src="assets/category-bestsellers.jpg" alt="Model in a green and violet embroidered statement outfit" width="1100" height="1556" loading="lazy" decoding="async"><div class="category-copy"><span>Well-loved for a reason</span><h3>Bestsellers</h3><p>The pieces everyone remembers.</p></div></a>
   </div>
  </div></section>
 END DISABLED SECTION -->
@@ -1141,7 +1447,7 @@ END DISABLED SECTION -->
  </section>
 </div>
 <div class="overlay drawer-overlay" id="savedOverlay" hidden>
- <aside class="side-drawer" role="dialog" aria-modal="true" aria-labelledby="savedTitle" tabindex="-1"><div class="drawer-head"><div><div class="section-kicker">Your personal edit</div><h2 id="savedTitle">Saved looks</h2></div><button class="overlay-close" type="button" data-close-overlay aria-label="Close saved looks">×</button></div><div class="drawer-content" id="savedItems"></div><a class="button primary drawer-cta" href="#collections" data-drawer-close>Explore collections ↗</a></aside>
+ <aside class="side-drawer" role="dialog" aria-modal="true" aria-labelledby="savedTitle" tabindex="-1"><div class="drawer-head"><div><div class="section-kicker">Your personal edit</div><h2 id="savedTitle">Saved looks</h2></div><button class="overlay-close" type="button" data-close-overlay aria-label="Close saved looks">×</button></div><div class="drawer-content" id="savedItems"></div><a class="button primary drawer-cta" href="#adah-edit" data-drawer-close>Explore collections ↗</a></aside>
 </div>
 <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top" title="Back to top">↑</button>
 
@@ -1361,7 +1667,6 @@ END DISABLED SECTION -->
   $('#year').textContent=new Date().getFullYear();
 })();
 </script>
-<script src="assets/shop.js" defer></script>
 <script src="assets/omika-whatsapp.js" defer></script>
 <script>(()=>{const f=document.getElementById('omikaEmailSignup'),n=document.getElementById('newsletterNote');f?.addEventListener('submit',e=>{e.preventDefault();if(!f.reportValidity())return;if(n)n.textContent='Thank you. Connect this form to Omika’s email marketing platform to activate subscriptions.';});})();</script>
 </body>

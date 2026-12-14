@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#faf7f1"><meta name="description" content="Adah-OM1029 from the Omika Couture Adah collection."><title>Adah-OM1029 | Adah | Omika Couture</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Italiana&display=swap" rel="stylesheet"><link rel="stylesheet" href="../assets/shop.css"><link rel="stylesheet" href="../assets/omika-refresh.css"><link rel="stylesheet" href="../assets/omika-light-commerce.css"><link rel="stylesheet" href="../assets/omika-global-polish.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Italiana&display=swap" rel="stylesheet"><link rel="stylesheet" href="../assets/omika-refresh.css"><link rel="stylesheet" href="../assets/omika-light-commerce.css"><link rel="stylesheet" href="../assets/omika-global-polish.css">
 <link rel="icon" type="image/png" href="/assets/omika-favicon.png">
 <link rel="shortcut icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/assets/omika-favicon.png">
@@ -279,6 +279,294 @@ html body footer.site-footer {
   border: 0 !important;
   outline: 0 !important;
   box-shadow: none !important;
+}
+</style>
+
+
+<style id="omika-dec14-screenshot-final-fix">
+/* ---------- HOMEPAGE PRODUCT CARDS ---------- */
+/* Previous CSS reserved 54px + 44px rows even after hiding the description.
+   Use content-sized rows so price follows the title immediately. */
+html body.home-page .collection-product-info {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  gap: 0 !important;
+  row-gap: 0 !important;
+  padding: 10px 0 0 !important;
+  margin: 0 !important;
+  min-height: 0 !important;
+  height: auto !important;
+}
+html body.home-page .collection-product-info h3,
+html body.home-page .collection-product-info h3 a {
+  display: block !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-family: "Comic Sans MS", "Comic Sans", cursive !important;
+  font-size: clamp(19px, 1.45vw, 22px) !important;
+  font-weight: 400 !important;
+  line-height: 1.18 !important;
+}
+html body.home-page .collection-product-info .product-price {
+  display: block !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-family: "DM Sans", "Avenir Next", "Segoe UI", Arial, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  line-height: 1.25 !important;
+}
+
+/* View All sits directly under the product grid and keeps the same compact control height as Login. */
+html body.home-page .collection-view-all {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1 !important;
+  min-height: 0 !important;
+}
+html body.home-page .collection-view-button,
+html body.home-page .login-button {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  height: 38px !important;
+  min-height: 38px !important;
+  padding: 0 16px !important;
+  box-sizing: border-box !important;
+  line-height: 1 !important;
+}
+html body.home-page .collection-product-grid {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+/* ---------- PRODUCT DETAIL SUGGESTIONS ---------- */
+/* Suggestions show only product name and price; short description belongs only on product detail itself. */
+html body.commerce-page .similar-grid .product-card-info {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 0 !important;
+  row-gap: 0 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 10px 0 0 !important;
+  margin: 0 !important;
+}
+html body.commerce-page .similar-grid .product-card-info > p:not(.product-card-price),
+html body.commerce-page .similar-grid .product-card-info > .product-card-description,
+html body.commerce-page .similar-grid .product-card-info > .product-description {
+  display: none !important;
+}
+html body.commerce-page .similar-grid .product-card-info h2 {
+  display: block !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-family: "Comic Sans MS", "Comic Sans", cursive !important;
+  font-size: 19px !important;
+  font-weight: 400 !important;
+  line-height: 1.18 !important;
+}
+html body.commerce-page .similar-grid .product-card-price {
+  display: block !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-family: "DM Sans", "Avenir Next", "Segoe UI", Arial, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  line-height: 1.25 !important;
+}
+
+/* ---------- THREE-COLUMN FOOTER ---------- */
+/* Use one uninterrupted background across the entire footer; no inset panel or side strips. */
+html body footer#omikaFooter.site-footer {
+  display: block !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: #f0efe9 !important;
+  background-color: #f0efe9 !important;
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+}
+html body footer#omikaFooter.site-footer .footer-main {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  column-gap: clamp(28px, 3.2vw, 66px) !important;
+  row-gap: 20px !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 30px clamp(24px, 3.2vw, 66px) 24px !important;
+  box-sizing: border-box !important;
+  background: #f0efe9 !important;
+  align-items: start !important;
+  justify-items: stretch !important;
+}
+html body footer#omikaFooter.site-footer .footer-main > .footer-column,
+html body footer#omikaFooter.site-footer .footer-main > .footer-newsletter {
+  display: block !important;
+  grid-column: auto !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  text-align: left !important;
+}
+html body footer#omikaFooter.site-footer .footer-lower {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  flex-wrap: wrap !important;
+  gap: 14px !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-height: 54px !important;
+  margin: 0 !important;
+  padding: 10px clamp(24px, 3.2vw, 66px) !important;
+  box-sizing: border-box !important;
+  background: #f0efe9 !important;
+  border: 0 !important;
+}
+html body footer#omikaFooter.site-footer,
+html body footer#omikaFooter.site-footer * {
+  border-top-color: transparent;
+}
+html body footer#omikaFooter.site-footer .footer-main > .footer-column h2,
+html body footer#omikaFooter.site-footer .footer-main > .footer-newsletter h2 {
+  margin: 0 0 12px !important;
+  padding: 0 !important;
+  text-align: left !important;
+}
+html body footer#omikaFooter.site-footer .footer-main > .footer-column ul {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 4px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+html body footer#omikaFooter.site-footer .footer-main > .footer-column li,
+html body footer#omikaFooter.site-footer .footer-main > .footer-column li a,
+html body footer#omikaFooter.site-footer .footer-main > .footer-newsletter p {
+  margin: 0 !important;
+  padding: 0 !important;
+  font-size: 15px !important;
+  line-height: 1.5 !important;
+  text-align: left !important;
+}
+html body footer#omikaFooter.site-footer .footer-main > .footer-newsletter .newsletter-form {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) max-content !important;
+  align-items: stretch !important;
+  gap: 10px !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 12px 0 0 !important;
+}
+html body footer#omikaFooter.site-footer .footer-main > .footer-newsletter .newsletter-form label.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0,0,0,0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+html body footer#omikaFooter.site-footer .footer-main > .footer-newsletter .newsletter-form input {
+  width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+html body footer#omikaFooter.site-footer .footer-main > .footer-newsletter .newsletter-form button {
+  width: auto !important;
+  min-width: max-content !important;
+  white-space: nowrap !important;
+  margin: 0 !important;
+}
+@media (max-width: 900px) {
+  html body footer#omikaFooter.site-footer .footer-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    column-gap: 28px !important;
+    row-gap: 24px !important;
+    padding: 26px 24px 20px !important;
+  }
+  html body footer#omikaFooter.site-footer .footer-main > .footer-newsletter {
+    grid-column: 1 / -1 !important;
+  }
+}
+@media (max-width: 600px) {
+  html body footer#omikaFooter.site-footer .footer-main {
+    grid-template-columns: 1fr !important;
+    row-gap: 20px !important;
+    padding: 24px 20px 18px !important;
+  }
+  html body footer#omikaFooter.site-footer .footer-main > .footer-newsletter {
+    grid-column: auto !important;
+  }
+  html body footer#omikaFooter.site-footer .footer-lower {
+    align-items: flex-start !important;
+    flex-direction: column !important;
+    padding: 10px 20px !important;
+  }
+}
+
+/* ---------- POLICY HEADER ---------- */
+/* Match the homepage's deep green header surface, while retaining the centred wordmark. */
+html body .policy-header {
+  background: rgba(17, 21, 17, .96) !important;
+  border-bottom: 0 !important;
+  box-shadow: none !important;
+}
+html body .policy-header .policy-home {
+  color: #d5d8cd !important;
+  border-bottom-color: rgba(213,216,205,.55) !important;
+}
+</style>
+
+
+<style id="omika-dec14-listing-description-guard">
+html body.adah-listing-page .product-card-info {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 0 !important;
+  row-gap: 0 !important;
+}
+html body.adah-listing-page .product-card-info > p:not(.product-card-price),
+html body.adah-listing-page .product-card-info > .product-card-description {
+  display: none !important;
+}
+html body.adah-listing-page .product-card-info h2,
+html body.adah-listing-page .product-card-info .product-card-price {
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
 }
 </style>
 

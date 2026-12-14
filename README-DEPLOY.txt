@@ -226,9 +226,13 @@ Final verification:
 - ZIP integrity test passed.
 
 This is an overlay for the existing repository. Preserve the existing root CNAME,
-assets/shop.css, assets/shop.js, logo, product images, homepage videos/posters and
-other repository assets not included in this package. Do not replace them with
-older copies. No changes have been made directly to GitHub.
+Adah/Images product-photo directory, homepage videos/posters, logo and other media
+assets not included in this package. Merge/overwrite the supplied files; do not delete
+existing server folders or perform a clean wipe before uploading.
+
+The updated HTML no longer references the absent legacy assets/shop.css and
+assets/shop.js files. If those legacy files still exist on the server, they may remain;
+they are not required by the updated pages. No changes have been made directly to GitHub.
 
 
 LATEST REQUESTED REFINEMENTS — 12 DECEMBER 2026
@@ -252,3 +256,31 @@ LATEST REQUESTED REFINEMENTS — 12 DECEMBER 2026
 The final stylesheet remains linked last on all HTML pages. The package remains an
 overlay for the existing repository; preserve root CNAME and existing base assets.
 No changes have been made directly to GitHub.
+
+
+LATEST SCREENSHOT-DRIVEN FIXES — 14 DECEMBER 2026
+-------------------------------------------------
+- Rebuilt the footer as a true full-width three-column layout (Quick Links, Policies,
+  Subscribe). The footer background now runs edge-to-edge, eliminating the visible
+  side strips/inset panel. Footer lower band uses the same background and has no border.
+- Removed fixed-height empty rows from homepage product cards. Product name is followed
+  immediately by price.
+- Removed short descriptions from product-page suggested-product cards. Suggestion
+  cards now show product name followed immediately by price.
+- Kept short descriptions off homepage and Adah listing cards; product detail pages
+  retain their own product short description.
+- Removed the extra vertical gap above View All; it now starts directly after the
+  product grid. View All and Login controls both render at 40px high.
+- Matched all five policy-page header backgrounds to the homepage's deep green header.
+- Fixed stale homepage burger-menu anchors to point to existing sections.
+- Removed dead references to missing legacy assets/shop.css and assets/shop.js.
+- Checked all 27 HTML pages: no duplicate IDs, broken local non-media references,
+  broken same-page anchors, or stale shop.css/shop.js references remain.
+
+IMPORTANT SOURCE-PACK LIMITATION
+--------------------------------
+The supplied source ZIP does not contain the 16 Adah product photos or the five
+homepage/collection poster images referenced by the HTML. These are listed in
+MEDIA-ASSETS-NOT-IN-SOURCE.txt. They may already exist on the live server; preserve
+those existing image/video assets when applying this overlay. The source pack did not
+provide the media bytes, so this update does not fabricate or replace product imagery.

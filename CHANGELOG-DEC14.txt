@@ -33,3 +33,20 @@ ADDITIONAL REFINEMENTS:
 - Tightened homepage product title-to-price spacing.
 - Reduced the gap above View All and matched its height and padding to the Login button.
 - Final size match: View All and Login controls both fixed at 38px height with identical vertical padding and box sizing.
+
+14 DECEMBER 2026 — SCREENSHOT-DRIVEN CORRECTIONS
+- Rebuilt the footer as a full-width three-column layout with one continuous background
+  across the main and lower sections; removed side strips and borders.
+- Removed artificial fixed-height card rows on the homepage so product price follows
+  the product name immediately.
+- Removed short descriptions from product-page suggestions and retained only title
+  and price in those cards.
+- Kept product short descriptions exclusive to product detail pages.
+- Removed the gap before View All; button begins immediately after the product grid.
+- Matched View All and Login controls at 40px high.
+- Matched policy header background to homepage deep green.
+- Corrected homepage burger-menu anchors to active sections.
+- Removed dead shop.css and shop.js references.
+- Audited all 27 HTML pages: zero duplicate IDs, broken local non-media references,
+  broken same-page anchors or stale legacy references.
+- Source media limitation documented in MEDIA-ASSETS-NOT-IN-SOURCE.txt.
