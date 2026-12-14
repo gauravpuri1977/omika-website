@@ -238,6 +238,63 @@ body.home-page .site-header .mobile-menu.open {
 }
 </style>
 
+
+<style id="omika-dec14-logo-footer-header-refinements">
+/* Keep the Omika wordmark at the true horizontal centre on every standard commerce header. */
+html body .site-header .nav {
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+}
+html body .site-header .nav > .brand {
+  position: absolute !important;
+  left: 50% !important;
+  top: 50% !important;
+  transform: translate(-50%, -50%) !important;
+  z-index: 3 !important;
+  margin: 0 !important;
+  width: auto !important;
+  min-width: 0 !important;
+}
+html body .site-header .nav > .menu-button,
+html body .site-header .nav > #menuToggle,
+html body .site-header .nav > #commerceMenuToggle {
+  flex: 0 0 auto !important;
+  margin-right: auto !important;
+}
+html body .site-header .nav > .nav-group.right {
+  flex: 0 0 auto !important;
+  margin-left: auto !important;
+  justify-content: flex-end !important;
+}
+/* Policy pages use a distinct header; centre the logo while keeping Back to Omika at right. */
+html body .policy-header {
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+}
+html body .policy-header > a:first-child {
+  position: absolute !important;
+  left: 50% !important;
+  top: 50% !important;
+  transform: translate(-50%, -50%) !important;
+  margin: 0 !important;
+}
+html body .policy-header > .policy-home {
+  margin-left: auto !important;
+}
+/* Remove every footer edge/border treatment, including any outline or shadow. */
+html body footer#omikaFooter,
+html body .site-footer,
+html body footer.site-footer {
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+}
+</style>
+
 </head>
 <body class="commerce-page founder-note-page" id="top">
 <header class="site-header">

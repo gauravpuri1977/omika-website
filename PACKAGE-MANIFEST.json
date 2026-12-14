@@ -281,7 +281,13 @@
     "Policy page paragraphs justified.",
     "WhatsApp contact updated to +91 9355630119.",
     "Specified founder-note paragraph removed.",
-    "Newsletter label visually hidden from layout flow; input and Subscribe button align on one row."
+    "Newsletter label visually hidden from layout flow; input and Subscribe button align on one row.",
+    "Omika logo centred horizontally across all pages.",
+    "Removed homepage saved/wishlist button between search and cart.",
+    "Removed footer borders, outlines and shadows across all pages.",
+    "Reduced homepage product title-to-price spacing.",
+    "Matched homepage View All button dimensions to Login and reduced the gap above it.",
+    "Homepage View All and Login controls both use an exact 38px height."
   ],
   "quality_checks": {
     "html_pages": 27,

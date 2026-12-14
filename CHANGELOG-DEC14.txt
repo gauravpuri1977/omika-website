@@ -25,3 +25,11 @@ Validation:
 
 Note:
 - The supplied deployment pack did not contain a separate Excel workbook. The included OMIKA_Product_Catalogue_Updated.xlsx was generated from the 16 records in assets/adah-products.json.
+
+ADDITIONAL REFINEMENTS:
+- Centred the Omika logo horizontally on all site pages, including policy pages.
+- Removed the homepage saved/wishlist heart control between Search and Cart.
+- Removed footer border, outline and shadow on all pages.
+- Tightened homepage product title-to-price spacing.
+- Reduced the gap above View All and matched its height and padding to the Login button.
+- Final size match: View All and Login controls both fixed at 38px height with identical vertical padding and box sizing.
