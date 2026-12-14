@@ -48,6 +48,227 @@ h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,6vw,66px);line-
 <link rel="shortcut icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/assets/omika-favicon.png">
   <link rel="stylesheet" href="assets/omika-final-consistency.css" data-omika-final-consistency="true">
+
+
+
+
+
+
+
+
+
+
+<style id="omika-footer-three-section-layout">
+/* Footer now contains three sections: Quick Links, Policies and Newsletter. */
+html body footer#omikaFooter.site-footer .footer-main {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  column-gap: clamp(32px, 5vw, 88px) !important;
+  row-gap: 22px !important;
+  width: min(1440px, calc(100% - 64px)) !important;
+  max-width: none !important;
+  margin: 0 auto !important;
+  padding: 28px 0 22px !important;
+  box-sizing: border-box !important;
+  align-items: start !important;
+}
+html body footer#omikaFooter.site-footer .footer-main > .footer-column {
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  text-align: left !important;
+}
+html body footer#omikaFooter.site-footer .footer-column h2 {
+  margin: 0 0 14px !important;
+  padding: 0 !important;
+  text-align: left !important;
+}
+html body footer#omikaFooter.site-footer .footer-column ul {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 6px !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+html body footer#omikaFooter.site-footer .footer-column li,
+html body footer#omikaFooter.site-footer .footer-column li a {
+  display: block !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-family: 'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  line-height: 1.5 !important;
+  letter-spacing: 0 !important;
+  color: #51483f !important;
+  text-align: left !important;
+}
+html body footer#omikaFooter.site-footer .footer-newsletter p {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-family: 'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  line-height: 1.5 !important;
+  letter-spacing: 0 !important;
+  color: #51483f !important;
+  text-align: left !important;
+}
+html body footer#omikaFooter.site-footer .newsletter-form {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  gap: 10px !important;
+  width: 100% !important;
+  margin: 14px 0 0 !important;
+}
+html body footer#omikaFooter.site-footer .newsletter-form input {
+  width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+html body footer#omikaFooter.site-footer .newsletter-note {
+  margin: 7px 0 0 !important;
+  font-family: 'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif !important;
+  font-size: 13px !important;
+  line-height: 1.45 !important;
+  color: #51483f !important;
+}
+@media (max-width: 900px) {
+  html body footer#omikaFooter.site-footer .footer-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    column-gap: 36px !important;
+    row-gap: 26px !important;
+    width: calc(100% - 48px) !important;
+  }
+  html body footer#omikaFooter.site-footer .footer-newsletter {
+    grid-column: 1 / -1 !important;
+  }
+}
+@media (max-width: 600px) {
+  html body footer#omikaFooter.site-footer .footer-main {
+    grid-template-columns: 1fr !important;
+    column-gap: 0 !important;
+    row-gap: 22px !important;
+    width: calc(100% - 36px) !important;
+    padding: 22px 0 18px !important;
+  }
+  html body footer#omikaFooter.site-footer .footer-newsletter {
+    grid-column: auto !important;
+  }
+  html body footer#omikaFooter.site-footer .footer-column li a,
+  html body footer#omikaFooter.site-footer .footer-newsletter p {
+    font-size: 14px !important;
+  }
+}
+</style>
+
+
+
+
+
+<style id="omika-dec14-final-overrides">
+.collection-product-info h3,
+.collection-product-info h3 a,
+.product-card-info h2,
+.product-details h1 {
+  font-family: "Comic Sans MS", "Comic Sans", cursive !important;
+  font-weight: 400 !important;
+}
+.collection-product-info .product-description,
+.product-card-info .product-card-description {
+  display: none !important;
+}
+.product-details .product-short {
+  font-family: Gabriola, "Times New Roman", cursive !important;
+  font-size: 23px !important;
+  font-weight: 400 !important;
+  line-height: 1.25 !important;
+}
+.site-footer {
+  background: #dfdcd4 !important;
+  background-color: #dfdcd4 !important;
+  border-top-color: rgba(75,62,45,.18) !important;
+}
+.policy-main .policy-intro,
+.policy-main .policy-content p {
+  text-align: justify !important;
+  text-align-last: left !important;
+  text-justify: inter-word !important;
+}
+/* High-specificity form rules override the previous newsletter grid. */
+html body footer#omikaFooter.site-footer .footer-newsletter {
+  min-width: 0 !important;
+  width: 100% !important;
+}
+html body footer#omikaFooter.site-footer .newsletter-form {
+  position: relative !important;
+  display: grid !important;
+  grid-template-columns: minmax(0,1fr) max-content !important;
+  align-items: stretch !important;
+  gap: 10px !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 14px 0 0 !important;
+}
+html body footer#omikaFooter.site-footer .newsletter-form label.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0,0,0,0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+html body footer#omikaFooter.site-footer .newsletter-form input {
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+html body footer#omikaFooter.site-footer .newsletter-form button {
+  display: inline-flex !important;
+  width: auto !important;
+  min-width: max-content !important;
+  white-space: nowrap !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  margin: 0 !important;
+}
+body.home-page .site-header .nav-group.desktop.main-menu {
+  display: none !important;
+}
+body.home-page .site-header .menu-button {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+body.home-page .site-header .mobile-menu {
+  display: none !important;
+}
+body.home-page .site-header .mobile-menu.open {
+  display: grid !important;
+  grid-template-columns: repeat(2,minmax(0,1fr)) !important;
+  gap: 0 24px !important;
+}
+@media(max-width:600px) {
+  body.home-page .site-header .mobile-menu.open {
+    grid-template-columns: 1fr !important;
+  }
+}
+</style>
+
 </head>
 <body>
 <header class="policy-header">
@@ -76,9 +297,8 @@ h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,6vw,66px);line-
 </div>
   <div class="policy-contact"><h2>Questions or assistance?</h2><p>For help with an order or a question about this policy, contact Omika through our <a href="https://www.instagram.com/omikaofficial.in/" target="_blank" rel="noopener">official Instagram account</a>. Please include your order number where relevant.</p></div>
 </main>
-<footer class="site-footer"><div class="footer-main">
-<div class="footer-brand"><a href="index.html#top" aria-label="Back to Omika home"><img src="assets/omika-logo-transparent.png" alt="Omika Couture" width="1136" height="280" loading="lazy"></a><p>Contemporary Indian wear, shaped by expressive colour, considered details and the art of dressing beautifully.</p></div>
-<div class="footer-column"><h2>Quick Links</h2><ul><li><a href="index.html#top" aria-label="Return to the top of the page">Search</a></li><li><a href="account.html">My Account</a></li><li><a href="founder-note.html">About Omika</a></li><li><a href="https://wa.me/919997474682?text=Hello%20Omika%20team%2C%20I%20would%20like%20to%20get%20in%20touch." target="_blank" rel="noopener noreferrer">Contact Us</a></li></ul></div>
+<footer id="omikaFooter" class="site-footer"><div class="footer-main">
+<div class="footer-column"><h2>Quick Links</h2><ul><li><a href="index.html#top" aria-label="Return to the top of the page">Search</a></li><li><a href="account.html">My Account</a></li><li><a href="founder-note.html">About Omika</a></li><li><a href="https://wa.me/919355630119?text=Hello%20Omika%20team%2C%20I%20would%20like%20to%20get%20in%20touch." target="_blank" rel="noopener noreferrer">Contact Us</a></li></ul></div>
 <div class="footer-column"><h2>Policies</h2><ul><li><a href="shipping-policy.html">Shipping Policy</a></li><li><a href="returns-exchange.html">Returns &amp; Exchange</a></li><li><a href="terms-conditions.html">Terms &amp; Conditions</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="cancellation-policy.html">Cancellation Policy</a></li></ul></div>
 <div class="footer-column footer-newsletter" id="newsletter"><h2>Subscribe to our Emails</h2><p>Don't Miss Updates On Latest Discounts, New Products Additions, Industry Updates, Trends</p><form class="newsletter-form" id="omikaEmailSignup"><label class="sr-only" for="newsletterEmail">Email address</label><input id="newsletterEmail" type="email" name="email" placeholder="Your email address" autocomplete="email" required><button type="submit" aria-label="Subscribe to emails">Subscribe ↗</button></form><p class="newsletter-note" id="newsletterNote" aria-live="polite">Join the Omika mailing list.</p></div>
 </div><div class="footer-lower"><div class="footer-social"><a href="https://www.instagram.com/omikaofficial.in/" target="_blank" rel="noopener">Instagram ↗</a></div><div class="copyright">© <span id="year">2026</span> Omika Couture · All rights reserved</div></div></footer>

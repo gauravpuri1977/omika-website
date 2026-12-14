@@ -271,5 +271,30 @@
     "responsive_mobile_card_alignment_verified": true,
     "desktop_four_column_card_alignment_verified": true,
     "homepage_card_alignment_verified": true
+  },
+  "latest_changes": [
+    "Product display names use Collection-SKU format (e.g. Adah-OM1034).",
+    "Product short descriptions are hidden on homepage and collection listing cards; retained on product detail pages.",
+    "Product names use Comic Sans MS; product detail short description uses Gabriola.",
+    "Homepage navigation links moved into a burger menu with exactly the seven former top-navigation items.",
+    "Footer background darkened across pages; policy footer newsletter form alignment corrected.",
+    "Policy page paragraphs justified.",
+    "WhatsApp contact updated to +91 9355630119.",
+    "Specified founder-note paragraph removed.",
+    "Newsletter label visually hidden from layout flow; input and Subscribe button align on one row."
+  ],
+  "quality_checks": {
+    "html_pages": 27,
+    "product_detail_pages": 16,
+    "policy_pages": 5,
+    "homepage_burger_items": 7,
+    "homepage_short_description_paragraphs": 0,
+    "listing_short_description_paragraphs": 0,
+    "product_detail_short_description_blocks": 16,
+    "old_whatsapp_references": 0,
+    "new_whatsapp_references": 29,
+    "founder_sentence_removed": true,
+    "excel_present": true,
+    "footer_override_pages": 27
   }
 }

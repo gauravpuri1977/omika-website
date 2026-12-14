@@ -2,7 +2,7 @@
   {
     "collection": "Adah",
     "sku": "OM-1034",
-    "name": "Grey-Purple Banarasi Corset & Skirt Set",
+    "name": "Adah-OM1034",
     "slug": "grey-purple-banarasi-corset-skirt-set",
     "category": "Corset & skirt",
     "price": 36000,
@@ -13,12 +13,14 @@
     "colour": "Grey purple",
     "set_includes": "3-piece set: dupatta, corset and skirt",
     "care": "Dry clean only",
-    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE"
+    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE",
+    "original_name": "Grey-Purple Banarasi Corset & Skirt Set",
+    "display_name": "Adah-OM1034"
   },
   {
     "collection": "Adah",
     "sku": "OM-1009",
-    "name": "Black & Red Woven Silk Shirt & Palazzo Set",
+    "name": "Adah-OM1009",
     "slug": "black-red-woven-silk-shirt-palazzo-set",
     "category": "Shirt & trouser",
     "price": 18000,
@@ -29,12 +31,14 @@
     "colour": "Black & red",
     "set_includes": "2-piece set: shirt and palazzo",
     "care": "Dry clean only",
-    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE"
+    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE",
+    "original_name": "Black & Red Woven Silk Shirt & Palazzo Set",
+    "display_name": "Adah-OM1009"
   },
   {
     "collection": "Adah",
     "sku": "OM-1026",
-    "name": "Onion Pink & Green Brocade Kurta Set",
+    "name": "Adah-OM1026",
     "slug": "onion-pink-green-brocade-kurta-set",
     "category": "Kurta set",
     "price": 40000,
@@ -45,12 +49,14 @@
     "colour": "Onion pink with green multi brocade",
     "set_includes": "3-piece set: dupatta, kurta and salwar pant",
     "care": "Dry clean only",
-    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE"
+    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE",
+    "original_name": "Onion Pink & Green Brocade Kurta Set",
+    "display_name": "Adah-OM1026"
   },
   {
     "collection": "Adah",
     "sku": "OM-1027",
-    "name": "Silver Grey Brocade Kurta Set",
+    "name": "Adah-OM1027",
     "slug": "silver-grey-brocade-kurta-set",
     "category": "Kurta set",
     "price": 40000,
@@ -61,12 +67,14 @@
     "colour": "Silver grey with silver multi brocade",
     "set_includes": "3-piece set: dupatta, kurta and salwar pant",
     "care": "Dry clean only",
-    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE"
+    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE",
+    "original_name": "Silver Grey Brocade Kurta Set",
+    "display_name": "Adah-OM1027"
   },
   {
     "collection": "Adah",
     "sku": "OM-1028",
-    "name": "Green Monga Silk Ankle Palazzo Set",
+    "name": "Adah-OM1028",
     "slug": "green-monga-silk-ankle-palazzo-set",
     "category": "Kurta set",
     "price": 30000,
@@ -77,12 +85,14 @@
     "colour": "Green",
     "set_includes": "3-piece set: dupatta, kurta and ankle palazzo",
     "care": "Dry clean only",
-    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE"
+    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE",
+    "original_name": "Green Monga Silk Ankle Palazzo Set",
+    "display_name": "Adah-OM1028"
   },
   {
     "collection": "Adah",
     "sku": "OM-1029",
-    "name": "Rust Monga Silk Ankle Palazzo Set",
+    "name": "Adah-OM1029",
     "slug": "rust-monga-silk-ankle-palazzo-set",
     "category": "Kurta set",
     "price": 30000,
@@ -93,12 +103,14 @@
     "colour": "Rust",
     "set_includes": "3-piece set: dupatta, kurta and ankle palazzo",
     "care": "Dry clean only",
-    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE"
+    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE",
+    "original_name": "Rust Monga Silk Ankle Palazzo Set",
+    "display_name": "Adah-OM1029"
   },
   {
     "collection": "Adah",
     "sku": "OM-1030",
-    "name": "Beige Multicolour Handwoven Kurta Set",
+    "name": "Adah-OM1030",
     "slug": "beige-multicolour-handwoven-kurta-set",
     "category": "Kurta set",
     "price": 28000,
@@ -109,12 +121,14 @@
     "colour": "Beige woven with multicolour",
     "set_includes": "3-piece set: dupatta, kurta and farzi sawar",
     "care": "Dry clean only",
-    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE"
+    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE",
+    "original_name": "Beige Multicolour Handwoven Kurta Set",
+    "display_name": "Adah-OM1030"
   },
   {
     "collection": "Adah",
     "sku": "OM-1035",
-    "name": "Grey & Mustard Banarasi Corset & Skirt Set",
+    "name": "Adah-OM1035",
     "slug": "grey-mustard-banarasi-corset-skirt-set",
     "category": "Corset & skirt",
     "price": 36000,
@@ -125,12 +139,14 @@
     "colour": "Grey, yellow & mustard",
     "set_includes": "3-piece set: dupatta, corset and skirt",
     "care": "Dry clean only",
-    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE"
+    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE",
+    "original_name": "Grey & Mustard Banarasi Corset & Skirt Set",
+    "display_name": "Adah-OM1035"
   },
   {
     "collection": "Adah",
     "sku": "OM-1110",
-    "name": "Purple & Neon Green Velvet Shirt & Pant Set",
+    "name": "Adah-OM1110",
     "slug": "purple-neon-green-velvet-shirt-pant-set",
     "category": "Shirt & trouser",
     "price": 40000,
@@ -141,12 +157,14 @@
     "colour": "Purple & neon green",
     "set_includes": "2-piece set: shirt and pant",
     "care": "Dry clean only",
-    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE"
+    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE",
+    "original_name": "Purple & Neon Green Velvet Shirt & Pant Set",
+    "display_name": "Adah-OM1110"
   },
   {
     "collection": "Adah",
     "sku": "OM-1111",
-    "name": "Magenta & Cherry Red Velvet Shirt & Pant Set",
+    "name": "Adah-OM1111",
     "slug": "magenta-cherry-red-velvet-shirt-pant-set",
     "category": "Shirt & trouser",
     "price": 40000,
@@ -157,12 +175,14 @@
     "colour": "Magenta & cherry red",
     "set_includes": "2-piece set: shirt and pant",
     "care": "Dry clean only",
-    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE"
+    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE",
+    "original_name": "Magenta & Cherry Red Velvet Shirt & Pant Set",
+    "display_name": "Adah-OM1111"
   },
   {
     "collection": "Adah",
     "sku": "OM-1112",
-    "name": "Rust Orange Chanderi Kurta & Salwar Set",
+    "name": "Adah-OM1112",
     "slug": "rust-orange-chanderi-kurta-salwar-set",
     "category": "Kurta set",
     "price": 23000,
@@ -173,12 +193,14 @@
     "colour": "Rust orange",
     "set_includes": "3-piece set: dupatta, kurta and salwar",
     "care": "Dry clean only",
-    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE"
+    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE",
+    "original_name": "Rust Orange Chanderi Kurta & Salwar Set",
+    "display_name": "Adah-OM1112"
   },
   {
     "collection": "Adah",
     "sku": "OM-1113",
-    "name": "Grey-Purple Lurex Bandhej Corset & Skirt Set",
+    "name": "Adah-OM1113",
     "slug": "grey-purple-lurex-bandhej-corset-skirt-set",
     "category": "Corset & skirt",
     "price": 23000,
@@ -189,12 +211,14 @@
     "colour": "Grey purple",
     "set_includes": "3-piece set: dupatta, corset and skirt",
     "care": "Dry clean only",
-    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE"
+    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE",
+    "original_name": "Grey-Purple Lurex Bandhej Corset & Skirt Set",
+    "display_name": "Adah-OM1113"
   },
   {
     "collection": "Adah",
     "sku": "OM-1114",
-    "name": "Mehendi Green & Rust Batik Kurta Set",
+    "name": "Adah-OM1114",
     "slug": "mehendi-green-rust-batik-kurta-set",
     "category": "Kurta set",
     "price": 35000,
@@ -205,12 +229,14 @@
     "colour": "Mehendi green with rust orange batik",
     "set_includes": "3-piece set: dupatta, kurta and salwar pant",
     "care": "Dry clean only",
-    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE"
+    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE",
+    "original_name": "Mehendi Green & Rust Batik Kurta Set",
+    "display_name": "Adah-OM1114"
   },
   {
     "collection": "Adah",
     "sku": "OM-1115",
-    "name": "Grey & Fuchsia Batik Kurta Set",
+    "name": "Adah-OM1115",
     "slug": "grey-fuchsia-batik-kurta-set",
     "category": "Kurta set",
     "price": 35000,
@@ -221,12 +247,14 @@
     "colour": "Grey with fuchsia magenta batik",
     "set_includes": "3-piece set: dupatta, kurta and ankle palazzo",
     "care": "Dry clean only",
-    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE"
+    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE",
+    "original_name": "Grey & Fuchsia Batik Kurta Set",
+    "display_name": "Adah-OM1115"
   },
   {
     "collection": "Adah",
     "sku": "OM-1116",
-    "name": "Magenta & Cherry Red Monga Silk Kurta Set",
+    "name": "Adah-OM1116",
     "slug": "magenta-cherry-red-monga-silk-kurta-set",
     "category": "Kurta set",
     "price": 35000,
@@ -237,12 +265,14 @@
     "colour": "Magenta & cherry red",
     "set_includes": "3-piece set: dupatta, kurta and ankle palazzo",
     "care": "Dry clean only",
-    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE"
+    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE",
+    "original_name": "Magenta & Cherry Red Monga Silk Kurta Set",
+    "display_name": "Adah-OM1116"
   },
   {
     "collection": "Adah",
     "sku": "OM-1117",
-    "name": "Neon Green Monga Silk Kurta Set",
+    "name": "Adah-OM1117",
     "slug": "neon-green-monga-silk-kurta-set",
     "category": "Kurta set",
     "price": 35000,
@@ -253,6 +283,8 @@
     "colour": "Neon green",
     "set_includes": "3-piece set: dupatta, kurta and ankle palazzo",
     "care": "Dry clean only",
-    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE"
+    "sizes_available": "XS, S, M, L, XL —          CUSTOMIZATION AVAILABLE TO SIZE",
+    "original_name": "Neon Green Monga Silk Kurta Set",
+    "display_name": "Adah-OM1117"
   }
 ]

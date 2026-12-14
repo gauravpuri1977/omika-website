@@ -1,0 +1,27 @@
+OMIKA DEPLOYMENT UPDATE — 14 DECEMBER 2026
+
+Implemented:
+- Product display names now use Collection-SKU format (example: Adah-OM1034) across homepage, listing cards, product detail pages and suggestions.
+- Updated the product catalogue JSON and included an Excel catalogue with 16 current Adah product records.
+- Removed short descriptions from homepage and collection listing cards; retained them on the individual product detail pages.
+- Product names use Comic Sans MS; product short description on product detail pages uses Gabriola.
+- Removed the horizontal text navigation on the homepage. The burger menu contains exactly the seven former top-navigation items and no additional menu items.
+- Darkened the footer background on all HTML pages.
+- Corrected policy footer newsletter layout: accessible email label is visually hidden and input/button align on one row.
+- Justified paragraph text on all five policy pages.
+- Updated WhatsApp number to +91 9355630119 (wa.me format: 919355630119).
+- Removed the specified Gitorini flagship-store paragraph from founder-note.html.
+
+Validation:
+- 27 HTML pages updated.
+- 16 product detail pages.
+- 5 policy pages.
+- 7 homepage burger menu items.
+- No short-description paragraphs remain on homepage or collection listing pages.
+- All 16 product detail pages retain their short description.
+- No old WhatsApp number references remain.
+- Footer overrides applied to all 27 HTML pages.
+- Desktop browser preview confirmed the homepage burger menu, product typography, policy paragraph justification, darker footer and aligned newsletter form.
+
+Note:
+- The supplied deployment pack did not contain a separate Excel workbook. The included OMIKA_Product_Catalogue_Updated.xlsx was generated from the 16 records in assets/adah-products.json.

@@ -2,7 +2,7 @@
 (() => {
   'use strict';
   const CART_KEY = 'omikaCartV2';
-  const WHATSAPP_NUMBER = '919997474682';
+  const WHATSAPP_NUMBER = '919355630119';
   const $ = (selector, root=document) => root.querySelector(selector);
   const $$ = (selector, root=document) => Array.from(root.querySelectorAll(selector));
   const money = value => new Intl.NumberFormat('en-IN', {style:'currency', currency:'INR', maximumFractionDigits:0}).format(Number(value)||0);

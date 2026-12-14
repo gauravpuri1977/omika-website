@@ -12,6 +12,227 @@
 <link rel="shortcut icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/assets/omika-favicon.png">
   <link rel="stylesheet" href="../assets/omika-final-consistency.css" data-omika-final-consistency="true">
+
+
+
+
+
+
+
+
+
+
+<style id="omika-footer-three-section-layout">
+/* Footer now contains three sections: Quick Links, Policies and Newsletter. */
+html body footer#omikaFooter.site-footer .footer-main {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  column-gap: clamp(32px, 5vw, 88px) !important;
+  row-gap: 22px !important;
+  width: min(1440px, calc(100% - 64px)) !important;
+  max-width: none !important;
+  margin: 0 auto !important;
+  padding: 28px 0 22px !important;
+  box-sizing: border-box !important;
+  align-items: start !important;
+}
+html body footer#omikaFooter.site-footer .footer-main > .footer-column {
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  text-align: left !important;
+}
+html body footer#omikaFooter.site-footer .footer-column h2 {
+  margin: 0 0 14px !important;
+  padding: 0 !important;
+  text-align: left !important;
+}
+html body footer#omikaFooter.site-footer .footer-column ul {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 6px !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+html body footer#omikaFooter.site-footer .footer-column li,
+html body footer#omikaFooter.site-footer .footer-column li a {
+  display: block !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-family: 'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  line-height: 1.5 !important;
+  letter-spacing: 0 !important;
+  color: #51483f !important;
+  text-align: left !important;
+}
+html body footer#omikaFooter.site-footer .footer-newsletter p {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-family: 'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  line-height: 1.5 !important;
+  letter-spacing: 0 !important;
+  color: #51483f !important;
+  text-align: left !important;
+}
+html body footer#omikaFooter.site-footer .newsletter-form {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto !important;
+  gap: 10px !important;
+  width: 100% !important;
+  margin: 14px 0 0 !important;
+}
+html body footer#omikaFooter.site-footer .newsletter-form input {
+  width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+html body footer#omikaFooter.site-footer .newsletter-note {
+  margin: 7px 0 0 !important;
+  font-family: 'DM Sans','Avenir Next','Segoe UI',Arial,sans-serif !important;
+  font-size: 13px !important;
+  line-height: 1.45 !important;
+  color: #51483f !important;
+}
+@media (max-width: 900px) {
+  html body footer#omikaFooter.site-footer .footer-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    column-gap: 36px !important;
+    row-gap: 26px !important;
+    width: calc(100% - 48px) !important;
+  }
+  html body footer#omikaFooter.site-footer .footer-newsletter {
+    grid-column: 1 / -1 !important;
+  }
+}
+@media (max-width: 600px) {
+  html body footer#omikaFooter.site-footer .footer-main {
+    grid-template-columns: 1fr !important;
+    column-gap: 0 !important;
+    row-gap: 22px !important;
+    width: calc(100% - 36px) !important;
+    padding: 22px 0 18px !important;
+  }
+  html body footer#omikaFooter.site-footer .footer-newsletter {
+    grid-column: auto !important;
+  }
+  html body footer#omikaFooter.site-footer .footer-column li a,
+  html body footer#omikaFooter.site-footer .footer-newsletter p {
+    font-size: 14px !important;
+  }
+}
+</style>
+
+
+
+
+
+<style id="omika-dec14-final-overrides">
+.collection-product-info h3,
+.collection-product-info h3 a,
+.product-card-info h2,
+.product-details h1 {
+  font-family: "Comic Sans MS", "Comic Sans", cursive !important;
+  font-weight: 400 !important;
+}
+.collection-product-info .product-description,
+.product-card-info .product-card-description {
+  display: none !important;
+}
+.product-details .product-short {
+  font-family: Gabriola, "Times New Roman", cursive !important;
+  font-size: 23px !important;
+  font-weight: 400 !important;
+  line-height: 1.25 !important;
+}
+.site-footer {
+  background: #dfdcd4 !important;
+  background-color: #dfdcd4 !important;
+  border-top-color: rgba(75,62,45,.18) !important;
+}
+.policy-main .policy-intro,
+.policy-main .policy-content p {
+  text-align: justify !important;
+  text-align-last: left !important;
+  text-justify: inter-word !important;
+}
+/* High-specificity form rules override the previous newsletter grid. */
+html body footer#omikaFooter.site-footer .footer-newsletter {
+  min-width: 0 !important;
+  width: 100% !important;
+}
+html body footer#omikaFooter.site-footer .newsletter-form {
+  position: relative !important;
+  display: grid !important;
+  grid-template-columns: minmax(0,1fr) max-content !important;
+  align-items: stretch !important;
+  gap: 10px !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 14px 0 0 !important;
+}
+html body footer#omikaFooter.site-footer .newsletter-form label.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0,0,0,0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+html body footer#omikaFooter.site-footer .newsletter-form input {
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+html body footer#omikaFooter.site-footer .newsletter-form button {
+  display: inline-flex !important;
+  width: auto !important;
+  min-width: max-content !important;
+  white-space: nowrap !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  margin: 0 !important;
+}
+body.home-page .site-header .nav-group.desktop.main-menu {
+  display: none !important;
+}
+body.home-page .site-header .menu-button {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+body.home-page .site-header .mobile-menu {
+  display: none !important;
+}
+body.home-page .site-header .mobile-menu.open {
+  display: grid !important;
+  grid-template-columns: repeat(2,minmax(0,1fr)) !important;
+  gap: 0 24px !important;
+}
+@media(max-width:600px) {
+  body.home-page .site-header .mobile-menu.open {
+    grid-template-columns: 1fr !important;
+  }
+}
+</style>
+
 </head>
 <body class="commerce-page adah-listing-page adah-four-column-page">
 <div class="announcement"><a href="../founder-note.html" aria-label="Read the Founder’s Note">Founder’s Note</a></div>
@@ -62,163 +283,143 @@
 </section>
 <section class="inventory-tools" aria-label="Search and sort products"><div class="inventory-search-sort"><label class="sr-only" for="inventorySearch">Search products</label><input id="inventorySearch" type="search" placeholder="Search"><label class="sr-only" for="inventorySort">Sort products</label><select id="inventorySort"><option value="featured">Featured</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option></select></div></section>
 <section class="product-grid" id="inventoryGrid" aria-label="All Adah products">
-    <a class="product-card" href="../products/grey-purple-banarasi-corset-skirt-set.html" data-name="grey-purple banarasi corset &amp; skirt set" data-category="Corset &amp; skirt" data-sku="OM-1034" data-colour="grey purple" data-price="36000" data-order="0">
-      <div class="product-card-image"><img src="../Adah/Images/OM-1034.jpg.webp" alt="Grey-Purple Banarasi Corset &amp; Skirt Set" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
+    <a class="product-card" href="../products/grey-purple-banarasi-corset-skirt-set.html" data-name="Adah-OM1034" data-category="Corset &amp; skirt" data-sku="OM-1034" data-colour="grey purple" data-price="36000" data-order="0">
+      <div class="product-card-image"><img src="../Adah/Images/OM-1034.jpg.webp" alt="Adah-OM1034" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
       <div class="product-card-info">
-  <h2>Grey-Purple Banarasi Corset &amp; Skirt Set</h2>
-  <p class="product-card-description">Tissue, brocade Banarasi, Lurex magenta bandej; hand embellishment with sequence, stone and pearls.</p>
+  <h2>Adah-OM1034</h2>
   <p class="product-card-price">₹36,000</p>
 </div>
     </a>
 
-    <a class="product-card" href="../products/black-red-woven-silk-shirt-palazzo-set.html" data-name="black &amp; red woven silk shirt &amp; palazzo set" data-category="Shirt &amp; trouser" data-sku="OM-1009" data-colour="black &amp; red" data-price="18000" data-order="1">
-      <div class="product-card-image"><img src="../Adah/Images/OM-1009.jpg.webp" alt="Black &amp; Red Woven Silk Shirt &amp; Palazzo Set" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
+    <a class="product-card" href="../products/black-red-woven-silk-shirt-palazzo-set.html" data-name="Adah-OM1009" data-category="Shirt &amp; trouser" data-sku="OM-1009" data-colour="black &amp; red" data-price="18000" data-order="1">
+      <div class="product-card-image"><img src="../Adah/Images/OM-1009.jpg.webp" alt="Adah-OM1009" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
       <div class="product-card-info">
-  <h2>Black &amp; Red Woven Silk Shirt &amp; Palazzo Set</h2>
-  <p class="product-card-description">Woven silk, Ambi blended with Dapka &amp; Resham over tissue with metal hangings.</p>
+  <h2>Adah-OM1009</h2>
   <p class="product-card-price">₹18,000</p>
 </div>
     </a>
 
-    <a class="product-card" href="../products/onion-pink-green-brocade-kurta-set.html" data-name="onion pink &amp; green brocade kurta set" data-category="Kurta set" data-sku="OM-1026" data-colour="onion pink with green multi brocade" data-price="40000" data-order="2">
-      <div class="product-card-image"><img src="../Adah/Images/OM-1026.jpg.webp" alt="Onion Pink &amp; Green Brocade Kurta Set" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
+    <a class="product-card" href="../products/onion-pink-green-brocade-kurta-set.html" data-name="Adah-OM1026" data-category="Kurta set" data-sku="OM-1026" data-colour="onion pink with green multi brocade" data-price="40000" data-order="2">
+      <div class="product-card-image"><img src="../Adah/Images/OM-1026.jpg.webp" alt="Adah-OM1026" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
       <div class="product-card-info">
-  <h2>Onion Pink &amp; Green Brocade Kurta Set</h2>
-  <p class="product-card-description">Lama tissue with Khemkhab brocade blend of zari, mirror &amp; dori work.</p>
+  <h2>Adah-OM1026</h2>
   <p class="product-card-price">₹40,000</p>
 </div>
     </a>
 
-    <a class="product-card" href="../products/silver-grey-brocade-kurta-set.html" data-name="silver grey brocade kurta set" data-category="Kurta set" data-sku="OM-1027" data-colour="silver grey with silver multi brocade" data-price="40000" data-order="3">
-      <div class="product-card-image"><img src="../Adah/Images/OM-1027.jpg.webp" alt="Silver Grey Brocade Kurta Set" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
+    <a class="product-card" href="../products/silver-grey-brocade-kurta-set.html" data-name="Adah-OM1027" data-category="Kurta set" data-sku="OM-1027" data-colour="silver grey with silver multi brocade" data-price="40000" data-order="3">
+      <div class="product-card-image"><img src="../Adah/Images/OM-1027.jpg.webp" alt="Adah-OM1027" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
       <div class="product-card-info">
-  <h2>Silver Grey Brocade Kurta Set</h2>
-  <p class="product-card-description">Lama tissue with Khemkhab brocade blend of zari, mirror &amp; dori work.</p>
+  <h2>Adah-OM1027</h2>
   <p class="product-card-price">₹40,000</p>
 </div>
     </a>
 
-    <a class="product-card" href="../products/green-monga-silk-ankle-palazzo-set.html" data-name="green monga silk ankle palazzo set" data-category="Kurta set" data-sku="OM-1028" data-colour="green" data-price="30000" data-order="4">
-      <div class="product-card-image"><img src="../Adah/Images/OM-1028.jpg.webp" alt="Green Monga Silk Ankle Palazzo Set" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
+    <a class="product-card" href="../products/green-monga-silk-ankle-palazzo-set.html" data-name="Adah-OM1028" data-category="Kurta set" data-sku="OM-1028" data-colour="green" data-price="30000" data-order="4">
+      <div class="product-card-image"><img src="../Adah/Images/OM-1028.jpg.webp" alt="Adah-OM1028" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
       <div class="product-card-info">
-  <h2>Green Monga Silk Ankle Palazzo Set</h2>
-  <p class="product-card-description">3-piece set: dupatta, kurta and ankle palazzo</p>
+  <h2>Adah-OM1028</h2>
   <p class="product-card-price">₹30,000</p>
 </div>
     </a>
 
-    <a class="product-card" href="../products/rust-monga-silk-ankle-palazzo-set.html" data-name="rust monga silk ankle palazzo set" data-category="Kurta set" data-sku="OM-1029" data-colour="rust" data-price="30000" data-order="5">
-      <div class="product-card-image"><img src="../Adah/Images/OM-1029.jpg.webp" alt="Rust Monga Silk Ankle Palazzo Set" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
+    <a class="product-card" href="../products/rust-monga-silk-ankle-palazzo-set.html" data-name="Adah-OM1029" data-category="Kurta set" data-sku="OM-1029" data-colour="rust" data-price="30000" data-order="5">
+      <div class="product-card-image"><img src="../Adah/Images/OM-1029.jpg.webp" alt="Adah-OM1029" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
       <div class="product-card-info">
-  <h2>Rust Monga Silk Ankle Palazzo Set</h2>
-  <p class="product-card-description">3-piece set: dupatta, kurta and ankle palazzo</p>
+  <h2>Adah-OM1029</h2>
   <p class="product-card-price">₹30,000</p>
 </div>
     </a>
 
-    <a class="product-card" href="../products/beige-multicolour-handwoven-kurta-set.html" data-name="beige multicolour handwoven kurta set" data-category="Kurta set" data-sku="OM-1030" data-colour="beige woven with multicolour" data-price="28000" data-order="6">
-      <div class="product-card-image"><img src="../Adah/Images/OM-1030.jpg.webp" alt="Beige Multicolour Handwoven Kurta Set" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
+    <a class="product-card" href="../products/beige-multicolour-handwoven-kurta-set.html" data-name="Adah-OM1030" data-category="Kurta set" data-sku="OM-1030" data-colour="beige woven with multicolour" data-price="28000" data-order="6">
+      <div class="product-card-image"><img src="../Adah/Images/OM-1030.jpg.webp" alt="Adah-OM1030" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
       <div class="product-card-info">
-  <h2>Beige Multicolour Handwoven Kurta Set</h2>
-  <p class="product-card-description">3-piece set: dupatta, kurta and farzi sawar</p>
+  <h2>Adah-OM1030</h2>
   <p class="product-card-price">₹28,000</p>
 </div>
     </a>
 
-    <a class="product-card" href="../products/grey-mustard-banarasi-corset-skirt-set.html" data-name="grey &amp; mustard banarasi corset &amp; skirt set" data-category="Corset &amp; skirt" data-sku="OM-1035" data-colour="grey, yellow &amp; mustard" data-price="36000" data-order="7">
-      <div class="product-card-image"><img src="../Adah/Images/OM-1035.jpg.webp" alt="Grey &amp; Mustard Banarasi Corset &amp; Skirt Set" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
+    <a class="product-card" href="../products/grey-mustard-banarasi-corset-skirt-set.html" data-name="Adah-OM1035" data-category="Corset &amp; skirt" data-sku="OM-1035" data-colour="grey, yellow &amp; mustard" data-price="36000" data-order="7">
+      <div class="product-card-image"><img src="../Adah/Images/OM-1035.jpg.webp" alt="Adah-OM1035" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
       <div class="product-card-info">
-  <h2>Grey &amp; Mustard Banarasi Corset &amp; Skirt Set</h2>
-  <p class="product-card-description">3-piece set: dupatta, corset and skirt</p>
+  <h2>Adah-OM1035</h2>
   <p class="product-card-price">₹36,000</p>
 </div>
     </a>
 
-    <a class="product-card" href="../products/purple-neon-green-velvet-shirt-pant-set.html" data-name="purple &amp; neon green velvet shirt &amp; pant set" data-category="Shirt &amp; trouser" data-sku="OM-1110" data-colour="purple &amp; neon green" data-price="40000" data-order="8">
-      <div class="product-card-image"><img src="../Adah/Images/OM-1110.jpg.webp" alt="Purple &amp; Neon Green Velvet Shirt &amp; Pant Set" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
+    <a class="product-card" href="../products/purple-neon-green-velvet-shirt-pant-set.html" data-name="Adah-OM1110" data-category="Shirt &amp; trouser" data-sku="OM-1110" data-colour="purple &amp; neon green" data-price="40000" data-order="8">
+      <div class="product-card-image"><img src="../Adah/Images/OM-1110.jpg.webp" alt="Adah-OM1110" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
       <div class="product-card-info">
-  <h2>Purple &amp; Neon Green Velvet Shirt &amp; Pant Set</h2>
-  <p class="product-card-description">2-piece set: shirt and pant</p>
+  <h2>Adah-OM1110</h2>
   <p class="product-card-price">₹40,000</p>
 </div>
     </a>
 
-    <a class="product-card" href="../products/magenta-cherry-red-velvet-shirt-pant-set.html" data-name="magenta &amp; cherry red velvet shirt &amp; pant set" data-category="Shirt &amp; trouser" data-sku="OM-1111" data-colour="magenta &amp; cherry red" data-price="40000" data-order="9">
-      <div class="product-card-image"><img src="../Adah/Images/OM-1111.jpg.webp" alt="Magenta &amp; Cherry Red Velvet Shirt &amp; Pant Set" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
+    <a class="product-card" href="../products/magenta-cherry-red-velvet-shirt-pant-set.html" data-name="Adah-OM1111" data-category="Shirt &amp; trouser" data-sku="OM-1111" data-colour="magenta &amp; cherry red" data-price="40000" data-order="9">
+      <div class="product-card-image"><img src="../Adah/Images/OM-1111.jpg.webp" alt="Adah-OM1111" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
       <div class="product-card-info">
-  <h2>Magenta &amp; Cherry Red Velvet Shirt &amp; Pant Set</h2>
-  <p class="product-card-description">2-piece set: shirt and pant</p>
+  <h2>Adah-OM1111</h2>
   <p class="product-card-price">₹40,000</p>
 </div>
     </a>
 
-    <a class="product-card" href="../products/rust-orange-chanderi-kurta-salwar-set.html" data-name="rust orange chanderi kurta &amp; salwar set" data-category="Kurta set" data-sku="OM-1112" data-colour="rust orange" data-price="23000" data-order="10">
-      <div class="product-card-image"><img src="../Adah/Images/OM-1112.jpg.webp" alt="Rust Orange Chanderi Kurta &amp; Salwar Set" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
+    <a class="product-card" href="../products/rust-orange-chanderi-kurta-salwar-set.html" data-name="Adah-OM1112" data-category="Kurta set" data-sku="OM-1112" data-colour="rust orange" data-price="23000" data-order="10">
+      <div class="product-card-image"><img src="../Adah/Images/OM-1112.jpg.webp" alt="Adah-OM1112" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
       <div class="product-card-info">
-  <h2>Rust Orange Chanderi Kurta &amp; Salwar Set</h2>
-  <p class="product-card-description">3-piece set: dupatta, kurta and salwar</p>
+  <h2>Adah-OM1112</h2>
   <p class="product-card-price">₹23,000</p>
 </div>
     </a>
 
-    <a class="product-card" href="../products/grey-purple-lurex-bandhej-corset-skirt-set.html" data-name="grey-purple lurex bandhej corset &amp; skirt set" data-category="Corset &amp; skirt" data-sku="OM-1113" data-colour="grey purple" data-price="23000" data-order="11">
-      <div class="product-card-image"><img src="../Adah/Images/OM-1113.jpg.webp" alt="Grey-Purple Lurex Bandhej Corset &amp; Skirt Set" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
+    <a class="product-card" href="../products/grey-purple-lurex-bandhej-corset-skirt-set.html" data-name="Adah-OM1113" data-category="Corset &amp; skirt" data-sku="OM-1113" data-colour="grey purple" data-price="23000" data-order="11">
+      <div class="product-card-image"><img src="../Adah/Images/OM-1113.jpg.webp" alt="Adah-OM1113" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
       <div class="product-card-info">
-  <h2>Grey-Purple Lurex Bandhej Corset &amp; Skirt Set</h2>
-  <p class="product-card-description">3-piece set: dupatta, corset and skirt</p>
+  <h2>Adah-OM1113</h2>
   <p class="product-card-price">₹23,000</p>
 </div>
     </a>
 
-    <a class="product-card" href="../products/mehendi-green-rust-batik-kurta-set.html" data-name="mehendi green &amp; rust batik kurta set" data-category="Kurta set" data-sku="OM-1114" data-colour="mehendi green with rust orange batik" data-price="35000" data-order="12">
-      <div class="product-card-image"><img src="../Adah/Images/OM-1114.jpg.webp" alt="Mehendi Green &amp; Rust Batik Kurta Set" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
+    <a class="product-card" href="../products/mehendi-green-rust-batik-kurta-set.html" data-name="Adah-OM1114" data-category="Kurta set" data-sku="OM-1114" data-colour="mehendi green with rust orange batik" data-price="35000" data-order="12">
+      <div class="product-card-image"><img src="../Adah/Images/OM-1114.jpg.webp" alt="Adah-OM1114" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
       <div class="product-card-info">
-  <h2>Mehendi Green &amp; Rust Batik Kurta Set</h2>
-  <p class="product-card-description">3-piece set: dupatta, kurta and salwar pant</p>
+  <h2>Adah-OM1114</h2>
   <p class="product-card-price">₹35,000</p>
 </div>
     </a>
 
-    <a class="product-card" href="../products/grey-fuchsia-batik-kurta-set.html" data-name="grey &amp; fuchsia batik kurta set" data-category="Kurta set" data-sku="OM-1115" data-colour="grey with fuchsia magenta batik" data-price="35000" data-order="13">
-      <div class="product-card-image"><img src="../Adah/Images/OM-1115.jpg.webp" alt="Grey &amp; Fuchsia Batik Kurta Set" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
+    <a class="product-card" href="../products/grey-fuchsia-batik-kurta-set.html" data-name="Adah-OM1115" data-category="Kurta set" data-sku="OM-1115" data-colour="grey with fuchsia magenta batik" data-price="35000" data-order="13">
+      <div class="product-card-image"><img src="../Adah/Images/OM-1115.jpg.webp" alt="Adah-OM1115" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
       <div class="product-card-info">
-  <h2>Grey &amp; Fuchsia Batik Kurta Set</h2>
-  <p class="product-card-description">3-piece set: dupatta, kurta and ankle palazzo</p>
+  <h2>Adah-OM1115</h2>
   <p class="product-card-price">₹35,000</p>
 </div>
     </a>
 
-    <a class="product-card" href="../products/magenta-cherry-red-monga-silk-kurta-set.html" data-name="magenta &amp; cherry red monga silk kurta set" data-category="Kurta set" data-sku="OM-1116" data-colour="magenta &amp; cherry red" data-price="35000" data-order="14">
-      <div class="product-card-image"><img src="../Adah/Images/OM-1116.jpg.webp" alt="Magenta &amp; Cherry Red Monga Silk Kurta Set" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
+    <a class="product-card" href="../products/magenta-cherry-red-monga-silk-kurta-set.html" data-name="Adah-OM1116" data-category="Kurta set" data-sku="OM-1116" data-colour="magenta &amp; cherry red" data-price="35000" data-order="14">
+      <div class="product-card-image"><img src="../Adah/Images/OM-1116.jpg.webp" alt="Adah-OM1116" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
       <div class="product-card-info">
-  <h2>Magenta &amp; Cherry Red Monga Silk Kurta Set</h2>
-  <p class="product-card-description">3-piece set: dupatta, kurta and ankle palazzo</p>
+  <h2>Adah-OM1116</h2>
   <p class="product-card-price">₹35,000</p>
 </div>
     </a>
 
-    <a class="product-card" href="../products/neon-green-monga-silk-kurta-set.html" data-name="neon green monga silk kurta set" data-category="Kurta set" data-sku="OM-1117" data-colour="neon green" data-price="35000" data-order="15">
-      <div class="product-card-image"><img src="../Adah/Images/OM-1117.jpg.webp" alt="Neon Green Monga Silk Kurta Set" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
+    <a class="product-card" href="../products/neon-green-monga-silk-kurta-set.html" data-name="Adah-OM1117" data-category="Kurta set" data-sku="OM-1117" data-colour="neon green" data-price="35000" data-order="15">
+      <div class="product-card-image"><img src="../Adah/Images/OM-1117.jpg.webp" alt="Adah-OM1117" loading="lazy"><span class="product-card-arrow" aria-hidden="true">↗</span></div>
       <div class="product-card-info">
-  <h2>Neon Green Monga Silk Kurta Set</h2>
-  <p class="product-card-description">3-piece set: dupatta, kurta and ankle palazzo</p>
+  <h2>Adah-OM1117</h2>
   <p class="product-card-price">₹35,000</p>
 </div>
     </a><div class="inventory-empty" id="inventoryEmpty" hidden><h2>No pieces found</h2><p>Try another search or filter.</p></div></section>
 </main>
-<footer class="site-footer">
+<footer id="omikaFooter" class="site-footer">
  <div class="footer-main">
-  <div class="footer-brand">
-   <a href="../index.html" aria-label="Back to Omika home"><img src="../assets/omika-logo-transparent.png" alt="Omika Couture"></a>
-   <p>Contemporary Indian wear, shaped by expressive colour, considered details and the art of dressing beautifully.</p>
-  </div>
   <div class="footer-column">
    <h2>Quick Links</h2>
    <ul>
     <li><a href="../adah/index.html#inventorySearch">Search</a></li>
     <li><a href="../account.html">My Account</a></li>
     <li><a href="../founder-note.html">About Omika</a></li>
-    <li><a href="https://wa.me/919997474682?text=Hello%20Omika%20team%2C%20I%20would%20like%20to%20get%20in%20touch." target="_blank" rel="noopener noreferrer">Contact Us</a></li>
+    <li><a href="https://wa.me/919355630119?text=Hello%20Omika%20team%2C%20I%20would%20like%20to%20get%20in%20touch." target="_blank" rel="noopener noreferrer">Contact Us</a></li>
    </ul>
   </div>
   <div class="footer-column">
