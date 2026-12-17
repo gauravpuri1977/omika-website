@@ -1,0 +1,25 @@
+/* OMIKA product page menu: consistent visibility, behavior and single-column layout */
+.commerce-page .commerce-menu-toggle{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  cursor:pointer!important;position:relative!important;z-index:1002!important;
+  pointer-events:auto!important;touch-action:manipulation!important;
+}
+.commerce-page .commerce-mobile-menu{
+  display:none!important;position:relative!important;width:100%!important;
+  box-sizing:border-box!important;grid-template-columns:minmax(0,1fr)!important;
+  gap:0!important;padding:0 22px 15px!important;
+  background:var(--shop-ink,#111511)!important;
+  z-index:1001!important;
+}
+.commerce-page .commerce-mobile-menu.open{
+  display:grid!important;grid-template-columns:minmax(0,1fr)!important;
+}
+.commerce-page .commerce-mobile-menu a{
+  display:block!important;width:100%!important;box-sizing:border-box!important;
+  padding:13px 0!important;border-bottom:1px solid var(--shop-line,#383b35)!important;
+  text-align:left!important;pointer-events:auto!important;
+}
+@media(min-width:651px){
+  .commerce-page .commerce-menu-toggle{display:none!important}
+  .commerce-page .commerce-mobile-menu{display:none!important}
+}
