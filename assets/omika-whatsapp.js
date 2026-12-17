@@ -89,9 +89,12 @@
   }));
   $('#qtyMinus')?.addEventListener('click',()=>{const field=$('#productQuantity');if(field)field.value=String(Math.max(1,(parseInt(field.value||'1',10)||1)-1));});
   $('#qtyPlus')?.addEventListener('click',()=>{const field=$('#productQuantity');if(field)field.value=String(Math.min(10,(parseInt(field.value||'1',10)||1)+1));});
-  $('#commerceMenuToggle')?.addEventListener('click',()=>{
-    const menu=$('#commerceMobileMenu'); if(!menu)return;
-    const button=$('#commerceMenuToggle');
+  document.addEventListener('click',event=>{
+    const button=event.target.closest('#commerceMenuToggle');
+    if(!button)return;
+    const menu=$('#commerceMobileMenu');
+    if(!menu)return;
+    event.preventDefault();
     const open=menu.classList.toggle('open');
     button.setAttribute('aria-expanded',String(open));
     button.setAttribute('aria-label',open?'Close menu':'Open menu');
@@ -203,14 +206,7 @@
       const line=document.createElement('article');line.className='cart-line';
 
       const image=document.createElement('img');
-      const savedImage=String(item.image||'').trim();
-       // Normalize legacy Adah folder casing (hosting is case-sensitive) and resolve
-       // relative product image paths consistently from the cart page.
-       const cartImage=savedImage
-         .replace(/\\\\/g,'/')
-         .replace(/(^|\\/)Adah(?=\\/)/g,'$1adah')
-         .replace(/(^|\\/)Rasika(?=\\/)/g,'$1rasika');
-       image.src=cartImage;image.alt=item.name||'Omika product';image.loading='lazy';
+      image.src=item.image||'';image.alt=item.name||'Omika product';image.loading='lazy';
       image.addEventListener('error',()=>image.remove(),{once:true});
 
       const info=document.createElement('div');
