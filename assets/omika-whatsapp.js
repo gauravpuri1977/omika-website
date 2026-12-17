@@ -203,7 +203,14 @@
       const line=document.createElement('article');line.className='cart-line';
 
       const image=document.createElement('img');
-      image.src=item.image||'';image.alt=item.name||'Omika product';image.loading='lazy';
+      const savedImage=String(item.image||'').trim();
+       // Normalize legacy Adah folder casing (hosting is case-sensitive) and resolve
+       // relative product image paths consistently from the cart page.
+       const cartImage=savedImage
+         .replace(/\\\\/g,'/')
+         .replace(/(^|\\/)Adah(?=\\/)/g,'$1adah')
+         .replace(/(^|\\/)Rasika(?=\\/)/g,'$1rasika');
+       image.src=cartImage;image.alt=item.name||'Omika product';image.loading='lazy';
       image.addEventListener('error',()=>image.remove(),{once:true});
 
       const info=document.createElement('div');
