@@ -98,12 +98,19 @@ html body .product-page-main .product-size-block > .size-option-heading > .size-
   white-space:nowrap !important;
 }
 
+/* Consolidated size-chart row alignment: actual live product markup */
+/* Omika product-page size chart alignment correction.
+   Preserve the previously fixed rounded gallery and caption rules. */
 
-/* Correct size-chart alignment for the live product markup: .option-label row
-   contains the label text and chart button. Keep gallery/caption rules above. */
-html body .product-details .option-label,
-html body.commerce-page .option-label,
-html body.product-page-main .option-label {
+/* Actual product-page markup uses #sizeLabel.option-label with the chart button
+   inside it. Earlier overrides targeted .product-size-block/.size-option-heading,
+   which do not exist in this markup and therefore had no effect. */
+html body.commerce-page #sizeLabel,
+html body.product-page-main #sizeLabel,
+html body.commerce-page .size-option-heading,
+html body.product-page-main .size-option-heading,
+html body.commerce-page .size-section-heading,
+html body.product-page-main .size-section-heading {
   display:flex !important;
   flex-direction:row !important;
   flex-wrap:nowrap !important;
@@ -115,15 +122,24 @@ html body.product-page-main .option-label {
   min-width:0 !important;
   box-sizing:border-box !important;
 }
-html body .product-details .option-label > span,
-html body.commerce-page .option-label > span,
-html body.product-page-main .option-label > span {
+
+html body.commerce-page #sizeLabel > span,
+html body.product-page-main #sizeLabel > span,
+html body.commerce-page .size-option-heading > strong,
+html body.product-page-main .size-option-heading > strong,
+html body.commerce-page .size-section-heading > span,
+html body.product-page-main .size-section-heading > span {
   flex:1 1 auto !important;
   min-width:0 !important;
+  margin:0 !important;
 }
-html body .product-details .option-label > .size-chart-link,
-html body.commerce-page .option-label > .size-chart-link,
-html body.product-page-main .option-label > .size-chart-link {
+
+html body.commerce-page #sizeLabel .size-chart-link,
+html body.product-page-main #sizeLabel .size-chart-link,
+html body.commerce-page .size-option-heading .size-chart-link,
+html body.product-page-main .size-option-heading .size-chart-link,
+html body.commerce-page .size-section-heading .size-chart-link,
+html body.product-page-main .size-section-heading .size-chart-link {
   position:static !important;
   float:none !important;
   display:inline-flex !important;
@@ -132,4 +148,25 @@ html body.product-page-main .option-label > .size-chart-link {
   margin:0 !important;
   transform:none !important;
   white-space:nowrap !important;
+}
+
+/* Keep the heading/chart row distinct from the size choice buttons below it. */
+html body.commerce-page #sizeLabel,
+html body.product-page-main #sizeLabel,
+html body.commerce-page .size-option-heading,
+html body.product-page-main .size-option-heading,
+html body.commerce-page .size-section-heading,
+html body.product-page-main .size-section-heading {
+  margin-bottom:12px !important;
+}
+
+@media (max-width:480px) {
+  html body.commerce-page #sizeLabel,
+  html body.product-page-main #sizeLabel,
+  html body.commerce-page .size-option-heading,
+  html body.product-page-main .size-option-heading,
+  html body.commerce-page .size-section-heading,
+  html body.product-page-main .size-section-heading {
+    gap:8px !important;
+  }
 }
