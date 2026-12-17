@@ -1513,3 +1513,58 @@ html body.commerce-page .size-options .size-chart-link{
 @media(max-width:600px){
  html body.commerce-page .size-options .size-chart-link{margin-left:0!important}
 }
+
+/* Dec 17 product detail correction across all product-specific pages:
+   let the product photograph define its frame, with no inset/background gutters. */
+html body .product-page-main .product-main-image,
+html body .product-detail-main .product-main-image,
+html body .product-main-image {
+  width:100%!important;
+  height:auto!important;
+  aspect-ratio:auto!important;
+  padding:0!important;
+  border:0!important;
+  overflow:hidden!important;
+  background:transparent!important;
+  border-radius:12px!important;
+  box-sizing:border-box!important;
+}
+html body .product-main-image img {
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  max-height:78vh!important;
+  object-fit:contain!important;
+  object-position:center top!important;
+  margin:0!important;
+  padding:0!important;
+  border:0!important;
+  background:transparent!important;
+}
+/* Size chart sits at the end of each size row, horizontally level with Custom. */
+html body .product-size-block .size-options {
+  display:flex!important;
+  align-items:center!important;
+  flex-wrap:nowrap!important;
+  gap:8px!important;
+  width:100%!important;
+}
+html body .product-size-block .size-chart-link {
+  flex:0 0 auto!important;
+  margin:0 0 0 auto!important;
+  align-self:center!important;
+  white-space:nowrap!important;
+  min-height:43px!important;
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  box-sizing:border-box!important;
+  border:1px solid #b59a72!important;
+  border-radius:8px!important;
+  padding:8px 12px!important;
+}
+@media(max-width:700px){
+  html body .product-size-block .size-options{gap:5px!important;flex-wrap:wrap!important}
+  html body .product-size-block .size-chart-link{margin-left:auto!important}
+  html body .product-main-image img{max-height:none!important}
+}
