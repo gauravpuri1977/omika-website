@@ -1475,3 +1475,21 @@ html body .site-footer .newsletter-form button {
     grid-template-columns: 1fr !important;
   }
 }
+
+/* Dec 17 deployment repair: image fills its visual frame without side gutters. */
+html body .product-card-image,
+html body .product-main-image,
+html body .similar-grid .product-card-image {
+  overflow:hidden!important;
+  border-radius:12px!important;
+  background:#f0eae2!important;
+  box-sizing:border-box!important;
+}
+html body .product-card-image img,
+html body .product-main-image img,
+html body .similar-grid .product-card-image img {
+  display:block!important;width:100%!important;height:100%!important;
+  max-width:none!important;object-fit:cover!important;object-position:center!important;
+  margin:0!important;padding:0!important;border:0!important;
+}
+html body.commerce-page .product-main-image img{object-fit:contain!important}

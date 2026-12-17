@@ -667,38 +667,33 @@ html body .site-header .brand-fallback {
 </style>
 
 
-<style id="omika-layout-fixes">
-/* Full-width founder note bar and flush product tiles */
-html, body { margin: 0; }
-body.commerce-page .announcement {
-  width: 100%;
-  margin-left: 0 !important;
-  margin-right: 0 !important;
-  box-sizing: border-box;
+
+<style id="omika-adah-framed-layout-and-image-fit">
+html body.adah-listing-page main.commerce-wrap{
+  width:min(1400px,calc(100% - 64px))!important;
+  max-width:1400px!important;margin:0 auto!important;
+  padding:0!important;box-sizing:border-box!important;
 }
-body.adah-listing-page main.commerce-wrap {
-  width: 100% !important;
-  max-width: none !important;
-  margin-left: 0 !important;
-  margin-right: 0 !important;
-  padding-left: 0 !important;
-  padding-right: 0 !important;
-  box-sizing: border-box;
+html body.adah-listing-page .product-grid{
+  width:100%!important;margin:0!important;padding:0!important;
+  gap:27px 18px!important;box-sizing:border-box!important;
 }
-body.adah-listing-page .product-grid {
-  width: 100% !important;
-  margin-left: 0 !important;
-  margin-right: 0 !important;
-  padding-left: 0 !important;
-  padding-right: 0 !important;
-  box-sizing: border-box;
+html body.adah-listing-page .product-card{min-width:0!important;margin:0!important}
+html body.adah-listing-page .product-card-image{
+  width:100%!important;aspect-ratio:5/7!important;overflow:hidden!important;
+  border-radius:12px!important;box-sizing:border-box!important;
 }
-body.adah-listing-page .product-card {
-  margin-left: 0 !important;
-  margin-right: 0 !important;
+html body.adah-listing-page .product-card-image img{
+  display:block!important;width:100%!important;height:100%!important;
+  object-fit:cover!important;object-position:center!important;
+  margin:0!important;padding:0!important;border:0!important;
 }
-</style>
-</head>
+html body.adah-four-column-page .product-card-image{aspect-ratio:4/5!important}
+@media(max-width:720px){
+ html body.adah-listing-page main.commerce-wrap{width:calc(100% - 32px)!important}
+ html body.adah-listing-page .product-grid{gap:21px 10px!important}
+}
+</style></head>
 <body class="commerce-page adah-listing-page">
 <div class="announcement"><a href="../founder-note.html" aria-label="Read the Founder’s Note">Founder’s Note</a></div>
 <header class="site-header">

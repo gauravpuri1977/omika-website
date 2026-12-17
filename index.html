@@ -1419,6 +1419,23 @@ html body .site-header .brand-fallback {
 }
 </style>
 
+
+<style id="omika-video-and-card-image-fix">
+.home-page .editorial-film video,
+.home-page .film-card video,
+.home-page video {
+  display:block;width:100%;height:100%;object-fit:cover;
+  border-radius:12px;overflow:hidden;
+}
+.home-page .collection-product-grid .collection-product-image,
+.home-page .collection-product-grid .product-card-image,
+.home-page .collection-product-grid img {
+  border-radius:12px!important;overflow:hidden;
+}
+.home-page .collection-product-grid img {
+  display:block;width:100%;height:100%;object-fit:cover!important;
+}
+</style>
 </head>
 <body class="home-page">
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -1447,10 +1464,10 @@ html body .site-header .brand-fallback {
 <main id="top"><span id="main-content" class="main-anchor" tabindex="-1"></span>
  <section class="video-runway" aria-label="Omika fashion films">
   <div class="video-wall">
-   <article class="runway-card" data-visual-card><video autoplay muted loop playsinline preload="none" poster="assets/poster-silhouette.jpg" aria-label="Omika look in motion: the silhouette"><source data-src="assets/film-silhouette.mp4" type="video/mp4"></video><div class="runway-mark">Omika in motion</div><button class="film-toggle" type="button" aria-label="Pause film" title="Pause film"><span aria-hidden="true">Ⅱ</span></button><div class="runway-caption"><span>Fluid form</span><h2>The silhouette</h2></div></article>
-   <article class="runway-card" data-visual-card><video autoplay muted loop playsinline preload="none" poster="assets/poster-details.jpg" aria-label="Omika look in motion: the details"><source data-src="assets/film-details.mp4" type="video/mp4"></video><div class="runway-mark">Crafted to be felt</div><button class="film-toggle" type="button" aria-label="Pause film" title="Pause film"><span aria-hidden="true">Ⅱ</span></button><div class="runway-caption"><span>Quiet detail</span><h2>The finish</h2></div></article>
-   <article class="runway-card" data-visual-card><video autoplay muted loop playsinline preload="none" poster="assets/poster-feeling.jpg" aria-label="Omika look in motion: the feeling"><source data-src="assets/film-feeling.mp4" type="video/mp4"></video><div class="runway-mark">Colour with character</div><button class="film-toggle" type="button" aria-label="Pause film" title="Pause film"><span aria-hidden="true">Ⅱ</span></button><div class="runway-caption"><span>Made to move</span><h2>The feeling</h2></div></article>
-   <article class="runway-card" data-visual-card><video autoplay muted loop playsinline preload="none" poster="assets/poster-entrance.jpg" aria-label="Omika look in motion: the entrance"><source data-src="assets/film-entrance.mp4" type="video/mp4"></video><div class="runway-mark">For the moment</div><button class="film-toggle" type="button" aria-label="Pause film" title="Pause film"><span aria-hidden="true">Ⅱ</span></button><div class="runway-caption"><span>Own the room</span><h2>The entrance</h2></div></article>
+   <article class="runway-card" data-visual-card><video autoplay muted loop playsinline preload="auto" poster="assets/poster-silhouette.jpg" aria-label="Omika look in motion: the silhouette"><source src="assets/film-silhouette.mp4" type="video/mp4"></video><div class="runway-mark">Omika in motion</div><button class="film-toggle" type="button" aria-label="Pause film" title="Pause film"><span aria-hidden="true">Ⅱ</span></button><div class="runway-caption"><span>Fluid form</span><h2>The silhouette</h2></div></article>
+   <article class="runway-card" data-visual-card><video autoplay muted loop playsinline preload="auto" poster="assets/poster-details.jpg" aria-label="Omika look in motion: the details"><source src="assets/film-details.mp4" type="video/mp4"></video><div class="runway-mark">Crafted to be felt</div><button class="film-toggle" type="button" aria-label="Pause film" title="Pause film"><span aria-hidden="true">Ⅱ</span></button><div class="runway-caption"><span>Quiet detail</span><h2>The finish</h2></div></article>
+   <article class="runway-card" data-visual-card><video autoplay muted loop playsinline preload="auto" poster="assets/poster-feeling.jpg" aria-label="Omika look in motion: the feeling"><source src="assets/film-feeling.mp4" type="video/mp4"></video><div class="runway-mark">Colour with character</div><button class="film-toggle" type="button" aria-label="Pause film" title="Pause film"><span aria-hidden="true">Ⅱ</span></button><div class="runway-caption"><span>Made to move</span><h2>The feeling</h2></div></article>
+   <article class="runway-card" data-visual-card><video autoplay muted loop playsinline preload="auto" poster="assets/poster-entrance.jpg" aria-label="Omika look in motion: the entrance"><source src="assets/film-entrance.mp4" type="video/mp4"></video><div class="runway-mark">For the moment</div><button class="film-toggle" type="button" aria-label="Pause film" title="Pause film"><span aria-hidden="true">Ⅱ</span></button><div class="runway-caption"><span>Own the room</span><h2>The entrance</h2></div></article>
   </div>
  </section>
  <!-- SECTION DISABLED PER REQUEST: Contemporary Indian wear. Original markup retained below for easy restoration.
@@ -1784,5 +1801,18 @@ END DISABLED SECTION -->
 </script>
 <script src="assets/omika-whatsapp.js" defer></script>
 <script>(()=>{const f=document.getElementById('omikaEmailSignup'),n=document.getElementById('newsletterNote');f?.addEventListener('submit',e=>{e.preventDefault();if(!f.reportValidity())return;if(n)n.textContent='Thank you. Connect this form to Omika’s email marketing platform to activate subscriptions.';});})();</script>
-</body>
+<script id="omika-video-autoplay-fallback">
+document.addEventListener('DOMContentLoaded',function(){
+  document.querySelectorAll('video').forEach(function(v){
+    v.muted=true; v.playsInline=true; v.setAttribute('muted',''); v.setAttribute('playsinline','');
+    v.preload='auto';
+    var s=v.querySelector('source');
+    if(s && s.dataset.src && !s.src) s.src=s.dataset.src;
+    v.load();
+    var playVideo=function(){var p=v.play();if(p&&p.catch)p.catch(function(){});};
+    v.addEventListener('canplay',playVideo,{once:true});
+    playVideo();
+  });
+});
+</script></body>
 </html>
