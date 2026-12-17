@@ -1,99 +1,71 @@
-/* Omika product gallery correction — appended last to defeat earlier conflicting rules.
-   Keep the frame rounded, image clipped inside it, and caption exactly frame-width. */
-html body.commerce-page .product-gallery,
-html body .product-page-main .product-gallery {
-  display:block !important;
-  width:100% !important;
-  max-width:100% !important;
-  min-width:0 !important;
-  overflow:visible !important;
-  box-sizing:border-box !important;
-}
-html body.commerce-page .product-gallery > .product-main-image,
-html body .product-page-main .product-gallery > .product-main-image {
-  display:block !important;
-  width:100% !important;
-  max-width:100% !important;
-  min-width:0 !important;
-  margin:0 !important;
-  padding:0 !important;
-  border:0 !important;
-  border-radius:16px !important;
-  overflow:hidden !important;
-  clip-path:inset(0 round 16px) !important;
-  box-sizing:border-box !important;
-  background:#f8f6f2 !important;
-}
-html body.commerce-page .product-gallery > .product-main-image img,
-html body .product-page-main .product-gallery > .product-main-image img {
-  display:block !important;
-  width:100% !important;
-  max-width:100% !important;
-  height:auto !important;
-  max-height:none !important;
-  margin:0 !important;
-  padding:0 !important;
-  border:0 !important;
-  border-radius:0 !important;
-  clip-path:none !important;
-  object-fit:contain !important;
-  box-sizing:border-box !important;
-}
-/* Caption is a direct sibling of the frame: give it the exact same width. */
-html body.commerce-page .product-gallery > .product-gallery-caption,
-html body .product-page-main .product-gallery > .product-gallery-caption {
+/* Omika product-page size chart alignment correction.
+   Preserve the previously fixed rounded gallery and caption rules. */
+
+/* Actual product-page markup uses #sizeLabel.option-label with the chart button
+   inside it. Earlier overrides targeted .product-size-block/.size-option-heading,
+   which do not exist in this markup and therefore had no effect. */
+html body.commerce-page #sizeLabel,
+html body.product-page-main #sizeLabel,
+html body.commerce-page .size-option-heading,
+html body.product-page-main .size-option-heading,
+html body.commerce-page .size-section-heading,
+html body.product-page-main .size-section-heading {
   display:flex !important;
-  width:100% !important;
-  max-width:100% !important;
-  min-width:0 !important;
-  margin:0 !important;
-  padding:12px 0 0 !important;
-  gap:12px !important;
-  justify-content:space-between !important;
-  align-items:flex-start !important;
-  overflow:visible !important;
-  box-sizing:border-box !important;
-}
-html body.commerce-page .product-gallery-caption > span,
-html body .product-page-main .product-gallery-caption > span {
-  display:block !important;
-  flex:0 1 50% !important;
-  width:50% !important;
-  min-width:0 !important;
-  max-width:50% !important;
-  white-space:normal !important;
-  overflow-wrap:anywhere !important;
-  word-break:normal !important;
-  box-sizing:border-box !important;
-}
-html body.commerce-page .product-gallery-caption > span:first-child,
-html body .product-page-main .product-gallery-caption > span:first-child { text-align:left !important; }
-html body.commerce-page .product-gallery-caption > span:last-child,
-html body .product-page-main .product-gallery-caption > span:last-child { text-align:right !important; }
-/* Size chart stays in the heading row, flush right; avoid prior rule conflicts. */
-html body.commerce-page .product-size-block > .size-option-heading,
-html body .product-page-main .product-size-block > .size-option-heading {
-  display:flex !important;
-  width:100% !important;
-  min-width:0 !important;
-  flex-flow:row nowrap !important;
+  flex-direction:row !important;
+  flex-wrap:nowrap !important;
   align-items:center !important;
   justify-content:space-between !important;
-  gap:12px !important;
-  margin:0 0 12px !important;
+  gap:16px !important;
+  width:100% !important;
+  max-width:100% !important;
+  min-width:0 !important;
   box-sizing:border-box !important;
 }
-html body.commerce-page .product-size-block > .size-option-heading > strong,
-html body .product-page-main .product-size-block > .size-option-heading > strong {
+
+html body.commerce-page #sizeLabel > span,
+html body.product-page-main #sizeLabel > span,
+html body.commerce-page .size-option-heading > strong,
+html body.product-page-main .size-option-heading > strong,
+html body.commerce-page .size-section-heading > span,
+html body.product-page-main .size-section-heading > span {
   flex:1 1 auto !important;
   min-width:0 !important;
+  margin:0 !important;
 }
-html body.commerce-page .product-size-block > .size-option-heading > .size-chart-link,
-html body .product-page-main .product-size-block > .size-option-heading > .size-chart-link {
-  display:inline-flex !important;
+
+html body.commerce-page #sizeLabel .size-chart-link,
+html body.product-page-main #sizeLabel .size-chart-link,
+html body.commerce-page .size-option-heading .size-chart-link,
+html body.product-page-main .size-option-heading .size-chart-link,
+html body.commerce-page .size-section-heading .size-chart-link,
+html body.product-page-main .size-section-heading .size-chart-link {
   position:static !important;
   float:none !important;
+  display:inline-flex !important;
   flex:0 0 auto !important;
+  align-self:center !important;
   margin:0 !important;
+  transform:none !important;
   white-space:nowrap !important;
+}
+
+/* Keep the heading/chart row distinct from the size choice buttons below it. */
+html body.commerce-page #sizeLabel,
+html body.product-page-main #sizeLabel,
+html body.commerce-page .size-option-heading,
+html body.product-page-main .size-option-heading,
+html body.commerce-page .size-section-heading,
+html body.product-page-main .size-section-heading {
+  margin-bottom:12px !important;
+}
+
+@media (max-width:480px) {
+  html body.commerce-page #sizeLabel,
+  html body.product-page-main #sizeLabel,
+  html body.commerce-page .size-option-heading,
+  html body.product-page-main .size-option-heading,
+  html body.commerce-page .size-section-heading,
+  html body.product-page-main .size-section-heading {
+    gap:8px !important;
+  }
 }
