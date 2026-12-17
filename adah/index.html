@@ -670,8 +670,8 @@ html body .site-header .brand-fallback {
 
 <style id="omika-adah-framed-layout-and-image-fit">
 html body.adah-listing-page main.commerce-wrap{
-  width:calc(100% - 48px)!important;
-  max-width:1400px!important;margin-left:auto!important;margin-right:auto!important;
+  width:min(1400px,calc(100% - 64px))!important;
+  max-width:1400px!important;margin:0 auto!important;
   padding:0!important;box-sizing:border-box!important;
 }
 html body.adah-listing-page .product-grid{
@@ -690,27 +690,10 @@ html body.adah-listing-page .product-card-image img{
 }
 html body.adah-four-column-page .product-card-image{aspect-ratio:4/5!important}
 @media(max-width:720px){
- html body.adah-listing-page main.commerce-wrap{width:calc(100% - 24px)!important}
+ html body.adah-listing-page main.commerce-wrap{width:calc(100% - 32px)!important}
  html body.adah-listing-page .product-grid{gap:21px 10px!important}
 }
-</style>
-<style id="omika-founder-ribbon-edge-to-edge-fix">
-/* Founder’s Note ribbon must span the complete viewport without side gutters. */
-html, body { margin-left: 0 !important; margin-right: 0 !important; padding-left: 0 !important; padding-right: 0 !important; }
-html body.adah-listing-page > .announcement {
-  display: flex !important;
-  width: 100% !important;
-  max-width: none !important;
-  margin: 0 !important;
-  padding-left: 0 !important;
-  padding-right: 0 !important;
-  border-left: 0 !important;
-  border-right: 0 !important;
-  border-radius: 0 !important;
-  box-sizing: border-box !important;
-}
-</style>
-</head>
+</style></head>
 <body class="commerce-page adah-listing-page">
 <div class="announcement"><a href="../founder-note.html" aria-label="Read the Founder’s Note">Founder’s Note</a></div>
 <header class="site-header">
