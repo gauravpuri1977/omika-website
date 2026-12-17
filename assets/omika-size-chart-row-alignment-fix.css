@@ -1,0 +1,46 @@
+/* Omika: targeted Size Chart alignment only. Preserve the existing gallery/caption and menu fixes.
+   Targets the product markup: #sizeLabel.option-label > span + button.size-chart-link. */
+html body #sizeLabel.option-label,
+html body .option-label:has(> button[data-open-size-chart]),
+html body .option-label:has(> .size-chart-link) {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) max-content !important;
+  align-items: center !important;
+  justify-content: initial !important;
+  column-gap: 16px !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 0 12px !important;
+  box-sizing: border-box !important;
+}
+html body #sizeLabel.option-label > span,
+html body .option-label:has(> button[data-open-size-chart]) > span,
+html body .option-label:has(> .size-chart-link) > span {
+  display: block !important;
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+  min-width: 0 !important;
+  width: auto !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  align-self: center !important;
+}
+html body #sizeLabel.option-label > button.size-chart-link,
+html body .option-label:has(> button[data-open-size-chart]) > button,
+html body .option-label:has(> .size-chart-link) > .size-chart-link {
+  display: inline-flex !important;
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  justify-self: end !important;
+  align-self: center !important;
+  position: static !important;
+  inset: auto !important;
+  float: none !important;
+  transform: none !important;
+  margin: 0 !important;
+  width: max-content !important;
+  max-width: 100% !important;
+  white-space: nowrap !important;
+  box-sizing: border-box !important;
+}
