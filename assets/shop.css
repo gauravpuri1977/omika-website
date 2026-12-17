@@ -18,3 +18,30 @@
 @media(max-width:900px){.commerce-nav{width:calc(100% - 40px)}.commerce-nav-links{gap:13px}.commerce-nav-links a{font-size:8px}.commerce-brand{width:140px}.commerce-brand img{width:136px}.commerce-wrap{width:calc(100% - 40px)}.product-layout{grid-template-columns:minmax(0,1fr) minmax(300px,.95fr);gap:28px}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}.similar-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}.product-details h1{font-size:45px}.product-actions{grid-template-columns:1fr}.cart-layout{gap:25px}.commerce-footer-inner{width:calc(100% - 40px)}}
 @media(max-width:650px){.commerce-nav{height:68px;width:calc(100% - 28px);grid-template-columns:36px 1fr auto;gap:8px}.commerce-nav-links.desktop{display:none}.commerce-menu-toggle{display:inline-flex;align-items:center;justify-content:center}.commerce-brand{grid-column:2;grid-row:1;width:100%}.commerce-brand img{width:133px;max-height:38px}.commerce-nav-links.right{gap:0}.commerce-nav-links.right .commerce-home-link{display:none}.commerce-bag{font-size:8px!important}.commerce-mobile-menu{display:none}.commerce-wrap{width:calc(100% - 32px)}.commerce-breadcrumb{margin:19px 0;font-size:9px}.collection-hero{grid-template-columns:1fr;gap:18px;padding:20px 0 23px}.collection-hero .commerce-title{font-size:54px}.collection-count{justify-self:start}.inventory-tools{align-items:stretch}.inventory-filters{overflow-x:auto;flex-wrap:nowrap;padding-bottom:3px}.inventory-filter{white-space:nowrap}.inventory-search-sort{display:grid;grid-template-columns:1fr 1fr;width:100%}.inventory-search-sort input,.inventory-search-sort select{max-width:none;min-width:0;width:100%}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:23px 10px;padding-bottom:45px}.product-card-info{padding-top:10px}.product-card-meta{font-size:7px}.product-card-info h2{font-size:21px;margin:7px 0}.product-card-info p{font-size:9px}.product-card-price{font-size:11px;margin-top:10px}.product-card-cta{font-size:7px;margin-top:10px}.product-card-tag{left:7px;top:7px;font-size:6px;padding:6px}.product-card-arrow{right:7px;bottom:7px;width:29px;height:29px}.product-layout{grid-template-columns:1fr;gap:28px;padding-top:0}.product-details{position:static}.product-details h1{font-size:48px}.product-main-image{aspect-ratio:5/6}.product-gallery-caption{font-size:8px}.product-actions{grid-template-columns:1fr 1fr}.product-actions .commerce-btn{padding:0 10px;font-size:8px!important}.product-trust{gap:6px}.trust-item{padding:10px 6px;font-size:8px}.trust-item strong{font-size:7px}.similar-section{padding:45px 0}.similar-heading{display:block}.similar-heading p{margin-top:13px}.similar-grid .product-card-info h2{font-size:19px}.cart-heading{padding:23px 0}.cart-layout{grid-template-columns:1fr;gap:25px;padding-top:20px}.cart-line{grid-template-columns:80px minmax(0,1fr) auto;gap:12px}.cart-line img{width:80px}.cart-line-title{font-size:20px}.cart-line-price{font-size:10px}.cart-summary{padding:20px}.checkout-form{grid-template-columns:1fr}.checkout-form label.full,.checkout-form .commerce-btn{grid-column:auto}.commerce-footer-inner{width:calc(100% - 32px);display:grid;gap:9px}.size-chart-table{font-size:10px}.size-chart-table th,.size-chart-table td{padding:10px 6px}}
 @media(prefers-reduced-motion:reduce){.product-card-image img,.commerce-toast{transition:none}.ticker-track{animation:none}}
+
+
+/* Dec 17 verified product-page image fit: show the complete product photograph. */
+html body.commerce-page .product-gallery .product-main-image {
+  aspect-ratio:4 / 5!important;
+  height:auto!important;
+  padding:0!important;
+  border:0!important;
+  overflow:hidden!important;
+  border-radius:12px!important;
+  background:#f8f6f2!important;
+  box-sizing:border-box!important;
+}
+html body.commerce-page .product-gallery .product-main-image img {
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  max-width:100%!important;
+  max-height:none!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  margin:0!important;
+  padding:0!important;
+  border:0!important;
+  background:transparent!important;
+  box-sizing:border-box!important;
+}

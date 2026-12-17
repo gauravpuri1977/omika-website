@@ -1568,3 +1568,85 @@ html body .product-size-block .size-chart-link {
   html body .product-size-block .size-chart-link{margin-left:auto!important}
   html body .product-main-image img{max-height:none!important}
 }
+
+
+/* VERIFIED DEC 17 FIX — all product-detail pages
+   Keep the entire garment photo visible inside a clean frame; never crop it.
+   Place each size-chart control on the same baseline as its Custom size button. */
+html body.commerce-page .product-gallery .product-main-image,
+html body .product-page-main .product-gallery .product-main-image,
+html body .product-main-image {
+  width:100%!important;
+  aspect-ratio:4 / 5!important;
+  height:auto!important;
+  min-height:0!important;
+  padding:0!important;
+  border:0!important;
+  overflow:hidden!important;
+  border-radius:12px!important;
+  background:#f8f6f2!important;
+  box-sizing:border-box!important;
+}
+html body.commerce-page .product-gallery .product-main-image img,
+html body .product-page-main .product-gallery .product-main-image img,
+html body .product-main-image img {
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  max-width:100%!important;
+  max-height:none!important;
+  object-fit:contain!important;
+  object-position:center center!important;
+  margin:0!important;
+  padding:0!important;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-sizing:border-box!important;
+}
+html body.commerce-page .product-size-block .size-options,
+html body .product-page-main .product-size-block .size-options {
+  display:flex!important;
+  width:100%!important;
+  flex-wrap:nowrap!important;
+  align-items:center!important;
+  gap:8px!important;
+  box-sizing:border-box!important;
+}
+html body.commerce-page .product-size-block .size-options .size-option,
+html body .product-page-main .product-size-block .size-options .size-option {
+  flex:0 0 auto!important;
+}
+html body.commerce-page .product-size-block .size-options .size-chart-link,
+html body .product-page-main .product-size-block .size-options .size-chart-link {
+  flex:0 0 auto!important;
+  margin:0 0 0 auto!important;
+  align-self:center!important;
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  white-space:nowrap!important;
+  min-height:43px!important;
+  height:43px!important;
+  box-sizing:border-box!important;
+  padding:8px 12px!important;
+  border:1px solid #b59a72!important;
+  border-radius:8px!important;
+}
+@media(max-width:760px){
+  html body.commerce-page .product-size-block .size-options,
+  html body .product-page-main .product-size-block .size-options {
+    flex-wrap:wrap!important;
+  }
+  html body.commerce-page .product-size-block .size-options .size-chart-link,
+  html body .product-page-main .product-size-block .size-options .size-chart-link {
+    margin-left:auto!important;
+  }
+  html body.commerce-page .product-gallery .product-main-image img,
+  html body .product-page-main .product-gallery .product-main-image img,
+  html body .product-main-image img {
+    height:100%!important;
+    max-height:none!important;
+    object-fit:contain!important;
+  }
+}
