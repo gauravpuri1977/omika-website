@@ -45,3 +45,12 @@ html body.commerce-page .product-gallery .product-main-image img {
   background:transparent!important;
   box-sizing:border-box!important;
 }
+
+/* Omika shared mobile navigation: identical homepage menu on every commerce page. */
+html body.commerce-page .commerce-mobile-menu{display:none;width:100%;position:absolute;left:0;right:0;top:100%;z-index:1000;box-sizing:border-box;padding:0 22px 15px;background:#faf7f1!important;color:#29251f!important;border-top:1px solid #e5ddd2!important;box-shadow:0 15px 30px rgba(42,32,22,.12)!important;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;}
+html body.commerce-page .commerce-mobile-menu.open{display:grid!important;}
+html body.commerce-page .commerce-mobile-menu a{display:block;min-width:0;padding:15px 0!important;color:#29251f!important;font-family:'DM Sans',sans-serif!important;font-size:17px!important;font-weight:500!important;letter-spacing:.02em!important;text-transform:none!important;line-height:1.4!important;border-bottom:1px solid #e9e1d7!important;text-decoration:none!important;}
+html body.commerce-page .commerce-menu-toggle{position:relative;z-index:1001;cursor:pointer;touch-action:manipulation;}
+@media(max-width:650px){html body.commerce-page .commerce-nav{position:relative;z-index:1002;}html body.commerce-page .commerce-mobile-menu{position:absolute;top:100%;left:0;width:100vw;margin-left:calc((100% - 100vw)/2);padding:0 22px 15px;} }
+@media(min-width:651px){html body.commerce-page .commerce-mobile-menu{display:none!important;}}
+@media(max-width:650px){html body.commerce-page .commerce-header{position:relative;z-index:1002;}html body.commerce-page .commerce-mobile-menu{top:68px;}}
