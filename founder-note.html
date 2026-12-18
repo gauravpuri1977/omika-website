@@ -671,6 +671,64 @@ html body .site-header .brand-fallback {
 }
 </style>
 
+
+<style id="omika-founder-note-font-refinement">
+/* Founder page: expressive title, graceful handwritten-style body copy. */
+html body.founder-note-page .founder-copy .founder-kicker,
+html body.founder-note-page .founder-copy h1 {
+  font-family: "Comic Sans MS", "Comic Sans", cursive !important;
+  font-weight: 400 !important;
+}
+html body.founder-note-page .founder-copy h1 {
+  font-size: clamp(36px, 4.1vw, 58px) !important;
+  line-height: 1.08 !important;
+  letter-spacing: -1.2px !important;
+}
+html body.founder-note-page .founder-copy .founder-kicker {
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  letter-spacing: 2.1px !important;
+}
+html body.founder-note-page .founder-copy .founder-lead,
+html body.founder-note-page .founder-copy > p,
+html body.founder-note-page .founder-copy .founder-closing,
+html body.founder-note-page .founder-copy .founder-signature {
+  font-family: Gabriola, "Times New Roman", cursive !important;
+  font-weight: 400 !important;
+}
+html body.founder-note-page .founder-copy .founder-lead {
+  font-size: clamp(27px, 2.25vw, 34px) !important;
+  line-height: 1.18 !important;
+}
+html body.founder-note-page .founder-copy > p {
+  font-size: clamp(24px, 1.95vw, 30px) !important;
+  line-height: 1.22 !important;
+}
+html body.founder-note-page .founder-copy .founder-closing {
+  font-size: clamp(25px, 2vw, 32px) !important;
+  line-height: 1.2 !important;
+}
+html body.founder-note-page .founder-copy .founder-signature {
+  display: block !important;
+  margin-top: 10px !important;
+  font-size: clamp(27px, 2.2vw, 35px) !important;
+  font-weight: 600 !important;
+  color: #8d7140 !important;
+}
+@media (max-width: 720px) {
+  html body.founder-note-page .founder-copy h1 {
+    font-size: clamp(34px, 9vw, 46px) !important;
+  }
+  html body.founder-note-page .founder-copy .founder-lead {
+    font-size: 27px !important;
+  }
+  html body.founder-note-page .founder-copy > p {
+    font-size: 24px !important;
+    line-height: 1.2 !important;
+  }
+}
+</style>
+
 </head>
 <body class="commerce-page founder-note-page" id="top">
 <header class="site-header">
